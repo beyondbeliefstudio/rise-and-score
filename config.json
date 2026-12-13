@@ -53,5 +53,6 @@
     "sfxLufs": -19,
     "lineLufs": -18,
     "lineMaxGain": 4
-  }
+  },
+  "coverImage": "assets/cover.jpg"
 }

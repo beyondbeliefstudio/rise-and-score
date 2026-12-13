@@ -8,7 +8,7 @@
 // - Rewrites feed.xml with the newest `episodesInFeed` episodes.
 
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, statSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, statSync, copyFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [src, date, title] = process.argv.slice(2);
@@ -23,7 +23,17 @@ const epDir = join(feedDir, "episodes");
 mkdirSync(epDir, { recursive: true });
 
 const epFile = join(epDir, `${date}.mp3`);
-execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", src, "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k", epFile], { stdio: "inherit" });
+// Show artwork: copied next to the feed for podcast apps and Yoto, and embedded in the MP3.
+const cover = config.coverImage;
+if (cover) copyFileSync(cover, join(feedDir, "cover.jpg"));
+const coverArgs = cover
+  ? ["-i", cover, "-map", "0:a", "-map", "1:v", "-c:v", "copy", "-id3v2_version", "3",
+     "-metadata:s:v", "title=Album cover", "-metadata:s:v", "comment=Cover (front)"]
+  : [];
+execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", src, ...coverArgs,
+  "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k",
+  "-metadata", `title=${title}`, "-metadata", `artist=${config.showTitle}`, "-metadata", `album=${config.showTitle}`,
+  epFile], { stdio: "inherit" });
 
 // Prune old episodes.
 const episodes = readdirSync(epDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.mp3$/.test(f)).sort().reverse();
@@ -41,6 +51,7 @@ writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const base = config.siteUrl.replace(/\/$/, "");
 const feedUrl = `${base}/f/${config.feedToken}/feed.xml`;
+const coverUrl = `${base}/f/${config.feedToken}/cover.jpg`;
 
 const items = kept.slice(0, config.episodesInFeed).map((file) => {
   const d = file.replace(".mp3", "");
@@ -53,7 +64,8 @@ const items = kept.slice(0, config.episodesInFeed).map((file) => {
       <guid isPermaLink="false">rise-and-score-${d}</guid>
       <pubDate>${pub}</pubDate>
       <enclosure url="${esc(url)}" length="${bytes}" type="audio/mpeg"/>
-      <itunes:duration>${secs}</itunes:duration>
+      <itunes:duration>${secs}</itunes:duration>${cover ? `
+      <itunes:image href="${esc(coverUrl)}"/>` : ""}
     </item>`;
 });
 
@@ -66,7 +78,9 @@ const feed = `<?xml version="1.0" encoding="UTF-8"?>
     <description>${esc(config.showDescription)}</description>
     <language>en-us</language>
     <itunes:block>Yes</itunes:block>
-    <itunes:explicit>false</itunes:explicit>
+    <itunes:explicit>false</itunes:explicit>${cover ? `
+    <itunes:image href="${esc(coverUrl)}"/>
+    <image><url>${esc(coverUrl)}</url><title>${esc(config.showTitle)}</title><link>${esc(base)}</link></image>` : ""}
 ${items.join("\n")}
   </channel>
 </rss>
