@@ -9,7 +9,7 @@
     "chris": "KHR1pGATYBJzAVbGy2ct",
     "biscuit": "BRruTxiLM2nszrcCIpz1"
   },
-  "ttsModel": "eleven_v3",
+  "ttsModel": "eleven_v4",
   "introJingle": "assets/intro.mp3",
   "outroJingle": "assets/outro.mp3",
   "segments": {
@@ -50,6 +50,8 @@
     "quietLeadIn": 0.3,
     "quietTail": 0.4,
     "stingLufs": -18,
-    "sfxLufs": -19
+    "sfxLufs": -19,
+    "lineLufs": -18,
+    "lineMaxGain": 4
   }
 }

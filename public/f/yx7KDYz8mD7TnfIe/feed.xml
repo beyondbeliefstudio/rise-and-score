@@ -9,11 +9,11 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>Rise and Score: Sunday, December 13</title>
+      <title>Devils Win Ten in a Row!</title>
       <guid isPermaLink="false">rise-and-score-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <enclosure url="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/episodes/2026-12-13.mp3" length="2849898" type="audio/mpeg"/>
-      <itunes:duration>356</itunes:duration>
+      <enclosure url="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/episodes/2026-12-13.mp3" length="2896292" type="audio/mpeg"/>
+      <itunes:duration>362</itunes:duration>
     </item>
   </channel>
 </rss>

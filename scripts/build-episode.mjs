@@ -60,6 +60,13 @@ function leveled(src, name, lufs) {
   return dst;
 }
 
+// Nudge each voice line toward a common loudness, keeping some of its natural energy:
+// quiet lines come up and shouted lines come down, by at most mix.lineMaxGain dB.
+function lineGain(f) {
+  const g = mix.lineLufs - loudness(f);
+  return Math.max(-mix.lineMaxGain, Math.min(mix.lineMaxGain, g)).toFixed(2);
+}
+
 // Voice track for one segment: lines trimmed and joined with an even gap.
 function voiceTrack(segIdx, lines) {
   const inputs = [];
@@ -78,13 +85,14 @@ function voiceTrack(segIdx, lines) {
       const files = ["chris", "biscuit"].map((v) => need(join(linesDir, `${id}-${v}.mp3`)));
       const idx = files.map((f) => (inputs.push("-i", f), inputs.length / 2 - 1));
       filters.push(
-        idx.map((n, k) => `[${n}:a]${FMT},${TRIM}[e${i}v${k}];`).join("") +
+        idx.map((n, k) => `[${n}:a]${FMT},${TRIM},volume=${lineGain(files[k])}dB[e${i}v${k}];`).join("") +
           `[e${i}v0][e${i}v1]amix=inputs=2:duration=longest:normalize=0,volume=0.8,apad=pad_dur=${mix.lineGap}[e${i}];`
       );
     } else {
-      inputs.push("-i", need(join(linesDir, `${id}.mp3`)));
+      const f = need(join(linesDir, `${id}.mp3`));
+      inputs.push("-i", f);
       const n = inputs.length / 2 - 1;
-      filters.push(`[${n}:a]${FMT},${TRIM},apad=pad_dur=${mix.lineGap}[e${i}];`);
+      filters.push(`[${n}:a]${FMT},${TRIM},volume=${lineGain(f)}dB,apad=pad_dur=${mix.lineGap}[e${i}];`);
     }
     labels.push(`[e${i}]`);
   });

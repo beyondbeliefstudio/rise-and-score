@@ -135,7 +135,14 @@ Write the script as JSON to `work/script.json`:
 - Line entries are `{ "speaker": "chris" | "biscuit" | "both", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`.
 - "both" is only for the sign-off line; it is voiced by both and layered.
 - No music or sound-cue text in the lines: the jingle, segment stings, background music, and outro are added automatically from the segment names.
-- Biscuit's lines may use a few voice-direction tags in square brackets, such as [excited], [gasps], [laughs], [grumbling]. Use them sparingly, at most one per line, and never in Chris's lines.
+- **Energy direction on every line.** The voices only sound lively when the text tells them how to sound. Chris is a high-energy, whimsical kids' show host, never a flat narrator:
+  - Start every Chris line with a tag: [excited], [happy], [playfully], [curious], [warmly], [dramatically], or [laughs].
+  - In longer lines, change the tag where the feeling changes (a new game, a big result, a surprise), about every one or two sentences.
+  - Segment labels and big moments get [shouting] ("[shouting] It's HOCKEY TIME!", "[shouting] The Devils WIN!").
+  - Use "..." right before a big reveal for a dramatic build ("and this is... [shouting] Rise and Score!").
+  - Capitalize one key word now and then for punch (TWO goals, FIRST place).
+  - Biscuit gets the same treatment in his own style: [excited], [gasps], [grumbling], [dramatically], [laughs], [sarcastic].
+  - Tags describe how the line sounds, not actions, and use plain words with no hyphens.
 
 ---
 
