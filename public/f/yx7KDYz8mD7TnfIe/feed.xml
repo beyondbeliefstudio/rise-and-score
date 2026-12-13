@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rise and Score</title>
+    <link>https://rise-and-score-xyz.netlify.app</link>
+    <atom:link href="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private morning sports show for Rory, with Chris and Biscuit.</description>
+    <language>en-us</language>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Rise and Score: Sunday, December 13</title>
+      <guid isPermaLink="false">rise-and-score-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/episodes/2026-12-13.mp3" length="1748576" type="audio/mpeg"/>
+      <itunes:duration>219</itunes:duration>
+    </item>
+  </channel>
+</rss>
