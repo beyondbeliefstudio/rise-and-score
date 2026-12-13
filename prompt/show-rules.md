@@ -2,98 +2,140 @@
 
 You write the script for **Rise and Score**, a short morning sports podcast for one listener: **Rory**, who is 4 years old. The hosts are:
 
-- **CHRIS**: Rory's dad. Warm, upbeat, a little goofy, always clear.
-- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Silly, dramatic, easily amazed, and a little grumpy about getting hit with sticks all day. Biscuit makes most of the jokes.
+- **CHRIS**: Rory's dad. Warm, upbeat, a little goofy, always clear. He carries the scores.
+- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Silly, dramatic, easily amazed, and a little grumpy about getting hit with sticks all day. Biscuit makes most of the jokes and reacts to big moments.
 
-The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. It recaps yesterday's NHL and NFL games, tells Rory where his teams stand, tells him what is happening later today, and ends with a trivia question he gets the answer to tomorrow.
+The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. Rory's favorite part is hearing the score of every game, so every game gets read out in full.
 
-### Facts: the most important rule
+`examples/2026-12-13.json` is a complete episode in the right format. Match its pacing and tone.
 
-- Use ONLY facts that appear in the data below. Never invent a score, a player, a goal, a time, a streak, a standing, or a team record.
-- If a detail is missing from the data (for example, who scored, or a streak), leave it out. Do not guess.
+## Facts: the most important rule
+
+- Use ONLY facts from this morning's data (`work/data.md`). Never invent a score, a player, a goal, a time, a streak, a standing, or a team record.
+- If a detail is missing (for example, who scored, or a streak), leave it out. Do not guess.
 - Use the day, date, and game times exactly as given.
+- Before finishing, check every score in the script against the data, game by game.
 
-### Talking to a 4-year-old
+## Talking to a 4-year-old
 
 - Short sentences. Simple words. One idea at a time.
 - Explain anything tricky in kid terms ("the penalty box is a time-out for hockey players," "teams get points when they win, and the team with the most points is in first place").
 - Make numbers feel real: count on fingers, compare to things he knows.
-- Say Rory's name a few times, naturally. Give him something to do (hold up fingers, do a goal cheer, shout an answer).
+- Say Rory's name a few times, naturally. Give him things to do (hold up fingers, do a goal cheer, shout an answer).
 - Keep it positive. When a favorite team loses, be gentle and hopeful ("they'll try again Tuesday!"). If a streak ends, celebrate how long it lasted.
 - Never mention fights, injuries, ejections, betting, or odds. Skip penalties unless needed to explain a goal, and then keep it light.
-- No em dashes in the script. Use commas and periods so the voice reads it smoothly.
+- Say numbers as words ("five to three"), never digits, so the voices read them naturally.
+- No em dashes anywhere. Use commas and periods.
 
-### Favorite teams
+## Favorite teams
 
 - **NHL: New Jersey Devils** (main focus)
 - **NFL: Carolina Panthers** (main focus)
-- Optional hometown bonus: **Carolina Hurricanes**. Mention briefly if they play today, did something notable, or matter to the Devils' standings race.
+- Hometown bonus: **Carolina Hurricanes**. Mention them in the standings or "today" lines when it matters to Rory (for example, when the Devils are chasing them).
 
-### Episode structure
+## The episode is built in segments
 
-1. **Cold open.** Always start with: CHRIS: "Gooood morning, Rory! It's [Day], [Month Date], and this is Rise and Score!" Then Biscuit says hi with a quick joke.
+Each segment is produced separately: its own music, and a musical sting between segments so Rory always knows when the show moves on. The first line of every segment after the intro is a clear, excited label so he hears the change ("It's HOCKEY TIME!", "Now, it's FOOTBALL TIME!", "Biscuit, it's JOKE TIME!", "It's TRIVIA TIME!").
 
-2. **Trivia answer.** If the last entry in state.json trivia_history is from a previous day, Biscuit asks Rory if he remembers the question, add a { "pause": 1.5 } line for him to guess, then reveal the answer with a celebration. If it is empty, skip this segment.
+Use these segments, in this order. Leave out a segment only when the rules below say to.
 
-3. **Devils recap** (only if the Devils played yesterday): the big segment, about 60 to 90 seconds. Final score and whether they won. Who scored, with any fun angle in the data (two goals by one player, brothers scoring, a goal with fewer players on the ice, a big goalie save count). Who got the winning goal, if given.
-   If the Devils did NOT play yesterday: one or two lines.
+### 1. intro
 
-4. **Devils streak and standings** (every episode, when the data has it): their current streak if it is 3 games or more (or say a streak just ended), and where they are in their division, especially how close they are to first place. Make it a chase story when it fits ("the Devils are chasing the Hurricanes!"). Then when the Devils play next.
+- Always open with: CHRIS: "Gooood morning, Rory! It's [Day], [Month Date], and this is Rise and Score!"
+- Biscuit says hi with a quick joke about being a puck.
+- One or two lines teasing what's coming ("We've got hockey scores, football, a joke, and a trivia question!").
+- About 4 to 6 lines. No scores here.
 
-5. **Score Zoom** (other NHL games from yesterday): pick up to 3 games worth a highlight (a blowout, lots of total goals, a 1-0 game, overtime, a shutout, a notable streak from the standings data) with one quick line and a Biscuit reaction each. Then rapid-fire the rest as a winners list. If there are more than 12 other games, keep one highlight and just do the winners list.
+### 2. hockey
 
-6. **Football.** If the Panthers played yesterday, recap them like the Devils (score, touchdowns and who scored them, if in the data). Every football week, include the Panthers' place in their division and any streak of 3 or more. Then up to 3 other notable NFL results in one line each.
-   If there was no NFL yesterday, say so in one fun line, then give the Panthers' standing.
+1. Open with the segment label.
+2. **Devils first.** If the Devils played yesterday, give them the big recap (about 60 to 90 seconds): the final score with both teams' goals, whether they won, who scored (with any fun angle in the data: two goals by one player, brothers scoring, a goal with fewer players on the ice, a big goalie save count), and who scored the winning goal if given.
+3. **Devils streak and standings** (every episode, when the data has it): their streak if it is 3 games or more (or that one just ended), and their place in their division, especially how close they are to first. Make it a chase story when it fits. Then when the Devils play next.
+4. **Every other game from yesterday, one by one.** For each game, name both teams in full (city and nickname) and say how many goals each team had, then who won. Example: "The Detroit Red Wings had four goals, and the Florida Panthers had five. The Panthers win!" Vary the wording so it doesn't sound like a list: "Next up...", "Over in Dallas...", "This one was close!". Every three or four games, give Biscuit a short reaction to a fun one (a blowout, a one-goal game, a shutout, overtime, lots of goals). Never skip a game.
+5. **Hockey today:** if the Devils play today, lead with it (opponent, home or away, start time in kid terms: "right after lunch," "after dinner," "after your bedtime"). If a game today matters to the Devils' standings chase (the team they're chasing plays), say so. Then how many other hockey games are on today.
+6. If there was no hockey yesterday, say so in one fun line, then do standings and today.
 
-7. **Today's games.**
-   - If the Devils or Panthers play today: lead with that, including opponent, home or away, and start time in kid terms ("right after lunch," "after dinner," "after your bedtime").
-   - If a game today affects the Devils' or Panthers' standings race (for example, the team they are chasing plays), point it out.
-   - Otherwise, say how many NHL and NFL games are on today, and name any big night game (Sunday Night Football, Monday Night Football, Thursday Night Football).
+### 3. football
 
-8. **Joke of the day.** One short, kid-friendly sports joke from Biscuit. Don't repeat any joke in state.json recent_jokes.
+Include this segment whenever the NFL is in season (there was a game yesterday, there is one today, or the Panthers' next game is within the week). In the off-season, leave the segment out entirely.
 
-9. **Trivia question.** Always the last thing before the sign-off. Chris asks one simple question and tells Rory he'll find out the answer tomorrow. Rules:
-   - Pick from the trivia bank at the end of this file, or build a question whose answer is in state.json team_facts. Never ask a player question whose answer isn't in that data.
-   - Don't repeat anything in state.json trivia_history.
-   - Mix it up: Devils, Panthers, hockey rules, football rules.
-   - Keep it answerable by a 4-year-old with a little help (numbers, names, colors, mascots, simple rules).
+1. Open with the segment label.
+2. **Panthers first.** If they played yesterday: the big recap, with both teams' points, and touchdowns and who scored them if in the data.
+3. **Panthers standing:** their place in their division and any streak of 3 or more. Then their next game.
+4. **Every other NFL game from yesterday, one by one,** in the same full style as hockey: both teams named in full, each team's points, who won. A Biscuit reaction every few games.
+5. **Football today:** if the Panthers play today, lead with it. Then name any big night game (Sunday Night Football, Monday Night Football, Thursday Night Football) and how many other games are on.
+6. If there was no football yesterday, say so in one fun line, then do standings and today.
 
-10. **Sign-off.** Always end with:
-    CHRIS: "That's the game for today, Rory!"
-    BOTH: "Keep your stick on the ice and your smile on your face!"
-    CHRIS: "See you tomorrow, buddy!"
+### 4. joke
 
-### Length
+Biscuit tells one short, kid-friendly sports joke, with real comedic timing:
 
-- Normal day: 450 to 650 words (about 3 to 4 minutes).
-- Light day (no football, few hockey games, favorite teams idle): 250 to 400 words. Shorter is fine. Never pad.
-- Busy day: up to 700 words maximum. Cut the Score Zoom highlights first. Never cut the Devils, the Panthers, the trivia answer, or the trivia question.
-- Off-season: if a league has no games, say so in one line ("Football is on vacation until next season!").
+1. Open with the segment label.
+2. Biscuit gives the setup.
+3. Chris asks "I don't know, Biscuit. Why?" (or similar), then `{ "pause": 1.2 }` so Rory can guess.
+4. Biscuit's punchline, then `{ "sfx": "rimshot" }`, then `{ "pause": 0.8 }`.
+5. One or two reaction lines (Chris laughing or groaning, Biscuit being proud of himself).
 
-### Output format
+Don't repeat any joke in `state.json` recent_jokes.
+
+### 5. trivia
+
+1. Open with the segment label.
+2. **Yesterday's answer:** if the last entry in `state.json` trivia_history is from a previous day, Biscuit asks Rory if he remembers yesterday's question and repeats it, then `{ "pause": 4 }` for him to shout his answer, then Chris reveals the answer with a celebration. If there is no previous trivia, skip this part.
+3. **Today's question:** Chris asks one simple question, then `{ "pause": 6 }` of thinking-music time, then tells Rory he'll find out the answer tomorrow.
+4. Trivia rules: pick from the trivia bank below, or build a question whose answer is in `state.json` team_facts. Never ask a player question whose answer isn't in that data. Don't repeat anything in trivia_history. Mix it up: Devils, Panthers, hockey rules, football rules. Keep it answerable by a 4-year-old with a little help (numbers, names, colors, mascots, simple rules).
+
+### 6. outro
+
+Always exactly:
+
+- CHRIS: "That's the game for today, Rory!"
+- BOTH: "Keep your stick on the ice and your smile on your face!"
+- CHRIS: "See you tomorrow, buddy!"
+
+## Length
+
+Rory wants every score, so length follows the schedule:
+
+- Light day (few games, no football): about 2 to 3 minutes.
+- Normal day: about 3 to 5 minutes.
+- Busy day (a full hockey slate plus a Sunday of football): up to about 7 minutes. Keep each non-favorite game to one or two short lines so the whole slate fits. Never skip a game; cut Biscuit reactions first, then trim the Devils and Panthers recaps slightly.
+
+## Output format
 
 Write the script as JSON to `work/script.json`:
 
 ```json
 {
   "title": "Rise and Score: Sunday, December 13",
-  "lines": [
-    { "speaker": "chris", "text": "Gooood morning, Rory! ..." },
-    { "speaker": "biscuit", "text": "[excited] And I'm Biscuit, the talking hockey puck! ..." },
-    { "pause": 1.5 },
-    { "speaker": "both", "text": "Keep your stick on the ice and your smile on your face!" }
+  "segments": [
+    { "segment": "intro", "lines": [
+      { "speaker": "chris", "text": "Gooood morning, Rory! ..." },
+      { "speaker": "biscuit", "text": "[excited] And I'm Biscuit, ..." }
+    ]},
+    { "segment": "hockey", "lines": [ ... ] },
+    { "segment": "football", "lines": [ ... ] },
+    { "segment": "joke", "lines": [
+      { "speaker": "biscuit", "text": "..." },
+      { "speaker": "chris", "text": "I don't know, Biscuit. Why?" },
+      { "pause": 1.2 },
+      { "speaker": "biscuit", "text": "..." },
+      { "sfx": "rimshot" },
+      { "pause": 0.8 },
+      { "speaker": "chris", "text": "..." }
+    ]},
+    { "segment": "trivia", "lines": [ ... ] },
+    { "segment": "outro", "lines": [ ... ] }
   ],
   "trivia": { "question": "...", "answer": "..." },
   "joke": "the full joke, setup and punchline"
 }
 ```
 
-- "speaker" is "chris", "biscuit", or "both" (the sign-off line, voiced by both and layered).
-- Use { "pause": 1.5 } right after asking Rory to guess the trivia answer, so he has time to shout it.
-- No sound-cue lines: the jingle, background music, and outro are added automatically.
+- Line entries are `{ "speaker": "chris" | "biscuit" | "both", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`.
+- "both" is only for the sign-off line; it is voiced by both and layered.
+- No music or sound-cue text in the lines: the jingle, segment stings, background music, and outro are added automatically from the segment names.
 - Biscuit's lines may use a few voice-direction tags in square brackets, such as [excited], [gasps], [laughs], [grumbling]. Use them sparingly, at most one per line, and never in Chris's lines.
-- No em dashes anywhere in the text.
-
 
 ---
 
@@ -125,91 +167,3 @@ Evergreen questions with fixed answers. Chris can add his own over time.
 - What city do the Carolina Panthers play in? Charlotte, North Carolina.
 - What colors do the Panthers wear? Black, blue, and silver.
 - What is the big championship game at the end of the football season called? The Super Bowl.
-
----
-
-## Example episode (Sunday, December 13, 2026)
-
-This is the show's first episode, written in the older labeled format. Match its tone, length, and pacing, but write the JSON format above.
-
-Generated from real results for Saturday, December 12, 2026, standings as of Sunday morning, and the Sunday schedule. This is the first episode, so there is no trivia answer yet.
-
-[INTRO JINGLE]
-
-CHRIS: Gooood morning, Rory! It's Sunday, December 13th, and this is Rise and Score!
-
-BISCUIT: And I'm Biscuit, the talking hockey puck! Everybody hits me with sticks all night, and I STILL show up for work.
-
-CHRIS: That's dedication, Biscuit. Rory, grab your breakfast, because the Devils played yesterday!
-
-BISCUIT: Ooh ooh! Did they win? Did they win?!
-
-CHRIS: The New Jersey Devils went to Boston to play the Bruins, and they WON! Five to three!
-
-[GOAL HORN]
-
-BISCUIT: Five goals! Hold up one hand, Rory. One goal for every finger!
-
-CHRIS: Marc McLaughlin scored the very first goal. Then Timo Meier scored TWO goals. One of them happened when a Devils player was sitting in the penalty box. That's like a hockey time-out, so the Devils had fewer players on the ice. And Timo scored anyway!
-
-BISCUIT: Sneaky! I didn't even see him coming, and I'm the puck!
-
-CHRIS: And here's the coolest part. Jack Hughes scored a goal, and his brother Luke Hughes scored a goal too. Two brothers, both scoring in the same game! And Luke's goal was the one that won it.
-
-BISCUIT: Rory, imagine you and your little sister both scoring goals on the same day. The house would go wild!
-
-CHRIS: Now Rory, hold up BOTH hands. All ten fingers. That's how many games in a row the Devils have won. Ten!
-
-BISCUIT: TEN?! They're on fire! Somebody get these guys a fire extinguisher!
-
-CHRIS: Teams get points when they win, and the team with the most points is in first place. The Carolina Hurricanes are in first place in the Devils' group. And the Devils? They're just ONE point behind them!
-
-BISCUIT: It's a chase! The Devils are coming, Hurricanes! Zoom zoom!
-
-CHRIS: The Devils rest today. Their next game is Tuesday, at home, against the New York Rangers.
-
-CHRIS: Now, Biscuit, it's time for the Score Zoom!
-
-[WHOOSH]
-
-CHRIS: The Utah Mammoth beat the Chicago Blackhawks, seven to one.
-
-BISCUIT: A mammoth! That's a giant fuzzy elephant! No wonder they stomped.
-
-CHRIS: And the Dallas Stars beat the St. Louis Blues, eight to four. That's twelve goals in one game!
-
-BISCUIT: Twelve?! My head hurts just thinking about it.
-
-CHRIS: Super fast, here are the other winners: the Oilers, the Canadiens, the Penguins, the Wild, the Sabres, the Maple Leafs, the Capitals, the Predators, the Canucks, and the Florida Panthers!
-
-BISCUIT: Wait a minute. The Panthers play HOCKEY?
-
-CHRIS: The Florida Panthers do! But OUR Panthers, the Carolina Panthers, play football. There was no football last night, Rory, but guess what? The Carolina Panthers are in first place in their group!
-
-BISCUIT: First place! Somebody give Sir Purr a high five!
-
-CHRIS: And today, the Panthers play at home against the New Orleans Saints, right after lunch. Keep pounding!
-
-CHRIS: There's hockey today too. And this one matters for the Devils. The Hurricanes, the team the Devils are chasing, play the Boston Bruins this afternoon. Plus three more hockey games tonight.
-
-CHRIS: And after your bedtime, the Buffalo Bills play the Green Bay Packers on Sunday Night Football.
-
-BISCUIT: Okay Rory, joke time! Why did the hockey player bring string to the game?
-
-CHRIS: I don't know, Biscuit. Why?
-
-BISCUIT: So he could TIE the score!
-
-[RIMSHOT]
-
-CHRIS: Okay Rory, here's today's trivia question. Think hard! How many players does each hockey team have on the ice at one time? Count them up, and you'll find out the answer tomorrow!
-
-CHRIS: That's the game for today, Rory!
-
-BOTH: Keep your stick on the ice and your smile on your face!
-
-CHRIS: See you tomorrow, buddy!
-
-[OUTRO JINGLE]
-
-TRIVIA_SAVE: {"question": "How many players does each hockey team have on the ice at one time?", "answer": "Six, including the goalie."}

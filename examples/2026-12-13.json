@@ -1,0 +1,93 @@
+{
+  "title": "Rise and Score: Sunday, December 13",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "Gooood morning, Rory! It's Sunday, December 13th, and this is Rise and Score!" },
+        { "speaker": "biscuit", "text": "[excited] And I'm Biscuit, the talking hockey puck! Everybody hits me with sticks all night, and I STILL show up for work." },
+        { "speaker": "chris", "text": "That's dedication, Biscuit. Today we've got every hockey score, some football news, a joke, and a trivia question!" },
+        { "speaker": "biscuit", "text": "Grab your breakfast, Rory. It's a big one!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "My favorite! Mostly because I'm IN it." },
+        { "speaker": "chris", "text": "First up, our team, the New Jersey Devils! They went to Boston to play the Bruins. The Devils had five goals, and the Bruins had three. The Devils WIN!" },
+        { "speaker": "biscuit", "text": "Five goals! Hold up one hand, Rory. One goal for every finger!" },
+        { "speaker": "chris", "text": "Marc McLaughlin scored the very first goal. Then Timo Meier scored TWO goals. One of them happened while a Devils player was sitting in the penalty box. That's like a hockey time-out, so the Devils had fewer players on the ice. And Timo scored anyway!" },
+        { "speaker": "biscuit", "text": "Sneaky! I didn't even see him coming, and I'm the puck!" },
+        { "speaker": "chris", "text": "And here's the coolest part. Jack Hughes scored a goal, and his brother Luke Hughes scored a goal too. Two brothers, both scoring in the same game! And Luke's goal was the one that won it." },
+        { "speaker": "biscuit", "text": "Rory, imagine you and your little sister both scoring goals on the same day. The house would go wild!" },
+        { "speaker": "chris", "text": "The Devils' goalie, Connor Hellebuyck, stopped seventeen shots." },
+        { "speaker": "biscuit", "text": "[grumbling] He stopped ME seventeen times. I need a nap." },
+        { "speaker": "chris", "text": "Now Rory, hold up BOTH hands. All ten fingers. That's how many games in a row the Devils have won. Ten!" },
+        { "speaker": "biscuit", "text": "[gasps] TEN?! They're on fire! Somebody get these guys a fire extinguisher!" },
+        { "speaker": "chris", "text": "Teams get points when they win, and the team with the most points is in first place. The Carolina Hurricanes are in first place in the Devils' group, and the Devils are just ONE point behind them!" },
+        { "speaker": "biscuit", "text": "It's a chase! Look out, Hurricanes, the Devils are coming!" },
+        { "speaker": "chris", "text": "The Devils rest today. Their next game is Tuesday, at home, against the New York Rangers." },
+        { "speaker": "chris", "text": "Okay, Rory, let's do every other game from yesterday! The Montreal Canadiens had five goals, and the Columbus Blue Jackets had two. The Canadiens win! The Pittsburgh Penguins had two, and the Tampa Bay Lightning had one. The Penguins win a close one! Over in Minnesota, the Wild had three, and the Winnipeg Jets had one. The Wild win! The Buffalo Sabres had three, and the Anaheim Ducks had two. The Sabres win!" },
+        { "speaker": "biscuit", "text": "So many close games! My heart can't take it. Wait. Do pucks have hearts?" },
+        { "speaker": "chris", "text": "Next up, the Utah Mammoth had SEVEN goals, and the Chicago Blackhawks had one. The Mammoth win!" },
+        { "speaker": "biscuit", "text": "A mammoth! That's a giant fuzzy elephant! No wonder they stomped." },
+        { "speaker": "chris", "text": "The Edmonton Oilers had one goal, and the Ottawa Senators had zero. Only one goal in the whole game! The Oilers win! The Toronto Maple Leafs had four, and the Vegas Golden Knights had three. The Maple Leafs win! And the Florida Panthers had five, and the Detroit Red Wings had four. The Florida Panthers win!" },
+        { "speaker": "biscuit", "text": "Wait a minute. The Panthers play HOCKEY?" },
+        { "speaker": "chris", "text": "The Florida Panthers do! Our Carolina Panthers play football. We'll get to them soon!" },
+        { "speaker": "chris", "text": "Now hold on to your helmet. The Dallas Stars had EIGHT goals, and the St. Louis Blues had four. That's twelve goals in one game! The Stars win!" },
+        { "speaker": "biscuit", "text": "Twelve?! My head hurts just thinking about it." },
+        { "speaker": "chris", "text": "The Washington Capitals had two, and the Colorado Avalanche had zero. The Capitals win! The Nashville Predators had three, and the Seattle Kraken had two. The Predators win! And the last one: the Vancouver Canucks had three, and the Los Angeles Kings had two. The Canucks win!" },
+        { "speaker": "chris", "text": "Hockey today: our hometown Carolina Hurricanes, the team the Devils are chasing, play the Boston Bruins this afternoon. And there are three more hockey games tonight." }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "Football! The ball is shaped like a giant egg, and nobody ever explains why." },
+        { "speaker": "chris", "text": "There was no football last night, Rory. But guess what? Our Carolina Panthers are in first place in their group!" },
+        { "speaker": "biscuit", "text": "First place! Somebody give Sir Purr a high five!" },
+        { "speaker": "chris", "text": "And today, the Panthers play at home against the New Orleans Saints, right after lunch. Keep pounding! There are thirteen football games today, and after your bedtime, the Buffalo Bills play the Green Bay Packers on Sunday Night Football." },
+        { "speaker": "biscuit", "text": "Thirteen games? That's more football than I have fingers. Wait. I don't have fingers." }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "Okay Rory, here's a good one. Why did the hockey player bring string to the game?" },
+        { "speaker": "chris", "text": "Hmm. I don't know, Biscuit. Why?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "So he could TIE the score!" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "Ha! Biscuit, that's terrible. I love it." },
+        { "speaker": "biscuit", "text": "Thank you, thank you. I'll be here all week." }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "This is our very first trivia question, Rory! Put on your thinking cap." },
+        { "speaker": "chris", "text": "Here it is. How many players does each hockey team have on the ice at one time?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "Think about it, and try counting them next time you watch a hockey game. You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "That's the game for today, Rory!" },
+        { "speaker": "both", "text": "Keep your stick on the ice and your smile on your face!" },
+        { "speaker": "chris", "text": "See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many players does each hockey team have on the ice at one time?",
+    "answer": "Six, including the goalie."
+  },
+  "joke": "Why did the hockey player bring string to the game? So he could TIE the score!"
+}

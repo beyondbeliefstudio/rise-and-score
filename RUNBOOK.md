@@ -14,8 +14,8 @@ All times are America/New_York. "Yesterday" means the calendar day before today 
 
 Collect, and save as `work/data.md` so the facts are written down before scripting:
 
-- Yesterday's final NHL scores, and today's NHL schedule with local start times.
-- Yesterday's final NFL scores (if any), and today's NFL schedule with local start times.
+- Every one of yesterday's final NHL scores (both teams and both goal totals for each game), and today's NHL schedule with local start times.
+- Every one of yesterday's final NFL scores, if any (both teams and both point totals), and today's NFL schedule with local start times.
 - If the New Jersey Devils played yesterday: the box score with scoring plays and goalie stats.
 - If the Carolina Panthers played yesterday: the box score with scoring plays.
 - NHL standings (Devils' division place, points, and the team in first) and NFL standings (Panthers' division place and record).
@@ -26,23 +26,23 @@ Use the sports data tool (scores, game_stats, standings) when it is available. O
 
 ## 3. Write the script
 
-Follow `prompt/show-rules.md` exactly, using `work/data.md` and `state.json`. Write `work/script.json` in the format the rules describe. Re-read every score, name, and time in the script against `work/data.md` before moving on.
+Follow `prompt/show-rules.md` exactly, using `work/data.md` and `state.json`. Write `work/script.json` in the segment format the rules describe, using `examples/2026-12-13.json` as the model for pacing and tone. Re-read every score, name, and time in the script against `work/data.md` before moving on.
 
 ## 4. Voice it
 
 Use the ElevenLabs connector.
 
 - Voice IDs and the model come from `config.json` (`voices.chris`, `voices.biscuit`, `ttsModel`).
-- For each line, call `creative_generate_speech` with `generations_count: 1`. Pass the `flow_id` from the first call to every later call so the whole episode lives on one flow.
-- A `"both"` line is generated twice, once per voice.
+- For each spoken line, call `creative_generate_speech` with `generations_count: 1`. Pass the `flow_id` from the first call to every later call so the whole episode lives on one flow.
+- A `"both"` line is generated twice, once per voice. Pause and sfx entries need no generation.
 - Never call a generation a second time to retry a line that is still running. Wait, then read results with `creative_get_generations` (up to 4 IDs per call). Only regenerate a line if its generation actually failed, and only once.
-- Download each finished line's `preview_url` with curl to `work/lines/NN.mp3` (two digits, script order), or `NN-chris.mp3` and `NN-biscuit.mp3` for a "both" line.
+- Download each finished line's `preview_url` with curl into `work/lines/`, named by segment index and line index within that segment, both two digits starting at 00: `SS-LL.mp3` (for example `01-04.mp3` is the fifth line of the hockey segment). A "both" line is `SS-LL-chris.mp3` and `SS-LL-biscuit.mp3`. Indexes count every entry in the segment's `lines` array, including pauses and sfx, so they match the script exactly.
 
 ## 5. Mix
 
-1. Write `work/manifest.json` in script order: `{ "file": ... }` per line, `{ "files": [chris, biscuit] }` for "both", `{ "pause": seconds }` for pauses.
-2. `node scripts/stitch-lines.mjs work/manifest.json work/raw.mp3`
-3. `node scripts/finish-episode.mjs work/raw.mp3 --intro assets/intro.mp3 --bed assets/bed.mp3 --outro assets/outro.mp3 --bed-volume <config.bedVolume> --out work/Rise-and-Score-YYYY-MM-DD.mp3`
+`node scripts/build-episode.mjs work/script.json work/lines work/Rise-and-Score-YYYY-MM-DD.mp3`
+
+This adds the intro jingle, each segment's sting and background music (set in `config.json` under `segments`), the joke rimshot, and the outro. It stops with a clear error if any line file is missing.
 
 ## 6. Publish and save state
 

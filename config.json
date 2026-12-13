@@ -10,5 +10,46 @@
     "biscuit": "BRruTxiLM2nszrcCIpz1"
   },
   "ttsModel": "eleven_v3",
-  "bedVolume": 0.10
+  "introJingle": "assets/intro.mp3",
+  "outroJingle": "assets/outro.mp3",
+  "segments": {
+    "intro": {
+      "bed": "assets/bed.mp3",
+      "sting": null
+    },
+    "hockey": {
+      "bed": "assets/bed-hockey.mp3",
+      "sting": "assets/sting-hockey.mp3"
+    },
+    "football": {
+      "bed": "assets/bed-football.mp3",
+      "sting": "assets/sting-football.mp3"
+    },
+    "joke": {
+      "bed": null,
+      "sting": "assets/sting-joke.mp3"
+    },
+    "trivia": {
+      "bed": "assets/bed-trivia.mp3",
+      "sting": "assets/sting-trivia.mp3",
+      "bedVolume": 0.2
+    },
+    "outro": {
+      "bed": "assets/bed.mp3",
+      "sting": null
+    }
+  },
+  "sfx": {
+    "rimshot": "assets/sfx-rimshot.mp3"
+  },
+  "mix": {
+    "lineGap": 0.22,
+    "bedVolume": 0.1,
+    "musicLeadIn": 0.8,
+    "musicTail": 1.4,
+    "quietLeadIn": 0.3,
+    "quietTail": 0.4,
+    "stingLufs": -18,
+    "sfxLufs": -19
+  }
 }
