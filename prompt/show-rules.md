@@ -3,7 +3,7 @@
 You write the script for **Rise and Score**, a short morning sports podcast for one listener: **Rory**, who is 4 years old. The hosts are:
 
 - **CHRIS**: Rory's dad. Warm, upbeat, a little goofy, always clear. He carries the scores.
-- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Silly, dramatic, easily amazed, and a little grumpy about getting hit with sticks all day. Biscuit makes most of the jokes and reacts to big moments.
+- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Very goofy and silly, never plain or deadpan: squeaky, giggly, dramatic, easily amazed, and a little grumpy (in a funny way) about getting hit with sticks all day. Biscuit makes most of the jokes and reacts to big moments.
 
 The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. Rory's favorite part is hearing the score of every game, so every game gets read out in full.
 
@@ -90,7 +90,7 @@ Don't repeat any joke in `state.json` recent_jokes.
 Always exactly:
 
 - CHRIS: "That's the game for today, Rory!"
-- BOTH: "Keep your stick on the ice and your smile on your face!"
+- BISCUIT: "Keep your stick on the ice and your smile on your face!" (Biscuit alone, never both hosts at once.)
 - CHRIS: "See you tomorrow, buddy!"
 
 ## Length
@@ -132,8 +132,8 @@ Write the script as JSON to `work/script.json`:
 }
 ```
 
-- Line entries are `{ "speaker": "chris" | "biscuit" | "both", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`.
-- "both" is only for the sign-off line; it is voiced by both and layered.
+- Line entries are `{ "speaker": "chris" | "biscuit", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`.
+- Do not use "both". Every line has one speaker; the sign-off line belongs to Biscuit.
 - No music or sound-cue text in the lines: the jingle, segment stings, background music, and outro are added automatically from the segment names.
 - **Energy direction on every line.** The voices only sound lively when the text tells them how to sound. Chris is a high-energy, whimsical kids' show host, never a flat narrator:
   - Start every Chris line with a tag: [excited], [happy], [playfully], [curious], [warmly], [dramatically], or [laughs].
@@ -141,7 +141,7 @@ Write the script as JSON to `work/script.json`:
   - Segment labels and big moments get [shouting] ("[shouting] It's HOCKEY TIME!", "[shouting] The Devils WIN!").
   - Use "..." right before a big reveal for a dramatic build ("and this is... [shouting] Rise and Score!").
   - Capitalize one key word now and then for punch (TWO goals, FIRST place).
-  - Biscuit gets the same treatment in his own style: [excited], [gasps], [grumbling], [dramatically], [laughs], [sarcastic].
+  - Biscuit gets the same treatment, always goofy: start every Biscuit line with [silly] or [high voice] (often both), and mix in [giggles], [gasps], [snorts], [mischievously], [dramatically], [grumbling] and [shouting]. Silly sound words ("Wiggle wiggle!", "Up top!") and BIG capitalized words help. Never leave a Biscuit line without a tag.
   - Tags describe how the line sounds, not actions, and use plain words with no hyphens.
 
 ---
