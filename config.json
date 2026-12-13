@@ -1,0 +1,14 @@
+{
+  "showTitle": "Rise and Score",
+  "showDescription": "A private morning sports show for Rory, with Chris and Biscuit.",
+  "siteUrl": "https://SET-ME.netlify.app",
+  "feedToken": "yx7KDYz8mD7TnfIe",
+  "keepEpisodes": 7,
+  "episodesInFeed": 1,
+  "voices": {
+    "chris": "KHR1pGATYBJzAVbGy2ct",
+    "biscuit": "BRruTxiLM2nszrcCIpz1"
+  },
+  "ttsModel": "eleven_v3",
+  "bedVolume": 0.10
+}

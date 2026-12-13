@@ -1,0 +1,16 @@
+{
+  "trivia_history": [
+    {
+      "date": "2026-12-13",
+      "question": "How many players does each hockey team have on the ice at one time?",
+      "answer": "Six, including the goalie."
+    }
+  ],
+  "recent_jokes": [
+    "Why did the hockey player bring string to the game? So he could TIE the score!"
+  ],
+  "team_facts": {
+    "devils_goalie": "Connor Hellebuyck (in net for the Devils on Dec 12, 2026)",
+    "panthers_mascot": "Sir Purr"
+  }
+}
