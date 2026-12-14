@@ -12,3 +12,12 @@ Rory's private morning sports show, made fresh every day by a Claude scheduled t
 - `public/`: what Netlify serves, including the podcast feed the Yoto card follows
 
 Netlify settings: no build command, publish directory `public`.
+
+## Yoto upload
+
+Each new episode is also uploaded straight to a Yoto playlist called "Rise and Score", so the MYO card plays a normal uploaded track instead of the podcast feed.
+
+- `netlify/functions/yoto-sync.mjs` runs every 10 minutes. When `episodes.json` has a new date it uploads the MP3 to Yoto, then on a later run puts the converted track on the playlist (same playlist every day).
+- `netlify/functions/yoto-web.mjs` serves the connect, status and manual sync pages at `/yoto/<feedToken>/connect|status|sync?key=<YOTO_ADMIN_KEY>`.
+- Netlify environment variables: `YOTO_CLIENT_ID` (public client from the Yoto developer dashboard, callback `https://rise-and-score-xyz.netlify.app/api/yoto/callback`, scopes `user:content:manage`, `family:library:view`, `offline_access`) and `YOTO_ADMIN_KEY`.
+- The rotating Yoto refresh token and sync state live in Netlify Blobs (store `yoto`), never in this repo.
