@@ -18,9 +18,15 @@ export default async (req) => {
       const err = url.searchParams.get("error_description") || url.searchParams.get("error");
       if (err) return page("Yoto", `<h1>Yoto said no</h1><p>${esc(err)}</p>`);
       await finishLogin(url.searchParams.get("code"), url.searchParams.get("state"));
-      return page("Connected", `<h1>Yoto is connected</h1><p>Rise and Score will now upload each new episode to a Yoto playlist called <b>Rise and Score</b>.</p><p><a class="btn" href="/yoto/${FEED_TOKEN}/status">See status</a></p>`);
+      return page("Connected", `<h1>Yoto is connected</h1><p>Rise and Score will now upload each new episode to a Yoto playlist called <b>Rise and Score</b>.</p><p>You can close this page.</p>`);
     }
 
+    // The repo is readable by others, so these pages also need a key that only lives in Netlify.
+    const key = url.searchParams.get("key") || "";
+    if (!process.env.YOTO_ADMIN_KEY || key !== process.env.YOTO_ADMIN_KEY) {
+      return new Response("Not found", { status: 404, headers: { "X-Robots-Tag": "noindex" } });
+    }
+    const k = `?key=${encodeURIComponent(key)}`;
     const action = url.pathname.split("/").pop();
     if (action === "connect") return Response.redirect(await startLogin(), 302);
 
@@ -28,7 +34,7 @@ export default async (req) => {
       let result;
       try { result = await syncStep(); } catch (e) { result = { status: "error", error: String(e.message || e) }; }
       await recordResult(result);
-      return page("Sync", `<h1>Sync step</h1><pre>${esc(JSON.stringify(result, null, 2))}</pre><p>Upload and playlist update happen in two steps a little apart. If it says "uploaded" or "converting", tap sync again in a minute.</p><p><a class="btn" href="/yoto/${FEED_TOKEN}/sync">Sync again</a></p>`);
+      return page("Sync", `<h1>Sync step</h1><pre>${esc(JSON.stringify(result, null, 2))}</pre><p>Upload and playlist update happen in two steps a little apart. If it says "uploaded" or "converting", tap sync again in a minute.</p><p><a class="btn" href="/yoto/${FEED_TOKEN}/sync${k}">Sync again</a></p>`);
     }
 
     const s = store();
@@ -40,7 +46,7 @@ export default async (req) => {
     return page("Status", `<h1>Rise and Score to Yoto</h1>
 <p>Connected to Yoto: <b>${connected ? "yes" : "no"}</b></p>
 <pre>${esc(JSON.stringify({ lastSynced: state?.lastSynced, lastSyncedAt: state?.lastSyncedAt, playlistCardId: state?.cardId, lastRun: last }, null, 2))}</pre>
-<p><a class="btn" href="/yoto/${FEED_TOKEN}/${connected ? "sync" : "connect"}">${connected ? "Sync now" : "Connect Yoto"}</a></p>`);
+<p><a class="btn" href="/yoto/${FEED_TOKEN}/${connected ? "sync" : "connect"}${k}">${connected ? "Sync now" : "Connect Yoto"}</a></p>`);
   } catch (e) {
     return page("Error", `<h1>Something went wrong</h1><pre>${esc(e.message || e)}</pre>`);
   }
