@@ -1,6 +1,6 @@
 // The few pages a person uses: connect Yoto once, see status, and push a sync step by hand.
 // They live under the same private token as the feed.
-import { startLogin, finishLogin, syncStep, recordResult, store, FEED_TOKEN, CALLBACK_PATH } from "../lib/yoto.mjs";
+import { startLogin, finishLogin, syncStep, refreshPlaylist, recordResult, store, FEED_TOKEN, CALLBACK_PATH } from "../lib/yoto.mjs";
 
 const page = (title, body) =>
   new Response(
@@ -29,6 +29,13 @@ export default async (req) => {
     const k = `?key=${encodeURIComponent(key)}`;
     const action = url.pathname.split("/").pop();
     if (action === "connect") return Response.redirect(await startLogin(), 302);
+
+    if (action === "refresh") {
+      let result;
+      try { result = await refreshPlaylist(); } catch (e) { result = { status: "error", error: String(e.message || e) }; }
+      await recordResult(result);
+      return page("Refresh", `<h1>Playlist refreshed</h1><pre>${esc(JSON.stringify(result, null, 2))}</pre>`);
+    }
 
     if (action === "sync") {
       let result;

@@ -156,20 +156,60 @@ export async function syncStep() {
   }
   const info = transcode.transcodedInfo || {};
 
-  if (!state.coverUrl) {
-    const img = await fetch(`${base}/f/${FEED_TOKEN}/cover.jpg`);
-    if (img.ok) {
-      const up = await api(token, "/media/coverImage/user/me/upload?autoconvert=true&coverType=default", {
-        method: "POST",
-        headers: { "Content-Type": "image/jpeg" },
-        body: new Uint8Array(await img.arrayBuffer()),
-      });
-      state.coverUrl = up?.coverImage?.mediaUrl || null;
-    }
-  }
+  state.lastTrack = { date: latest, title: meta[latest], sha: transcode.transcodedSha256, info: transcode.transcodedInfo || {} };
+  const saved = await savePlaylist(token, state, base);
+  state.cardId = saved?.card?.cardId || state.cardId;
+  state.lastSynced = latest;
+  state.lastSyncedAt = new Date().toISOString();
+  delete state.pending;
+  await s.setJSON("state", state);
+  return { status: "synced", date: latest, cardId: state.cardId };
+}
 
-  const day = new Date(`${latest}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
-  const title = `${day}: ${meta[latest]}`;
+// Uploads a PNG to Yoto once per day number and remembers its id.
+async function dayIcon(token, state, base, date) {
+  const day = Number(date.slice(8, 10));
+  state.icons = state.icons || {};
+  if (state.icons[day]) return state.icons[day];
+  try {
+    const img = await fetch(`${base}/icons/day-${String(day).padStart(2, "0")}.png`);
+    if (!img.ok) return null;
+    const up = await api(token, `/media/displayIcons/user/me/upload?autoConvert=false&filename=rise-and-score-day-${day}`, {
+      method: "POST",
+      headers: { "Content-Type": "image/png" },
+      body: new Uint8Array(await img.arrayBuffer()),
+    });
+    const id = up?.displayIcon?.mediaId;
+    if (id) state.icons[day] = `yoto:#${id}`;
+    return state.icons[day] || null;
+  } catch (e) {
+    console.error("day icon upload failed", e);
+    return null; // an icon problem never blocks the episode
+  }
+}
+
+// Writes the playlist from state.lastTrack: one track, today's title, cover and day-number icon.
+async function savePlaylist(token, state, base) {
+  const t = state.lastTrack;
+  if (!state.coverUrl) {
+    try {
+      const img = await fetch(`${base}/f/${FEED_TOKEN}/cover.jpg`);
+      if (img.ok) {
+        const up = await api(token, "/media/coverImage/user/me/upload?autoconvert=true&coverType=default", {
+          method: "POST",
+          headers: { "Content-Type": "image/jpeg" },
+          body: new Uint8Array(await img.arrayBuffer()),
+        });
+        state.coverUrl = up?.coverImage?.mediaUrl || null;
+      }
+    } catch (e) { console.error("cover upload failed", e); }
+  }
+  const icon = await dayIcon(token, state, base, t.date);
+  const display = icon ? { display: { icon16x16: icon } } : {};
+
+  const dayName = new Date(`${t.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+  const title = `${dayName}: ${t.title}`;
+  const info = t.info || {};
   const duration = Math.round(info.duration || 0);
   const fileSize = info.fileSize || 0;
   const body = {
@@ -178,17 +218,19 @@ export async function syncStep() {
       chapters: [{
         key: "01",
         title,
-        overlayLabel: "1",
+        overlayLabel: String(Number(t.date.slice(8, 10))),
+        ...display,
         tracks: [{
           key: "01",
           title,
-          trackUrl: `yoto:#${transcode.transcodedSha256}`,
+          trackUrl: `yoto:#${t.sha}`,
           duration,
           fileSize,
           channels: info.channels || "mono",
           format: info.format || "mp3",
           type: "audio",
-          overlayLabel: "1",
+          overlayLabel: String(Number(t.date.slice(8, 10))),
+          ...display,
         }],
       }],
     },
@@ -199,14 +241,33 @@ export async function syncStep() {
     },
   };
   if (state.cardId) body.cardId = state.cardId;
-  const saved = await api(token, "/content", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  return api(token, "/content", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+}
 
+// Re-saves today's playlist (title, cover, icon) without uploading the audio again.
+export async function refreshPlaylist() {
+  const s = store();
+  const state = (await s.get("state", { type: "json" })) || {};
+  if (!state.cardId) return { status: "nothing-to-refresh" };
+  const token = await accessToken();
+  if (!state.lastTrack && state.lastSynced) {
+    // Playlists saved before lastTrack existed: read the current track back from Yoto.
+    const got = await api(token, `/content/${state.cardId}`);
+    const tr = got?.card?.content?.chapters?.[0]?.tracks?.[0];
+    if (!tr?.trackUrl) return { status: "nothing-to-refresh" };
+    const metaRes = await fetch(`${siteBase()}/f/${FEED_TOKEN}/episodes.json`, { cache: "no-store" });
+    const meta = metaRes.ok ? await metaRes.json() : {};
+    state.lastTrack = {
+      date: state.lastSynced,
+      title: meta[state.lastSynced] || tr.title,
+      sha: tr.trackUrl.replace(/^yoto:#/, ""),
+      info: { duration: tr.duration, fileSize: tr.fileSize, channels: tr.channels, format: tr.format },
+    };
+  }
+  const saved = await savePlaylist(token, state, siteBase());
   state.cardId = saved?.card?.cardId || state.cardId;
-  state.lastSynced = latest;
-  state.lastSyncedAt = new Date().toISOString();
-  delete state.pending;
   await s.setJSON("state", state);
-  return { status: "synced", date: latest, cardId: state.cardId };
+  return { status: "refreshed", date: state.lastTrack.date, cardId: state.cardId, icon: state.icons?.[Number(state.lastTrack.date.slice(8, 10))] || null };
 }
 
 export async function recordResult(result) {
