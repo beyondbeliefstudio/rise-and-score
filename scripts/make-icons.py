@@ -76,3 +76,94 @@ if __name__ == "__main__":
     style = sys.argv[1]; out = sys.argv[2] if len(sys.argv) > 2 else "public/icons"
     for n in range(1, 32):
         STYLES[style](n).save(f"{out}/day-{n:02d}.png")
+
+
+# Segment icons for the Yoto chapters. Each map is 16x16; letters map to colors below.
+SEGMENTS = {
+  "hockey": ([
+    "SS............SS",
+    "SS............SS",
+    ".SS..........SS.",
+    "..SS........SS..",
+    "...SS......SS...",
+    "....SS....SS....",
+    ".....SS..SS.....",
+    "......SSSS......",
+    "......SSSS......",
+    ".....SS..SS.....",
+    "....SS....SS....",
+    "...SS......SS...",
+    "..SS..GGGG..SS..",
+    "TTTS.PPPPPP.STTT",
+    "TTT..PPPPPP..TTT",
+    "......PPPP......",
+  ], {"S": (214, 160, 92, 255), "T": (25, 25, 25, 255), "P": (20, 20, 22, 255), "G": (110, 110, 118, 255)}),
+  "football": ([
+    "................",
+    "................",
+    "................",
+    ".....DDDDDD.....",
+    "...DDBBBBBBDD...",
+    "..DBWBBBBBBWBD..",
+    ".DBBWBBWBWBWBBD.",
+    "DBBBWBWWWWWWBBBD",
+    "DBBBWBBWBWBWBBBD",
+    ".DBBWBBBBBBBWBD.",
+    "..DBWBBBBBBWBD..",
+    "...DDBBBBBBDD...",
+    ".....DDDDDD.....",
+    "................",
+    "................",
+    "................",
+  ], {"D": (92, 46, 18, 255), "B": (150, 78, 32, 255), "W": (255, 255, 255, 255)}),
+  "joke": ([
+    ".....OOOOOO.....",
+    "...OOYYYYYYOO...",
+    "..OYYYYYYYYYYO..",
+    ".OYYYYYYYYYYYYO.",
+    ".OYYKYYYYYYKYYO.",
+    "OYYKYKYYYYKYKYYO",
+    "OYYYYYYYYYYYYYYO",
+    "OYYYYYYYYYYYYYYO",
+    "OYYKKKKKKKKKKYYO",
+    "OYYKMMMMMMMMKYYO",
+    ".OYYKMMRRMMKYYO.",
+    ".OYYYKMRRMKYYYO.",
+    "..OYYYKKKKYYYO..",
+    "...OOYYYYYYOO...",
+    ".....OOOOOO.....",
+    "................",
+  ], {"O": (214, 150, 20, 255), "Y": (255, 206, 52, 255), "K": (60, 30, 20, 255), "M": (120, 30, 40, 255), "R": (240, 90, 110, 255)}),
+  "trivia": ([
+    "..LLLLLLLLLLLL..",
+    ".LLLLLLLLLLLLLL.",
+    "LLLLLWWWWWLLLLLL",
+    "LLLLWWLLLWWLLLLL",
+    "LLLLWWLLLWWLLLLL",
+    "LLLLLLLLWWLLLLLL",
+    "LLLLLLLWWLLLLLLL",
+    "LLLLLLWWLLLLLLLL",
+    "LLLLLLWWLLLLLLLL",
+    "LLLLLLLLLLLLLLLL",
+    "LLLLLLWWLLLLLLLL",
+    ".LLLLLWWLLLLLLL.",
+    "..LLLLLLLLLLLL..",
+    "...LLL..........",
+    "..LL............",
+    ".L..............",
+  ], {"L": (124, 92, 220, 255), "W": (255, 255, 255, 255)}),
+}
+
+def segment_icon(name):
+    rows, colors = SEGMENTS[name]
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); px = img.load()
+    for y, row in enumerate(rows):
+        assert len(row) == 16, (name, y, len(row))
+        for x, ch in enumerate(row):
+            if ch in colors: px[x, y] = colors[ch]
+    return img
+
+if __name__ == "__main__":
+    out = sys.argv[2] if len(sys.argv) > 2 else "public/icons"
+    for name in SEGMENTS:
+        segment_icon(name).save(f"{out}/seg-{name}.png")

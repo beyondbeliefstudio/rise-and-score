@@ -6,9 +6,11 @@
 // - Re-encodes to a small mono MP3 (speech doesn't need more, and it keeps the repo small).
 // - Keeps only the newest `keepEpisodes` files (config.json), deleting older ones.
 // - Rewrites feed.xml with the newest `episodesInFeed` episodes.
+// - If build-episode.mjs left a "<episode>-chapters" folder, publishes one file per segment
+//   to episodes/<date>/ and lists them in chapters.json, so Yoto gets one chapter per segment.
 
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, statSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, statSync, copyFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const [src, date, title] = process.argv.slice(2);
@@ -35,10 +37,36 @@ execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", src, .
   "-metadata", `title=${title}`, "-metadata", `artist=${config.showTitle}`, "-metadata", `album=${config.showTitle}`,
   epFile], { stdio: "inherit" });
 
-// Prune old episodes.
+// Chapter files (one per segment), if the mixer made them.
+const chapSrc = src.replace(/\.mp3$/, "") + "-chapters";
+const chapPath = join(feedDir, "chapters.json");
+let chapMeta = {};
+try { chapMeta = JSON.parse(readFileSync(chapPath, "utf8")); } catch {}
+if (existsSync(join(chapSrc, "chapters.json"))) {
+  const list = JSON.parse(readFileSync(join(chapSrc, "chapters.json"), "utf8"));
+  const dayDir = join(epDir, date);
+  rmSync(dayDir, { recursive: true, force: true });
+  mkdirSync(dayDir, { recursive: true });
+  for (const c of list) {
+    execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", join(chapSrc, c.file),
+      "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k", "-metadata", `title=${c.segment}`, "-metadata", `album=${config.showTitle}`,
+      join(dayDir, c.file)], { stdio: "inherit" });
+  }
+  chapMeta[date] = list.map((c) => ({ segment: c.segment, file: `${date}/${c.file}`, duration: c.duration }));
+  console.log(`Published ${list.length} chapters`);
+} else {
+  delete chapMeta[date];
+}
+
+// Prune old episodes (and their chapter folders).
 const episodes = readdirSync(epDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.mp3$/.test(f)).sort().reverse();
 for (const old of episodes.slice(config.keepEpisodes)) rmSync(join(epDir, old));
 const kept = episodes.slice(0, config.keepEpisodes);
+for (const d of readdirSync(epDir)) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !kept.includes(`${d}.mp3`)) rmSync(join(epDir, d), { recursive: true, force: true });
+}
+for (const d of Object.keys(chapMeta)) if (!kept.includes(`${d}.mp3`)) delete chapMeta[d];
+writeFileSync(chapPath, JSON.stringify(chapMeta, null, 2) + "\n");
 
 // Episode titles live in episodes.json next to the feed.
 const metaPath = join(feedDir, "episodes.json");

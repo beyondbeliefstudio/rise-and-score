@@ -61,11 +61,11 @@ Use the ElevenLabs connector.
 
 `node scripts/build-episode.mjs work/script.json work/lines work/Rise-and-Score-YYYY-MM-DD.mp3`
 
-This adds the intro jingle, each segment's sting and background music (set in `config.json` under `segments`), the joke rimshot, and the outro. It stops with a clear error if any line file is missing.
+This adds the intro jingle, each segment's sting and background music (set in `config.json` under `segments`), the joke rimshot, and the outro. It stops with a clear error if any line file is missing. It also cuts the finished episode into one file per segment in `work/Rise-and-Score-YYYY-MM-DD-chapters/` (intro, hockey, football, joke, trivia, outro), which become separate chapters on Rory's Yoto card.
 
 ## 6. Publish and save state
 
-1. `node scripts/publish.mjs work/Rise-and-Score-YYYY-MM-DD.mp3 YYYY-MM-DD "<script title>"`
+1. `node scripts/publish.mjs work/Rise-and-Score-YYYY-MM-DD.mp3 YYYY-MM-DD "<script title>"` (it picks up the chapters folder automatically and publishes the chapter files too)
 2. Update `state.json`: append `{ date, question, answer }` from the script's trivia to `trivia_history`, and add the joke to the front of `recent_jokes` (keep the newest 30).
 3. Commit (`Episode YYYY-MM-DD`) and push to `main`. Netlify deploys the feed, and within about 20 minutes the Yoto uploader puts the new episode on the Rise and Score playlist.
 

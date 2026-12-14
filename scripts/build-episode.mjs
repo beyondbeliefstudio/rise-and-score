@@ -12,7 +12,7 @@
 // a short music lead-in and tail, and a sting before it. config.json maps segments to assets.
 
 import { execFileSync, spawnSync } from "node:child_process";
-import { readFileSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, existsSync, mkdtempSync, rmSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
@@ -139,18 +139,47 @@ try {
 
   pieces.push(leveled(config.outroJingle, "outro", mix.stingLufs));
 
-  // Cue sheet: where each piece starts, for checking the mix by ear.
+  // Cue sheet, plus which pieces belong to which chapter (one chapter per segment):
+  // the intro jingle opens the first chapter, each sting opens its own segment's chapter,
+  // and the outro jingle closes the last one.
   let t = 0;
+  const bounds = [];
+  let pieceIdx = 0;
+  const startOf = [];
   for (const p of pieces) {
     const d = dur(p);
     console.log(`  ${t.toFixed(1).padStart(6)}s  ${p.split("/").pop().replace(".wav", "")} (${d.toFixed(1)}s)`);
+    startOf.push(t);
     t += d;
   }
+  const total = t;
+  // piece order: intro jingle, then per segment [sting?, mix], then outro jingle
+  let k = 1;
+  script.segments.forEach((s, i) => {
+    const seg = segCfg[s.segment];
+    bounds.push({ segment: s.segment, start: i === 0 ? 0 : startOf[k] });
+    k += seg.sting ? 2 : 1;
+  });
 
   const inputs = pieces.flatMap((p) => ["-i", p]);
   const graph = pieces.map((_, i) => `[${i}:a]${FMT}[p${i}];`).join("") + pieces.map((_, i) => `[p${i}]`).join("") + `concat=n=${pieces.length}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11[out]`;
-  ff([...inputs, "-filter_complex", graph, "-map", "[out]", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k", out]);
+  const master = join(work, "master.wav");
+  ff([...inputs, "-filter_complex", graph, "-map", "[out]", "-ar", "44100", master]);
+  ff(["-i", master, "-c:a", "libmp3lame", "-b:a", "192k", out]);
   console.log(`\nSaved ${out} (${dur(out).toFixed(1)}s)`);
+
+  // Chapter files, cut from the same mastered audio so levels match the full episode.
+  const chapDir = out.replace(/\.mp3$/, "") + "-chapters";
+  rmSync(chapDir, { recursive: true, force: true });
+  mkdirSync(chapDir, { recursive: true });
+  const chapters = bounds.map((b, i) => {
+    const end = i + 1 < bounds.length ? bounds[i + 1].start : total;
+    const file = `${pad2(i + 1)}-${b.segment}.mp3`;
+    ff(["-ss", b.start.toFixed(3), "-t", (end - b.start).toFixed(3), "-i", master, "-c:a", "libmp3lame", "-b:a", "192k", join(chapDir, file)]);
+    return { segment: b.segment, file, start: +b.start.toFixed(3), duration: +(end - b.start).toFixed(3) };
+  });
+  writeFileSync(join(chapDir, "chapters.json"), JSON.stringify(chapters, null, 2) + "\n");
+  console.log(`Chapters: ${chapters.map((c) => `${c.segment} ${c.duration.toFixed(0)}s`).join(", ")}`);
 } finally {
   rmSync(work, { recursive: true, force: true });
 }

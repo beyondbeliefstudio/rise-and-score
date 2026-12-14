@@ -116,8 +116,8 @@ export async function api(token, path, opts = {}) {
 }
 
 // One step of the daily sync. Each call stays well under Netlify's 30 second limit:
-//  1. a new episode is on the site -> upload its MP3 to Yoto and remember the upload
-//  2. on a later call, once Yoto has finished converting it -> put it on the playlist
+//  1. a new episode is on the site -> upload its MP3s (one per segment) and remember the uploads
+//  2. on a later call, once Yoto has converted them all -> put them on the playlist as chapters
 export async function syncStep() {
   const s = store();
   const state = (await s.get("state", { type: "json" })) || {};
@@ -133,65 +133,96 @@ export async function syncStep() {
 
   const token = await accessToken();
 
-  // Step 1: upload.
-  if (!state.pending || state.pending.date !== latest || Date.now() - state.pending.at > 3 * 60 * 60 * 1000) {
-    const { upload } = await api(token, "/media/transcode/audio/uploadUrl");
-    if (!upload?.uploadUrl) throw new Error("Yoto gave no upload URL");
-    const mp3 = await fetch(`${base}/f/${FEED_TOKEN}/episodes/${latest}.mp3`, { cache: "no-store" });
-    if (!mp3.ok) throw new Error(`Could not fetch episode MP3 (${mp3.status})`);
-    const bytes = new Uint8Array(await mp3.arrayBuffer());
-    const put = await fetch(upload.uploadUrl, { method: "PUT", headers: { "Content-Type": "audio/mpeg" }, body: bytes });
-    if (!put.ok) throw new Error(`Upload to Yoto failed ${put.status}`);
-    state.pending = { date: latest, uploadId: upload.uploadId, at: Date.now() };
+  // Which files make up this episode: one per segment when chapters.json lists them,
+  // otherwise the single full-episode MP3.
+  let parts = [{ segment: null, file: `${latest}.mp3` }];
+  try {
+    const cr = await fetch(`${base}/f/${FEED_TOKEN}/chapters.json`, { cache: "no-store" });
+    if (cr.ok) {
+      const list = (await cr.json())[latest];
+      if (Array.isArray(list) && list.length) parts = list.map((c) => ({ segment: c.segment, file: c.file }));
+    }
+  } catch {}
+
+  // Step 1: upload every part.
+  if (!state.pending || state.pending.date !== latest || !state.pending.uploads || Date.now() - state.pending.at > 3 * 60 * 60 * 1000) {
+    const uploads = await Promise.all(parts.map(async (p) => {
+      const { upload } = await api(token, "/media/transcode/audio/uploadUrl");
+      if (!upload?.uploadUrl) throw new Error("Yoto gave no upload URL");
+      const mp3 = await fetch(`${base}/f/${FEED_TOKEN}/episodes/${p.file}`, { cache: "no-store" });
+      if (!mp3.ok) throw new Error(`Could not fetch ${p.file} (${mp3.status})`);
+      const put = await fetch(upload.uploadUrl, { method: "PUT", headers: { "Content-Type": "audio/mpeg" }, body: new Uint8Array(await mp3.arrayBuffer()) });
+      if (!put.ok) throw new Error(`Upload of ${p.file} to Yoto failed ${put.status}`);
+      return { segment: p.segment, uploadId: upload.uploadId };
+    }));
+    state.pending = { date: latest, uploads, at: Date.now() };
     await s.setJSON("state", state);
-    return { status: "uploaded", date: latest };
+    return { status: "uploaded", date: latest, parts: uploads.length };
   }
 
-  // Step 2: wait for Yoto to convert it, then update the playlist.
-  const res = await api(token, `/media/upload/${state.pending.uploadId}/transcoded?loudnorm=false`);
-  const transcode = res.transcode;
-  if (!transcode?.transcodedSha256) {
-    // Include a short peek at Yoto's answer so a stuck conversion can be diagnosed.
-    return { status: "converting", date: latest, uploadedAt: new Date(state.pending.at).toISOString(), yoto: JSON.stringify(res).slice(0, 600) };
+  // Step 2: wait for Yoto to convert every part, then update the playlist.
+  const results = await Promise.all(state.pending.uploads.map((u) =>
+    api(token, `/media/upload/${u.uploadId}/transcoded?loudnorm=false`).then((r) => ({ u, t: r.transcode }))));
+  const waiting = results.filter((r) => !r.t?.transcodedSha256);
+  if (waiting.length) {
+    return { status: "converting", date: latest, waitingOn: waiting.length, of: results.length, uploadedAt: new Date(state.pending.at).toISOString() };
   }
-  const info = transcode.transcodedInfo || {};
 
-  state.lastTrack = { date: latest, title: meta[latest], sha: transcode.transcodedSha256, info: transcode.transcodedInfo || {} };
+  state.lastTrack = {
+    date: latest,
+    title: meta[latest],
+    parts: results.map((r) => ({ segment: r.u.segment, sha: r.t.transcodedSha256, info: r.t.transcodedInfo || {} })),
+  };
   const saved = await savePlaylist(token, state, base);
   state.cardId = saved?.card?.cardId || state.cardId;
   state.lastSynced = latest;
   state.lastSyncedAt = new Date().toISOString();
   delete state.pending;
   await s.setJSON("state", state);
-  return { status: "synced", date: latest, cardId: state.cardId };
+  return { status: "synced", date: latest, chapters: state.lastTrack.parts.length, cardId: state.cardId };
 }
 
-// Uploads a PNG to Yoto once per day number and remembers its id.
-async function dayIcon(token, state, base, date) {
-  const day = Number(date.slice(8, 10));
-  // Changing config.iconSet (after redrawing public/icons) makes every day re-upload once.
+// Uploads an icon PNG to Yoto once and remembers its id under `key`.
+// Changing config.iconSet (after redrawing public/icons) makes every icon re-upload once.
+async function iconFor(token, state, base, key, path) {
   const set = config.iconSet || "default";
   if (state.iconSet !== set) { state.icons = {}; state.iconSet = set; }
   state.icons = state.icons || {};
-  if (state.icons[day]) return state.icons[day];
+  if (state.icons[key]) return state.icons[key];
   try {
-    const img = await fetch(`${base}/icons/day-${String(day).padStart(2, "0")}.png`);
+    const img = await fetch(`${base}/icons/${path}`);
     if (!img.ok) return null;
-    const up = await api(token, `/media/displayIcons/user/me/upload?autoConvert=false&filename=rise-and-score-day-${day}`, {
+    const up = await api(token, `/media/displayIcons/user/me/upload?autoConvert=false&filename=rise-and-score-${encodeURIComponent(String(key))}`, {
       method: "POST",
       headers: { "Content-Type": "image/png" },
       body: new Uint8Array(await img.arrayBuffer()),
     });
     const id = up?.displayIcon?.mediaId;
-    if (id) state.icons[day] = `yoto:#${id}`;
-    return state.icons[day] || null;
+    if (id) state.icons[key] = `yoto:#${id}`;
+    return state.icons[key] || null;
   } catch (e) {
-    console.error("day icon upload failed", e);
+    console.error("icon upload failed", key, e);
     return null; // an icon problem never blocks the episode
   }
 }
 
-// Writes the playlist from state.lastTrack: one track, today's title, cover and day-number icon.
+const dayIcon = (token, state, base, date) => {
+  const day = Number(date.slice(8, 10));
+  return iconFor(token, state, base, day, `day-${String(day).padStart(2, "0")}.png`);
+};
+
+// Chapter names and icons by segment. Intro and outro use the day-of-month jersey.
+const SEGMENT_INFO = {
+  intro: { title: "Good Morning!", icon: "day" },
+  hockey: { title: "Hockey Scores", icon: "seg-hockey.png" },
+  football: { title: "Football Scores", icon: "seg-football.png" },
+  joke: { title: "Joke Time", icon: "seg-joke.png" },
+  trivia: { title: "Trivia Time", icon: "seg-trivia.png" },
+  outro: { title: "See You Tomorrow!", icon: "day" },
+};
+
+// Writes the playlist from state.lastTrack: one chapter per segment (or one track for
+// older single-file episodes), with the cover art and per-chapter icons.
 async function savePlaylist(token, state, base) {
   const t = state.lastTrack;
   if (!state.coverUrl) {
@@ -207,40 +238,42 @@ async function savePlaylist(token, state, base) {
       }
     } catch (e) { console.error("cover upload failed", e); }
   }
-  const icon = await dayIcon(token, state, base, t.date);
-  const display = icon ? { display: { icon16x16: icon } } : {};
 
+  const parts = t.parts || [{ segment: null, sha: t.sha, info: t.info }];
   const dayName = new Date(`${t.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
-  const title = `${dayName}: ${t.title}`;
-  const info = t.info || {};
-  const duration = Math.round(info.duration || 0);
-  const fileSize = info.fileSize || 0;
+  const episodeTitle = `${dayName}: ${t.title}`;
+  const dayIconRef = await dayIcon(token, state, base, t.date);
+
+  let totalDuration = 0, totalSize = 0;
+  const chapters = [];
+  for (const [i, p] of parts.entries()) {
+    const segInfo = SEGMENT_INFO[p.segment];
+    const icon = !segInfo || segInfo.icon === "day" ? dayIconRef : await iconFor(token, state, base, `seg-${p.segment}`, segInfo.icon);
+    const display = icon ? { display: { icon16x16: icon } } : {};
+    const title = !segInfo ? episodeTitle : p.segment === "intro" ? `${dayName}: ${segInfo.title}` : segInfo.title;
+    const info = p.info || {};
+    const duration = Math.round(info.duration || 0);
+    const fileSize = info.fileSize || 0;
+    totalDuration += duration; totalSize += fileSize;
+    const key = String(i + 1).padStart(2, "0");
+    const label = parts.length > 1 ? String(i + 1) : String(Number(t.date.slice(8, 10)));
+    chapters.push({
+      key, title, overlayLabel: label, ...display,
+      tracks: [{
+        key: "01", title, trackUrl: `yoto:#${p.sha}`, duration, fileSize,
+        channels: info.channels || "mono", format: info.format || "mp3", type: "audio",
+        overlayLabel: label, ...display,
+      }],
+    });
+  }
+
   const body = {
     title: SHOW_TITLE,
-    content: {
-      chapters: [{
-        key: "01",
-        title,
-        overlayLabel: String(Number(t.date.slice(8, 10))),
-        ...display,
-        tracks: [{
-          key: "01",
-          title,
-          trackUrl: `yoto:#${t.sha}`,
-          duration,
-          fileSize,
-          channels: info.channels || "mono",
-          format: info.format || "mp3",
-          type: "audio",
-          overlayLabel: String(Number(t.date.slice(8, 10))),
-          ...display,
-        }],
-      }],
-    },
+    content: { chapters },
     metadata: {
-      description: `${title}. ${config.showDescription}`,
+      description: `${episodeTitle}. ${config.showDescription}`,
       ...(state.coverUrl ? { cover: { imageL: state.coverUrl } } : {}),
-      media: { duration, fileSize, readableFileSize: Math.round((fileSize / 1024 / 1024) * 10) / 10 },
+      media: { duration: totalDuration, fileSize: totalSize, readableFileSize: Math.round((totalSize / 1024 / 1024) * 10) / 10 },
     },
   };
   if (state.cardId) body.cardId = state.cardId;
