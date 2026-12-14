@@ -169,6 +169,9 @@ export async function syncStep() {
 // Uploads a PNG to Yoto once per day number and remembers its id.
 async function dayIcon(token, state, base, date) {
   const day = Number(date.slice(8, 10));
+  // Changing config.iconSet (after redrawing public/icons) makes every day re-upload once.
+  const set = config.iconSet || "default";
+  if (state.iconSet !== set) { state.icons = {}; state.iconSet = set; }
   state.icons = state.icons || {};
   if (state.icons[day]) return state.icons[day];
   try {

@@ -54,5 +54,6 @@
     "lineLufs": -18,
     "lineMaxGain": 4
   },
-  "coverImage": "assets/cover.jpg"
+  "coverImage": "assets/cover.jpg",
+  "iconSet": "hockey-1"
 }
