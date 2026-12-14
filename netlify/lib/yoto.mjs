@@ -11,7 +11,9 @@ const LOGIN = "https://login.yotoplay.com";
 const API = "https://api.yotoplay.com";
 const SCOPES = "user:content:manage family:library:view offline_access";
 
-export const store = () => getStore("yoto");
+// Strong consistency: the refresh token rotates on every use, so a stale read would
+// replay an old token and Yoto would revoke the whole login.
+export const store = () => getStore({ name: "yoto", consistency: "strong" });
 
 export function siteBase() {
   return (process.env.URL || config.siteUrl).replace(/\/$/, "");
@@ -57,7 +59,7 @@ export async function finishLogin(code, state) {
     redirect_uri: siteBase() + CALLBACK_PATH,
   });
   if (!tokens.refresh_token) throw new Error("Yoto did not return a refresh token (offline_access missing?)");
-  await s.set("refresh-token", tokens.refresh_token);
+  await saveTokens(s, tokens);
 }
 
 async function tokenRequest(body) {
@@ -71,13 +73,33 @@ async function tokenRequest(body) {
   return json;
 }
 
-// Refresh tokens are single use, so the new one is saved before anything else happens.
+function jwtExp(token) {
+  try { return JSON.parse(Buffer.from(token.split(".")[1], "base64url").toString()).exp * 1000; } catch { return 0; }
+}
+
+async function saveTokens(s, tokens) {
+  if (tokens.refresh_token) await s.set("refresh-token", tokens.refresh_token);
+  const exp = jwtExp(tokens.access_token) || Date.now() + (tokens.expires_in || 3600) * 1000;
+  await s.setJSON("access-token", { token: tokens.access_token, exp });
+}
+
+// Reuse the access token until it is close to expiring, so the single-use refresh token
+// is spent as rarely as possible, and save the new one before anything else happens.
 export async function accessToken() {
   const s = store();
+  const cached = await s.get("access-token", { type: "json" });
+  if (cached?.token && cached.exp - Date.now() > 10 * 60 * 1000) return cached.token;
   const refresh = await s.get("refresh-token");
   if (!refresh) throw new Error("Not connected to Yoto yet. Open the connect link once.");
-  const tokens = await tokenRequest({ grant_type: "refresh_token", client_id: clientId(), refresh_token: refresh });
-  if (tokens.refresh_token) await s.set("refresh-token", tokens.refresh_token);
+  let tokens;
+  try {
+    tokens = await tokenRequest({ grant_type: "refresh_token", client_id: clientId(), refresh_token: refresh });
+  } catch (e) {
+    // A rejected refresh token never comes back; clear it so the status page asks to reconnect.
+    if (/token error 4\d\d/.test(e.message)) { await s.delete("refresh-token"); await s.delete("access-token"); }
+    throw e;
+  }
+  await saveTokens(s, tokens);
   return tokens.access_token;
 }
 
