@@ -4,9 +4,15 @@
       "date": "2026-12-13",
       "question": "How many players does each hockey team have on the ice at one time?",
       "answer": "Six, including the goalie."
+    },
+    {
+      "date": "2026-12-14",
+      "question": "What is the machine that cleans the ice called?",
+      "answer": "A Zamboni."
     }
   ],
   "recent_jokes": [
+    "Why is a hockey rink always so cold? Because it's full of FANS!",
     "Why did the hockey player bring string to the game? So he could TIE the score!"
   ],
   "team_facts": {
