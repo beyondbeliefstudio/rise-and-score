@@ -148,8 +148,12 @@ export async function syncStep() {
   }
 
   // Step 2: wait for Yoto to convert it, then update the playlist.
-  const { transcode } = await api(token, `/media/upload/${state.pending.uploadId}/transcoded?loudnorm=false`);
-  if (!transcode?.transcodedSha256) return { status: "converting", date: latest };
+  const res = await api(token, `/media/upload/${state.pending.uploadId}/transcoded?loudnorm=false`);
+  const transcode = res.transcode;
+  if (!transcode?.transcodedSha256) {
+    // Include a short peek at Yoto's answer so a stuck conversion can be diagnosed.
+    return { status: "converting", date: latest, uploadedAt: new Date(state.pending.at).toISOString(), yoto: JSON.stringify(res).slice(0, 600) };
+  }
   const info = transcode.transcodedInfo || {};
 
   if (!state.coverUrl) {
