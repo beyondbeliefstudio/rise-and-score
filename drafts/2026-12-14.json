@@ -1,0 +1,93 @@
+{
+  "title": "Rise and Score: Monday, December 14",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Monday, December fourteenth, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I slid around on the ice ALL weekend... [dramatically] and my bottom is STILL cold!" },
+        { "speaker": "chris", "text": "[laughs] Poor Biscuit. [excited] Today we've got hockey scores, a GIANT Panthers win, a joke, AND a trivia question!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Eat your breakfast, Rory! [excited] It's a BIG one!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [silly] Hooray! [giggles] Let's find out who whacked me the most!" },
+        { "speaker": "chris", "text": "[playfully] First, our team, the New Jersey Devils. [happy] The Devils took a rest day yesterday. No game! [warmly] Even hockey players need a break sometimes." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] A rest day! [dramatically] I LOVE rest days! [snorts] Nobody hits me with a stick when I'm resting." },
+        { "speaker": "chris", "text": "[excited] And remember, Rory, the Devils have won TEN games in a row! [happy] Hold up all ten fingers! [playfully] They didn't play yesterday, so the streak is still... [shouting] TEN!" },
+        { "speaker": "biscuit", "text": "[high voice] [excited] Ten fingers, ten wins! [silly] Wiggle them all, Rory! Wiggle wiggle wiggle!" },
+        { "speaker": "chris", "text": "[curious] Now, the big chase! [warmly] Teams get points when they win, and the team with the most points is in first place. [dramatically] Our hometown Carolina Hurricanes played yesterday... [excited] and they won! So the Hurricanes are in FIRST place, and the Devils are three points behind. Hold up three fingers, Rory." },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Three little points! [high voice] Don't worry, Devils... you can catch them!" },
+        { "speaker": "chris", "text": "[excited] The Devils play next on Tuesday, at home, against the New York Rangers!" },
+        { "speaker": "chris", "text": "[excited] Okay, Rory, here are all of yesterday's hockey games! [happy] The Carolina Hurricanes had four goals, and the Boston Bruins had one. The Hurricanes win! [playfully] Next up, the Anaheim Ducks had four, and the Toronto Maple Leafs had three. [excited] A close one! The Ducks win!" },
+        { "speaker": "biscuit", "text": "[high voice] [giggles] Ducks on ice! [silly] Quack quack... SLIDE!" },
+        { "speaker": "chris", "text": "[dramatically] Over in St. Louis... the Tampa Bay Lightning had SEVEN goals, and the St. Louis Blues had two. [excited] The Lightning win! [happy] And the New York Rangers had two, and the Columbus Blue Jackets had one. The Rangers win!" },
+        { "speaker": "biscuit", "text": "[silly] [gasps] The Rangers won? [high voice] Uh oh... those are the guys the Devils play on Tuesday!" },
+        { "speaker": "chris", "text": "[laughs] They sure are! [excited] Hockey today! There are five hockey games, and one starts right after lunch, the Buffalo Sabres against the Ottawa Senators. [happy] The Devils and the Hurricanes both rest today." }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Football! [mischievously] Where they throw the big brown EGG!" },
+        { "speaker": "chris", "text": "[excited] Our Carolina Panthers played the New Orleans Saints at home. [playfully] And Rory... they scored a LOT. [dramatically] The Saints had thirty-five points... and the Panthers had... [shouting] FIFTY-TWO! The Panthers WIN!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] FIFTY-TWO?! [silly] That's SO many points! [dramatically] We're gonna need everybody's fingers AND toes to count them!" },
+        { "speaker": "chris", "text": "[excited] Chuba Hubbard ran the ball into the end zone for THREE touchdowns! [happy] Tommy Tremble caught TWO touchdowns. [playfully] And Tetairoa McMillan and Jonathon Brooks each caught one too! [warmly] Bryce Young, the player who throws the ball, threw FOUR touchdown passes." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Somebody give Sir Purr a big fishy snack! [giggles] Purr purr PURR!" },
+        { "speaker": "chris", "text": "[excited] And the Panthers are still in FIRST place in their group! [happy] Their next game is Sunday, at home, against the Cincinnati Bengals, right after lunch. [shouting] Keep pounding!" },
+        { "speaker": "chris", "text": "[excited] Now, the rest of yesterday's football! [happy] The Tampa Bay Buccaneers had thirty-three points, and the Baltimore Ravens had thirty-two. [curious] Just ONE point apart! The Buccaneers win! [playfully] The Cleveland Browns had twenty-seven, and the Atlanta Falcons had thirteen. The Browns win! [happy] The Detroit Lions had thirty-one, and the Tennessee Titans had twenty-four. The Lions win!" },
+        { "speaker": "biscuit", "text": "[high voice] [silly] Lions and Falcons and Ravens... [giggles] is this football or the ZOO?" },
+        { "speaker": "chris", "text": "[excited] The Chicago Bears had twenty-nine, and the Miami Dolphins had twenty-three. The Bears win! [happy] The Denver Broncos had twenty-four, and the New York Jets had twenty-two. Another close one! The Broncos win! [dramatically] The Indianapolis Colts had twenty-seven, and the Philadelphia Eagles had... zero! [playfully] The Colts win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Zero?! [dramatically] Poor Eagles. [mischievously] Maybe they were flying around instead of playing!" },
+        { "speaker": "chris", "text": "[curious] The Washington Commanders and the Houston Texans needed EXTRA time to finish! [excited] Washington had twenty-two, and Houston had nineteen. The Commanders win! [happy] The Cincinnati Bengals had thirty, and the Kansas City Chiefs had twenty. The Bengals win! [playfully] The Los Angeles Chargers had forty-one, and the Las Vegas Raiders had eighteen. The Chargers win!" },
+        { "speaker": "chris", "text": "[happy] The San Francisco Forty Niners had twenty-seven, and the Los Angeles Rams had twelve. The Forty Niners win! [excited] The Seattle Seahawks had thirty-eight, and the New York Giants had ten. The Seahawks win! [dramatically] And last night, the Buffalo Bills had FORTY, and the Green Bay Packers had thirty-seven. [shouting] The Bills win!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] Forty AND thirty-seven? [silly] My brain is doing SOMERSAULTS! [giggles]" },
+        { "speaker": "chris", "text": "[excited] Football today! [playfully] After your bedtime, the Pittsburgh Steelers play the Jacksonville Jaguars on Monday Night Football." }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Okay Rory, listen close. [high voice] Why is a hockey rink always SO cold?" },
+        { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. Why?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Because it's full of FANS! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] Get it, Rory? Fans are the people cheering... [playfully] AND fans are the things that blow cold wind! [laughs] Biscuit, that's so silly." },
+        { "speaker": "biscuit", "text": "[high voice] [silly] I'm a puck AND a comedian! [giggles] Brrr-illiant!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory! Do you remember yesterday's question? [curious] How many players does each hockey team have on the ice at one time?" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[excited] The answer is... [shouting] SIX! [happy] Five skaters and one goalie. Did you get it? [laughs] Give yourself a big goal cheer!" },
+        { "speaker": "biscuit", "text": "[high voice] [excited] GOOOAL! [silly] Woo hoo!" },
+        { "speaker": "chris", "text": "[excited] Here's today's question! [curious] What is the name of the big machine that drives around the rink and cleans the ice, so it's all smooth and shiny?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[playfully] Think about it, Rory. [excited] You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "What is the machine that cleans the ice called?",
+    "answer": "A Zamboni."
+  },
+  "joke": "Why is a hockey rink always so cold? Because it's full of FANS!"
+}
