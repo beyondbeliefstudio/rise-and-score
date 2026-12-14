@@ -1,0 +1,188 @@
+// Shared helpers for sending Rise and Score episodes straight to a Yoto playlist.
+// Secrets never live in the repo: the Yoto client ID is a Netlify environment
+// variable (YOTO_CLIENT_ID) and the rotating refresh token lives in Netlify Blobs.
+import { getStore } from "@netlify/blobs";
+import config from "../../config.json" with { type: "json" };
+
+export const FEED_TOKEN = config.feedToken;
+export const SHOW_TITLE = config.showTitle;
+export const CALLBACK_PATH = "/api/yoto/callback";
+const LOGIN = "https://login.yotoplay.com";
+const API = "https://api.yotoplay.com";
+const SCOPES = "user:content:manage family:library:view offline_access";
+
+export const store = () => getStore("yoto");
+
+export function siteBase() {
+  return (process.env.URL || config.siteUrl).replace(/\/$/, "");
+}
+
+export function clientId() {
+  const id = process.env.YOTO_CLIENT_ID;
+  if (!id) throw new Error("YOTO_CLIENT_ID is not set in Netlify environment variables");
+  return id;
+}
+
+const b64url = (buf) => Buffer.from(buf).toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+
+export async function startLogin() {
+  const verifier = b64url(crypto.getRandomValues(new Uint8Array(32)));
+  const challenge = b64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
+  const state = b64url(crypto.getRandomValues(new Uint8Array(16)));
+  await store().setJSON(`login-${state}`, { verifier, at: Date.now() });
+  const url = new URL(`${LOGIN}/authorize`);
+  url.search = new URLSearchParams({
+    audience: API,
+    scope: SCOPES,
+    response_type: "code",
+    client_id: clientId(),
+    redirect_uri: siteBase() + CALLBACK_PATH,
+    code_challenge: challenge,
+    code_challenge_method: "S256",
+    state,
+  }).toString();
+  return url.toString();
+}
+
+export async function finishLogin(code, state) {
+  const s = store();
+  const pending = await s.get(`login-${state}`, { type: "json" });
+  if (!pending || Date.now() - pending.at > 15 * 60 * 1000) throw new Error("Login link expired. Start again.");
+  await s.delete(`login-${state}`);
+  const tokens = await tokenRequest({
+    grant_type: "authorization_code",
+    client_id: clientId(),
+    code_verifier: pending.verifier,
+    code,
+    redirect_uri: siteBase() + CALLBACK_PATH,
+  });
+  if (!tokens.refresh_token) throw new Error("Yoto did not return a refresh token (offline_access missing?)");
+  await s.set("refresh-token", tokens.refresh_token);
+}
+
+async function tokenRequest(body) {
+  const res = await fetch(`${LOGIN}/oauth/token`, {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(body),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`Yoto token error ${res.status}: ${json.error_description || json.error || "unknown"}`);
+  return json;
+}
+
+// Refresh tokens are single use, so the new one is saved before anything else happens.
+export async function accessToken() {
+  const s = store();
+  const refresh = await s.get("refresh-token");
+  if (!refresh) throw new Error("Not connected to Yoto yet. Open the connect link once.");
+  const tokens = await tokenRequest({ grant_type: "refresh_token", client_id: clientId(), refresh_token: refresh });
+  if (tokens.refresh_token) await s.set("refresh-token", tokens.refresh_token);
+  return tokens.access_token;
+}
+
+export async function api(token, path, opts = {}) {
+  const res = await fetch(API + path, {
+    ...opts,
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/json", ...(opts.headers || {}) },
+  });
+  const text = await res.text();
+  let json = {};
+  try { json = JSON.parse(text); } catch {}
+  if (!res.ok) throw new Error(`Yoto ${opts.method || "GET"} ${path} failed ${res.status}: ${text.slice(0, 300)}`);
+  return json;
+}
+
+// One step of the daily sync. Each call stays well under Netlify's 30 second limit:
+//  1. a new episode is on the site -> upload its MP3 to Yoto and remember the upload
+//  2. on a later call, once Yoto has finished converting it -> put it on the playlist
+export async function syncStep() {
+  const s = store();
+  const state = (await s.get("state", { type: "json" })) || {};
+  const base = siteBase();
+
+  const metaRes = await fetch(`${base}/f/${FEED_TOKEN}/episodes.json`, { cache: "no-store" });
+  if (!metaRes.ok) throw new Error(`Could not read episodes.json (${metaRes.status})`);
+  const meta = await metaRes.json();
+  const latest = Object.keys(meta).sort().pop();
+  if (!latest) return { status: "no-episodes" };
+  if (state.lastSynced === latest) return { status: "up-to-date", date: latest, cardId: state.cardId };
+  if (!(await s.get("refresh-token"))) return { status: "not-connected" };
+
+  const token = await accessToken();
+
+  // Step 1: upload.
+  if (!state.pending || state.pending.date !== latest || Date.now() - state.pending.at > 3 * 60 * 60 * 1000) {
+    const { upload } = await api(token, "/media/transcode/audio/uploadUrl");
+    if (!upload?.uploadUrl) throw new Error("Yoto gave no upload URL");
+    const mp3 = await fetch(`${base}/f/${FEED_TOKEN}/episodes/${latest}.mp3`, { cache: "no-store" });
+    if (!mp3.ok) throw new Error(`Could not fetch episode MP3 (${mp3.status})`);
+    const bytes = new Uint8Array(await mp3.arrayBuffer());
+    const put = await fetch(upload.uploadUrl, { method: "PUT", headers: { "Content-Type": "audio/mpeg" }, body: bytes });
+    if (!put.ok) throw new Error(`Upload to Yoto failed ${put.status}`);
+    state.pending = { date: latest, uploadId: upload.uploadId, at: Date.now() };
+    await s.setJSON("state", state);
+    return { status: "uploaded", date: latest };
+  }
+
+  // Step 2: wait for Yoto to convert it, then update the playlist.
+  const { transcode } = await api(token, `/media/upload/${state.pending.uploadId}/transcoded?loudnorm=false`);
+  if (!transcode?.transcodedSha256) return { status: "converting", date: latest };
+  const info = transcode.transcodedInfo || {};
+
+  if (!state.coverUrl) {
+    const img = await fetch(`${base}/f/${FEED_TOKEN}/cover.jpg`);
+    if (img.ok) {
+      const up = await api(token, "/media/coverImage/user/me/upload?autoconvert=true&coverType=default", {
+        method: "POST",
+        headers: { "Content-Type": "image/jpeg" },
+        body: new Uint8Array(await img.arrayBuffer()),
+      });
+      state.coverUrl = up?.coverImage?.mediaUrl || null;
+    }
+  }
+
+  const day = new Date(`${latest}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+  const title = `${day}: ${meta[latest]}`;
+  const duration = Math.round(info.duration || 0);
+  const fileSize = info.fileSize || 0;
+  const body = {
+    title: SHOW_TITLE,
+    content: {
+      chapters: [{
+        key: "01",
+        title,
+        overlayLabel: "1",
+        tracks: [{
+          key: "01",
+          title,
+          trackUrl: `yoto:#${transcode.transcodedSha256}`,
+          duration,
+          fileSize,
+          channels: info.channels || "mono",
+          format: info.format || "mp3",
+          type: "audio",
+          overlayLabel: "1",
+        }],
+      }],
+    },
+    metadata: {
+      description: `${title}. ${config.showDescription}`,
+      ...(state.coverUrl ? { cover: { imageL: state.coverUrl } } : {}),
+      media: { duration, fileSize, readableFileSize: Math.round((fileSize / 1024 / 1024) * 10) / 10 },
+    },
+  };
+  if (state.cardId) body.cardId = state.cardId;
+  const saved = await api(token, "/content", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+
+  state.cardId = saved?.card?.cardId || state.cardId;
+  state.lastSynced = latest;
+  state.lastSyncedAt = new Date().toISOString();
+  delete state.pending;
+  await s.setJSON("state", state);
+  return { status: "synced", date: latest, cardId: state.cardId };
+}
+
+export async function recordResult(result) {
+  await store().setJSON("last-run", { at: new Date().toISOString(), ...result });
+}
