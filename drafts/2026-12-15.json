@@ -4,82 +4,230 @@
     {
       "segment": "intro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Tuesday, December 15th, and this is... [shouting] Rise and Score!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I'm round, I'm flat, and I'm READY to roll!" },
-        { "speaker": "chris", "text": "[laughs] Pucks don't roll, Biscuit. They slide! [excited] Today we've got hockey scores, football, a joke, AND a trivia question!" },
-        { "speaker": "biscuit", "text": "[silly] [mischievously] Slide, roll, whatever! [high voice] Let's GO, Rory!" }
+        {
+          "speaker": "chris",
+          "text": "[excited] Gooood morning, Rory! [happy] It's Tuesday, December 15th, and this is... [shouting] Rise and Score!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I'm round, I'm flat, and I'm READY to roll!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Pucks don't roll, Biscuit. They slide! [excited] Today we've got hockey scores, football, a joke, AND a trivia question!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] Slide, roll, whatever! [high voice] Let's GO, Rory!"
+        }
       ]
     },
     {
       "segment": "hockey",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Hooray! [giggles] My time to SHINE! And get whacked. Mostly whacked." },
-        { "speaker": "chris", "text": "[playfully] Our New Jersey Devils didn't play yesterday, Rory. They took a rest day. [excited] But they are still on a big winning streak!" },
-        { "speaker": "chris", "text": "[excited] Hold up BOTH hands. All ten fingers! [dramatically] That's how many games in a row the Devils have won... [shouting] TEN!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Ten in a row! [gasps] That's a whole lot of high fives! [shouting] Up top!" },
-        { "speaker": "chris", "text": "[warmly] Teams get points when they win, and the team with the most points is in first place. [excited] Our hometown Carolina Hurricanes are in FIRST place in the Devils' group. The Devils are in second place, just THREE points behind them!" },
-        { "speaker": "biscuit", "text": "[silly] [mischievously] Three points! Hold up three fingers, Rory. [high voice] That's all the Devils need to catch them!" },
-        { "speaker": "chris", "text": "[excited] And guess what? The Devils play again TONIGHT! [playfully] More about that in a minute." },
-        { "speaker": "chris", "text": "[excited] Now let's do every hockey game from yesterday! [happy] First, the Buffalo Sabres had four goals, and the Ottawa Senators had three. [curious] It was tied, so they played extra time. That's called overtime. [excited] And the Sabres scored to win it!" },
-        { "speaker": "chris", "text": "[dramatically] Next up, a wild one! The Florida Panthers were behind by THREE goals, and they came all the way back to tie it. [curious] So they had a shootout. That's when players take turns shooting at the goalie, one at a time. [happy] The Philadelphia Flyers had four, and the Florida Panthers had three. The Flyers win!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] A shootout! [dramatically] That's me, all alone, flying at the goalie again and again! [grumbling] Nobody asks if the PUCK is tired!" },
-        { "speaker": "chris", "text": "[laughs] Poor Biscuit. [happy] Over in Montreal, the Montreal Canadiens had four goals, and the Edmonton Oilers had one. The Canadiens win!" },
-        { "speaker": "chris", "text": "[excited] The Utah Mammoth had three goals, and the Colorado Avalanche had two. That one went to overtime too! [shouting] The Mammoth win! [happy] And that was the Mammoth's one HUNDREDTH win ever!" },
-        { "speaker": "biscuit", "text": "[gasps] [high voice] One HUNDRED?! [silly] That's more than all your fingers and toes, Rory! Even if you borrowed Daddy's!" },
-        { "speaker": "chris", "text": "[playfully] And the last one... the San Jose Sharks had five goals, and the Vancouver Canucks had two. [excited] The Sharks win!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Chomp chomp! [giggles] Those Sharks were HUNGRY!" },
-        { "speaker": "chris", "text": "[excited] Hockey today! The Devils play at home tonight against the New York Rangers, right after dinner. [shouting] Let's go Devils! [dramatically] Can they make it ELEVEN wins in a row?" },
-        { "speaker": "chris", "text": "[curious] And here's something to watch. The Carolina Hurricanes, the team the Devils are chasing, play the Columbus Blue Jackets tonight too. [happy] There are ten other hockey games tonight, so it's a BIG hockey night!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Ten other games? [dramatically] That's a LOT of pucks getting whacked! [giggles] Stay strong, my friends!" }
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's HOCKEY TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Hooray! [giggles] My time to SHINE! And get whacked. Mostly whacked."
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Our New Jersey Devils had a rest day yesterday, Rory. [excited] But they play TONIGHT! More about that in a minute."
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] First, let's do every hockey game from yesterday! [happy] The Buffalo Sabres had four goals, and the Ottawa Senators had three. [curious] It was tied, so they played extra time. That's called overtime. [excited] And the Sabres scored to win it!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] Next up, a wild one! The Florida Panthers were behind by THREE goals, and they came all the way back to tie it. [curious] So they had a shootout. That's when players take turns shooting at the goalie, one at a time. [happy] The Philadelphia Flyers had four, and the Florida Panthers had three. The Flyers win!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] A shootout! [dramatically] That's me, all alone, flying at the goalie again and again! [grumbling] Nobody asks if the PUCK is tired!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Poor Biscuit. [happy] Over in Montreal, the Montreal Canadiens had four goals, and the Edmonton Oilers had one. The Canadiens win!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] The Utah Mammoth had three goals, and the Colorado Avalanche had two. That one went to overtime too! [shouting] The Mammoth win! [happy] And that was the Mammoth's one HUNDREDTH win ever!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[gasps] [high voice] One HUNDRED?! [silly] That's more than all your fingers and toes, Rory! Even if you borrowed Daddy's!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] And the last one... the San Jose Sharks had five goals, and the Vancouver Canucks had two. [excited] The Sharks win!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Chomp chomp! [giggles] Those Sharks were HUNGRY!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Okay, Rory, hockey TONIGHT! [dramatically] The Devils play at home against... the New York Rangers! [playfully] The Devils and the Rangers are BIG rivals. That means they REALLY, REALLY want to beat each other."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Ooooh, rivals! [mischievously] Like when you and your little sister both want the LAST pancake!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] And Rory, guess what happened when they played last week in New York? [happy] The Devils had NINE goals, and the Rangers had two. [shouting] The Devils won BIG!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] Nine goals is tied for the most goals the Devils have EVER scored in one game! [excited] Luke Evangelista scored one goal, and helped on FIVE more. Hold up one hand, Rory, and then one more finger. That's SIX!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[gasps] [high voice] NINE goals?! [silly] [grumbling] I spent that whole game flying into the net. [dramatically] I got DIZZY!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] The Devils have played the Rangers two times this year, and they won BOTH! [excited] Tonight's game is right after dinner. [shouting] Let's go Devils!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] And here's who else is playing tonight! [happy] Our hometown Carolina Hurricanes play the Columbus Blue Jackets. The Florida Panthers play the Boston Bruins. The Tampa Bay Lightning play the Pittsburgh Penguins. The Calgary Flames play the Buffalo Sabres. [playfully] The Los Angeles Kings play the Detroit Red Wings. The Winnipeg Jets play the St. Louis Blues. The Toronto Maple Leafs play the Minnesota Wild. [excited] The Seattle Kraken play the Nashville Predators. The New York Islanders play the Utah Mammoth. And the Washington Capitals play the Dallas Stars!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Whew! That's a LOT of hockey! [giggles] Stay strong, all my puck friends!"
+        }
       ]
     },
     {
       "segment": "football",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Football! The ball that's shaped like a big brown EGG! [giggles] Don't try to cook it!" },
-        { "speaker": "chris", "text": "[happy] Our Carolina Panthers had a rest day yesterday. [excited] And they are still in FIRST place in their group! They've won seven games." },
-        { "speaker": "biscuit", "text": "[silly] [high voice] First place! [shouting] Sir Purr, do a happy dance!" },
-        { "speaker": "chris", "text": "[excited] The Panthers play next on Sunday, at home, against the Cincinnati Bengals, right after lunch. [shouting] Keep pounding!" },
-        { "speaker": "chris", "text": "[playfully] Last night there was one football game, on Monday Night Football. [happy] The Jacksonville Jaguars had twenty seven points, and the Pittsburgh Steelers had nine. [excited] The Jaguars win! [curious] And guess what, Rory? They played the whole game in the RAIN!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] In the RAIN?! [giggles] Splish splash! Did they bring rubber duckies?" },
-        { "speaker": "chris", "text": "[laughs] I don't think so, Biscuit. [happy] There's no football today. [excited] It comes back Thursday night!" }
+        {
+          "speaker": "chris",
+          "text": "[shouting] Now, it's FOOTBALL TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Football! The ball that's shaped like a big brown EGG! [giggles] Don't try to cook it!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Our Carolina Panthers had a rest day yesterday. [excited] They play next on Sunday, at home, against the Cincinnati Bengals, right after lunch. [shouting] Keep pounding!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Last night there was one football game, on Monday Night Football. [excited] And it was Pop Pop's favorite team, the Pittsburgh Steelers! They played the Jacksonville Jaguars. [warmly] The Jaguars had twenty seven points, and the Steelers had nine. The Jaguars win."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Oh no, Pop Pop! [dramatically] Somebody give Pop Pop a BIG hug today! [giggles] Squeeeeze!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] That's a great idea, Biscuit. The Steelers will try again next time. [curious] And guess what, Rory? They played the whole game in the RAIN!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] In the RAIN?! [giggles] Splish splash! Did they bring rubber duckies?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] I don't think so, Biscuit. [happy] There's no football today. [excited] It comes back Thursday night!"
+        }
       ]
     },
     {
       "segment": "joke",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Biscuit, it's JOKE TIME!" },
-        { "speaker": "biscuit", "text": "[silly] [mischievously] Okay Rory, listen close. [high voice] Why can't pigs play hockey?" },
-        { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. Why?" },
-        { "pause": 1.2 },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Because they always HOG the puck! [snorts] Oink oink!" },
-        { "sfx": "rimshot" },
-        { "pause": 0.8 },
-        { "speaker": "chris", "text": "[laughs] Oh, Biscuit. [playfully] That one made me groan AND giggle." },
-        { "speaker": "biscuit", "text": "[silly] [dramatically] And the best part? [giggles] I'm the puck! Everybody wants to hog ME!" }
+        {
+          "speaker": "chris",
+          "text": "[excited] Biscuit, it's JOKE TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] Okay Rory, listen close. [high voice] Why can't pigs play hockey?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[curious] Hmm... I don't know, Biscuit. Why?"
+        },
+        {
+          "pause": 1.2
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Because they always HOG the puck! [snorts] Oink oink!"
+        },
+        {
+          "sfx": "rimshot"
+        },
+        {
+          "pause": 0.8
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Oh, Biscuit. [playfully] That one made me groan AND giggle."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [dramatically] And the best part? [giggles] I'm the puck! Everybody wants to hog ME!"
+        }
       ]
     },
     {
       "segment": "trivia",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] What is the machine that cleans the ice called? Shout it out!" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[excited] It's a... [shouting] ZAMBONI! [happy] Great job, Rory!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Zamboni! [giggles] It's like a bathtub on wheels for the ice!" },
-        { "speaker": "chris", "text": "[excited] Here's today's question! [curious] The Devils play at home tonight. What color are the Devils' home jerseys?" },
-        { "pause": 6 },
-        { "speaker": "chris", "text": "[playfully] Think about it, and maybe peek at a picture of the Devils. [excited] You'll find out the answer tomorrow!" }
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's TRIVIA TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] What is the machine that cleans the ice called? Shout it out!"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] It's a... [shouting] ZAMBONI! [happy] Great job, Rory!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Zamboni! [giggles] It's like a bathtub on wheels for the ice!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Here's today's question! [curious] The Devils play at home tonight. What color are the Devils' home jerseys?"
+        },
+        {
+          "pause": 6
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Think about it, and maybe peek at a picture of the Devils. [excited] You'll find out the answer tomorrow!"
+        }
       ]
     },
     {
       "segment": "outro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!" },
-        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+        {
+          "speaker": "chris",
+          "text": "[excited] That's the game for today, Rory!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] See you tomorrow, buddy!"
+        }
       ]
     }
   ],

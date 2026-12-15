@@ -50,7 +50,7 @@ Use these segments, in this order. Leave out a segment only when the rules below
 
 1. Open with the segment label.
 2. **Devils first.** If the Devils played yesterday, give them the big recap (about 60 to 90 seconds): the final score with both teams' goals, whether they won, who scored (with any fun angle in the data: two goals by one player, brothers scoring, a goal with fewer players on the ice, a big goalie save count), and who scored the winning goal if given.
-3. **Devils streak and standings** (every episode, when the data has it): their streak if it is 3 games or more (or that one just ended), and their place in their division, especially how close they are to first. Make it a chase story when it fits. Then when the Devils play next.
+3. **Devils streak and standings** (only when the Devils played yesterday, or something notable changed): mention a streak only after a Devils game (it reached 3 or more, grew, or just ended). Mention their division place only when it is newsworthy (they moved up or down, took or lost first, or a big chase moment). Do not repeat an unchanged streak or standing on a day the Devils did not play. Then when the Devils play next.
 4. **Every other game from yesterday, one by one.** For each game, name both teams in full (city and nickname) and say how many goals each team had, then who won. Example: "The Detroit Red Wings had four goals, and the Florida Panthers had five. The Panthers win!" Vary the wording so it doesn't sound like a list: "Next up...", "Over in Dallas...", "This one was close!". Every three or four games, give Biscuit a short reaction to a fun one (a blowout, a one-goal game, a shutout, overtime, lots of goals). Never skip a game.
 5. **Hockey today:** if the Devils play today, lead with it (opponent, home or away, start time in kid terms: "right after lunch," "after dinner," "after your bedtime"). If a game today matters to the Devils' standings chase (the team they're chasing plays), say so. Then how many other hockey games are on today.
 6. If there was no hockey yesterday, say so in one fun line, then do standings and today.
@@ -61,7 +61,7 @@ Include this segment whenever the NFL is in season (there was a game yesterday, 
 
 1. Open with the segment label.
 2. **Panthers first.** If they played yesterday: the big recap, with both teams' points, and touchdowns and who scored them if in the data.
-3. **Panthers standing:** their place in their division and any streak of 3 or more. Then their next game.
+3. **Panthers standing** (only when the Panthers played yesterday, or something notable changed): their division place and any streak of 3 or more, under the same rule as the Devils. Skip it on days they did not play. Then their next game.
 4. **Every other NFL game from yesterday, one by one,** in the same full style as hockey: both teams named in full, each team's points, who won. A Biscuit reaction every few games.
 5. **Football today:** if the Panthers play today, lead with it. Then name any big night game (Sunday Night Football, Monday Night Football, Thursday Night Football) and how many other games are on.
 6. If there was no football yesterday, say so in one fun line, then do standings and today.
