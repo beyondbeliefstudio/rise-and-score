@@ -1,0 +1,92 @@
+{
+  "title": "Rise and Score: Wednesday, December 16",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Wednesday, December 16th, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I'm cold, I'm flat, and I'm READY for breakfast!" },
+        { "speaker": "chris", "text": "[laughs] Pucks don't eat breakfast, Biscuit. [excited] Today we've got ELEVEN hockey scores, some football news, a joke, AND a trivia question!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Eleven?! [high voice] Grab your cereal, Rory! Let's GO!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Hooray! [giggles] Time for me to get whacked around! Wheee!" },
+        { "speaker": "chris", "text": "[excited] First up, our team, the New Jersey Devils! [playfully] They played at home against their big rivals, the New York Rangers. [happy] And the Devils started GREAT! Declan Chisholm scored a goal, and then Arseny Gritsyuk scored a goal. [excited] Two to nothing, Devils!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Two goals! [giggles] Hold up two fingers, Rory! Peace out, Rangers!" },
+        { "speaker": "chris", "text": "[curious] But then, in the very last part of the game, the Rangers came back. [dramatically] They scored one goal... then another goal... [warmly] and then, with just a few seconds left, they scored ONE more. [happy] The Rangers had three goals, and the Devils had two. The Rangers win this time." },
+        { "speaker": "biscuit", "text": "[silly] [gasps] Just a few seconds left?! [grumbling] I was trying SO hard to slide the other way! [dramatically] Pucks never get to pick!" },
+        { "speaker": "chris", "text": "[warmly] It's okay, Biscuit. [excited] The Devils' goalie, Connor Hellebuyck, made TWENTY EIGHT saves! That's a LOT of stops." },
+        { "speaker": "chris", "text": "[excited] And Rory, hold up BOTH hands. All ten fingers! [happy] Before last night, the Devils won TEN games in a row! [warmly] That streak is over now, but ten in a row is AMAZING. [shouting] Great job, Devils!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] TEN in a row! [giggles] That's a whole lot of happy dances! [shouting] Wiggle wiggle!" },
+        { "speaker": "chris", "text": "[happy] The Devils get to try again tomorrow night, after dinner, at home against the Toronto Maple Leafs. [shouting] Let's go Devils!" },
+        { "speaker": "chris", "text": "[excited] Okay, Rory, let's do every other game from yesterday! [happy] Our hometown Carolina Hurricanes had EIGHT goals, and the Columbus Blue Jackets had two. [shouting] The Hurricanes win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] EIGHT goals?! [dramatically] That poor net was SO full! [giggles] Somebody get a bigger net!" },
+        { "speaker": "chris", "text": "[dramatically] Next up, a close one! The Boston Bruins had four goals, and the Florida Panthers had three. [curious] It was tied, so they played extra time. That's called overtime. [excited] And the Bruins scored with just THREE seconds left! The Bruins win!" },
+        { "speaker": "chris", "text": "[happy] The Pittsburgh Penguins had six goals, and the Tampa Bay Lightning had two. The Penguins win! [playfully] Over in Buffalo, the Buffalo Sabres had four, and the Calgary Flames had three. That one went to overtime too! [excited] The Sabres win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] So much overtime! [grumbling] Overtime means MORE whacking for me! [snorts] Nobody asks the puck!" },
+        { "speaker": "chris", "text": "[excited] The Detroit Red Wings had three goals, and the Los Angeles Kings had zero. Zero! [happy] The Red Wings goalie didn't let in a single one! The Red Wings win!" },
+        { "speaker": "chris", "text": "[playfully] The Winnipeg Jets had two, and the St. Louis Blues had one. [curious] That one ended with a shootout. That's when players take turns shooting at the goalie, one at a time. [excited] The Jets win!" },
+        { "speaker": "chris", "text": "[dramatically] Hold on to your helmet... the Seattle Kraken had EIGHT goals, and the Nashville Predators had two. [shouting] The Kraken win!" },
+        { "speaker": "biscuit", "text": "[silly] [gasps] [high voice] ANOTHER eight?! [giggles] The Kraken is a giant sea monster, Rory! Splash splash, goal goal!" },
+        { "speaker": "chris", "text": "[happy] The Minnesota Wild had three, and the Toronto Maple Leafs had two. Overtime again! [excited] The Wild win! [playfully] The New York Islanders had three, and the Utah Mammoth had two. ANOTHER overtime! The Islanders win!" },
+        { "speaker": "chris", "text": "[excited] And the last one... the Washington Capitals had three goals, and the Dallas Stars had one. [happy] The Capitals win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Whew! [dramatically] Eleven games! I need a nap in the Zamboni! [giggles]" },
+        { "speaker": "chris", "text": "[happy] The Devils rest today. [excited] Here's who's playing hockey tonight! The New York Rangers play the Philadelphia Flyers, right after dinner. [playfully] The New York Islanders play the Colorado Avalanche. The Vancouver Canucks play the Anaheim Ducks. [curious] And the San Jose Sharks play the Vegas Golden Knights. Those last three are after your bedtime!" }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Football! [giggles] The ball that looks like a big brown jellybean!" },
+        { "speaker": "chris", "text": "[playfully] There was no football last night, Rory, and there's no football today. [excited] But it comes back tomorrow night! The San Francisco Forty Niners play the Los Angeles Chargers on Thursday Night Football." },
+        { "speaker": "chris", "text": "[happy] And our Carolina Panthers play on Sunday, at home, against the Cincinnati Bengals, right after lunch. [shouting] Keep pounding!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Panthers against Bengals! [mischievously] That's a big cat against a big cat! [giggles] Meow meow, ROAR!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Okay Rory, here's a football one. [high voice] Why did the football coach go to the bank?" },
+        { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. Why?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] To get his QUARTER back! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] A quarter is a coin, AND a quarterback throws the football! [playfully] Biscuit, that's a silly one." },
+        { "speaker": "biscuit", "text": "[silly] [dramatically] Thank you, thank you! [giggles] I'm worth at LEAST a quarter!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] What color are the Devils' home jerseys? Shout it out!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[excited] They're... [shouting] RED! [happy] Great job, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Red like a strawberry! [giggles] Red like a fire truck!" },
+        { "speaker": "chris", "text": "[excited] Here's today's question! [curious] A hockey game has a few parts, and the Rangers came back in the very last part. How many parts, called periods, are in a hockey game?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[playfully] Think about it, and maybe count them next time you watch the Devils. [excited] You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many periods are in a hockey game?",
+    "answer": "Three."
+  },
+  "joke": "Why did the football coach go to the bank? To get his QUARTER back!"
+}
