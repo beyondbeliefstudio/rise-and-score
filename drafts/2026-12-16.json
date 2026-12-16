@@ -68,8 +68,10 @@
         { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
         { "speaker": "biscuit", "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] What color are the Devils' home jerseys? Shout it out!" },
         { "pause": 4 },
-        { "speaker": "chris", "text": "[excited] They're... [shouting] RED! [happy] Great job, Rory!" },
+        { "speaker": "chris", "text": "[excited] Most of the time, they're... [shouting] RED! [happy] Great job, Rory!" },
         { "speaker": "biscuit", "text": "[silly] [high voice] Red like a strawberry! [giggles] Red like a fire truck!" },
+        { "speaker": "chris", "text": "[playfully] But here's a surprise! Last night, the Devils wore special BLACK jerseys, called their Hometown Remix jerseys. [happy] So if you said black, you're right too, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Ooh, fancy! [giggles] The Devils got all dressed up for a party!" },
         { "speaker": "chris", "text": "[excited] Here's today's question! [curious] A hockey game has a few parts, and the Rangers came back in the very last part. How many parts, called periods, are in a hockey game?" },
         { "pause": 6 },
         { "speaker": "chris", "text": "[playfully] Think about it, and maybe count them next time you watch the Devils. [excited] You'll find out the answer tomorrow!" }
