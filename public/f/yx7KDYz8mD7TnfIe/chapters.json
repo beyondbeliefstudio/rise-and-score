@@ -62,5 +62,37 @@
       "file": "2026-12-16/06-outro.mp3",
       "duration": 13.51
     }
+  ],
+  "2026-12-17": [
+    {
+      "segment": "intro",
+      "file": "2026-12-17/01-intro.mp3",
+      "duration": 40.69
+    },
+    {
+      "segment": "hockey",
+      "file": "2026-12-17/02-hockey.mp3",
+      "duration": 150.611
+    },
+    {
+      "segment": "football",
+      "file": "2026-12-17/03-football.mp3",
+      "duration": 36.237
+    },
+    {
+      "segment": "joke",
+      "file": "2026-12-17/04-joke.mp3",
+      "duration": 33.203
+    },
+    {
+      "segment": "trivia",
+      "file": "2026-12-17/05-trivia.mp3",
+      "duration": 51.636
+    },
+    {
+      "segment": "outro",
+      "file": "2026-12-17/06-outro.mp3",
+      "duration": 13.492
+    }
   ]
 }
