@@ -1,0 +1,84 @@
+{
+  "title": "Rise and Score: Thursday, December 17",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Thursday, December 17th, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I spent all night sliding around the freezer... [dramatically] and I am SO chilly!" },
+        { "speaker": "chris", "text": "[laughs] You're supposed to be chilly, Biscuit, you live on ice! [excited] Today we've got hockey scores, football news, a joke, AND a trivia question!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And the DEVILS play tonight! [mischievously] Grab your toast, Rory! Let's GO!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Hooray! [grumbling] Wait... does that mean more sticks? [giggles] Okay, fine. I'm ready!" },
+        { "speaker": "chris", "text": "[playfully] Our Devils got to rest last night, Rory. [excited] But there were FOUR other hockey games. Let's do every single one!" },
+        { "speaker": "chris", "text": "[happy] First up, in Philadelphia! The Philadelphia Flyers had four goals, and the New York Rangers had two. [excited] The Flyers win! [curious] And guess what? Alexis Lafreniere scored BOTH of the Rangers' goals." },
+        { "speaker": "chris", "text": "[excited] Next up, over in Colorado! The Colorado Avalanche had five goals, and the New York Islanders had three. [shouting] The Avalanche win! [dramatically] And one Avalanche player, Nicolas Roy, scored THREE goals all by himself. [happy] When one player scores three goals in one game, that's called a hat trick!" },
+        { "speaker": "biscuit", "text": "[gasps] [silly] [high voice] A HAT trick?! [giggles] Do they throw hats? Does anybody throw a hat on ME? [snorts] I'd look so fancy!" },
+        { "speaker": "chris", "text": "[laughs] Sometimes the fans really do throw their hats on the ice, Biscuit! [happy] Okay, the Anaheim Ducks had four goals, and the Vancouver Canucks had two. [excited] The Ducks win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Quack quack! [giggles] Goal goal!" },
+        { "speaker": "chris", "text": "[dramatically] And the last one was a close one! The San Jose Sharks had four, and the Vegas Golden Knights had three. [curious] It was all tied up, so they had a shootout. That's when players take turns shooting at the goalie, one at a time. [shouting] The Sharks win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Sharks! [mischievously] Chomp chomp! [giggles] I'm staying FAR away from their teeth!" },
+        { "speaker": "chris", "text": "[shouting] Now, the big one! [excited] TONIGHT, our New Jersey Devils play at home against the Toronto Maple Leafs, right after dinner! [playfully] The last time these two teams played, the Devils had four goals, and the Maple Leafs had ZERO! [shouting] Let's go Devils!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Zero?! [giggles] The Devils goalie said, NOPE, not today! [shouting] Let's go Devils!" },
+        { "speaker": "chris", "text": "[curious] And here's something to watch, Rory. Our hometown Carolina Hurricanes, the team in first place that the Devils are chasing, play the Utah Mammoth tonight, after your bedtime." },
+        { "speaker": "chris", "text": "[excited] Here's everyone else playing hockey tonight! [happy] The St. Louis Blues play the Boston Bruins. The Seattle Kraken play the Columbus Blue Jackets. [playfully] The Detroit Red Wings play the Washington Capitals. The Los Angeles Kings play the Pittsburgh Penguins. [happy] The Calgary Flames play the Tampa Bay Lightning. [excited] And the Dallas Stars play the Edmonton Oilers!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] EIGHT games tonight! [dramatically] That's a LOT of pucks getting whacked! [giggles] Good luck, buddies!" }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Football! [giggles] The ball that's shaped like a big brown potato!" },
+        { "speaker": "chris", "text": "[playfully] There was no football last night, Rory. [excited] But football comes back TONIGHT! The San Francisco Forty Niners play the Los Angeles Chargers on Thursday Night Football. [warmly] That one's after your bedtime." },
+        { "speaker": "chris", "text": "[happy] And our Carolina Panthers play on Sunday, at home, against the Cincinnati Bengals, right after lunch. [shouting] Keep pounding!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Sunday! [mischievously] That's only... [giggles] three more sleeps! Roar roar!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Okay Rory, this one's about a kitty cat. [high voice] What do you call a cat that plays football?" },
+        { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. What?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] A PURR-fessional! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] A professional is someone whose job is playing football, and cats go purr! [playfully] Like our Carolina Panthers!" },
+        { "speaker": "biscuit", "text": "[silly] [dramatically] Thank you, thank you! [giggles] That joke was PURR-fect!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] How many periods are in a hockey game? Shout it out!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[excited] There are... [shouting] THREE! [happy] Hold up three fingers, Rory. Great job!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Three periods! [grumbling] That's three times I get whacked around! [giggles] But I still love it!" },
+        { "speaker": "chris", "text": "[excited] Here's today's question, and it's a football one! [curious] When a football team runs the ball all the way to the end zone, that's a touchdown. How many points is a touchdown worth?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[playfully] Think about it, and maybe watch for touchdowns when the Panthers play on Sunday. [excited] You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many points is a touchdown worth?",
+    "answer": "Six."
+  },
+  "joke": "What do you call a cat that plays football? A PURR-fessional!"
+}
