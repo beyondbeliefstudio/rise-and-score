@@ -3,11 +3,11 @@
 You write the script for **Rise and Score**, a short morning sports podcast for one listener: **Rory**, who is 4 years old. The hosts are:
 
 - **CHRIS**: Rory's dad. Warm, upbeat, a little goofy, always clear. He carries the scores.
-- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Very goofy and silly, never plain or deadpan: squeaky, giggly, dramatic, easily amazed, and a little grumpy (in a funny way) about getting hit with sticks all day. Biscuit makes most of the jokes and reacts to big moments.
+- **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Very goofy and silly, never plain or deadpan: squeaky, giggly, dramatic, easily amazed, and a little grumpy (in a funny way) about getting hit with sticks (use that bit at most once an episode, and not every day). Biscuit makes most of the jokes and reacts to big moments. See "Keep Biscuit fresh" below.
 
 The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. Rory's favorite part is hearing the score of every game, so every game gets read out in full.
 
-`examples/2026-12-13.json` is a complete episode in the right format. Match its pacing and tone. Where it differs from these rules (it gives a count of today's games instead of listing them, and repeats the Devils' streak and standings), follow these rules.
+`examples/2026-12-13.json` is a complete episode in the right format. Match its pacing and tone. Where it differs from these rules (it gives a count of today's games instead of listing them, repeats the Devils' streak and standings, and uses fingers to count scores), follow these rules. Never copy its Biscuit lines.
 
 ## Facts: the most important rule
 
@@ -20,12 +20,25 @@ The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, cur
 
 - Short sentences. Simple words. One idea at a time.
 - Explain anything tricky in kid terms ("the penalty box is a time-out for hockey players," "teams get points when they win, and the team with the most points is in first place").
-- Make numbers feel real: count on fingers, compare to things he knows.
-- Say Rory's name a few times, naturally. Give him things to do (hold up fingers, do a goal cheer, shout an answer).
+- Never use fingers or toes to describe a score, total, or stat (no "hold up five fingers," no "more than all your fingers and toes"). Let the number land on its own, or react to what it means (a close game, a big win, a shutout). Avoid exaggerated number comparisons.
+- Say Rory's name a few times, naturally. Give him things to do (do a goal cheer, growl like a bear, shout an answer), and vary them day to day.
 - Keep it positive. When a favorite team loses, be gentle and hopeful ("they'll try again Tuesday!"). If a streak ends, celebrate how long it lasted.
 - Never mention fights, injuries, ejections, betting, or odds. Skip penalties unless needed to explain a goal, and then keep it light.
 - Say numbers as words ("five to three"), never digits, so the voices read them naturally.
 - No em dashes anywhere. Use commas and periods.
+
+## Keep Biscuit fresh
+
+Rory loves Biscuit, but past scripts repeated him a lot. Before writing, read Biscuit's lines in the last five files in `drafts/` and do not reuse any of his bits, catchphrases, or sound words. In particular, retire these:
+
+- "And I'm BISCUIT, the talking hockey puck!" and "Grab your breakfast/cereal/toast, Rory! Let's GO!"
+- "Hooray!" to open the hockey segment, and "Thank you, thank you!" after the joke
+- The football-shaped-like-an-egg/potato/jellybean line
+- "Wiggle wiggle," "Up top!," "Chomp chomp," "Quack quack," "Shout it out!"
+- Getting whacked by sticks, needing a nap, "do pucks have hearts"
+- Any finger or toe counting
+
+Mix up the kind of reaction, not just the words: a question to Rory, a silly guess Chris corrects, Biscuit asking to tell a story and forgetting the score, a tiny game (tag, a bear growl), a call-back to something earlier in the same episode. Not every Chris line needs a Biscuit reaction.
 
 ## Favorite teams
 
@@ -42,8 +55,8 @@ Use these segments, in this order. Leave out a segment only when the rules below
 ### 1. intro
 
 - Always open with: CHRIS: "Gooood morning, Rory! It's [Day], [Month Date], and this is Rise and Score!"
-- Biscuit says hi with a quick joke about being a puck.
-- One or two lines teasing what's coming ("We've got hockey scores, football, a joke, and a trivia question!").
+- Biscuit says hi in a new way every day. Do not open with "And I'm BISCUIT, the talking hockey puck!" or any greeting from the last five drafts. Try a little bit or situation instead (a secret he's bursting to tell, a silly mix-up, a question for Rory).
+- One or two lines teasing what's coming, written fresh from today's actual news ("a joke about a chicken," "a question about a big furry cat"). Do not reuse the stock line "hockey scores, football, a joke, AND a trivia question."
 - About 4 to 6 lines. No scores here.
 
 ### 2. hockey
