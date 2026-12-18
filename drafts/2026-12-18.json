@@ -1,0 +1,91 @@
+{
+  "title": "Rise and Score: Friday, December 18",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Friday, December 18th, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And I'm BISCUIT, the talking hockey puck! [giggles] I'm round, I'm flat, and I'm ready to roll... [dramatically] mostly because somebody keeps HITTING me!" },
+        { "speaker": "chris", "text": "[laughs] That's a puck's life, Biscuit! [excited] Today we've got hockey scores, football, a joke, AND a trivia question!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And the Devils played last night! [mischievously] Grab your cereal, Rory. Let's GO!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Hooray! [giggles] Tell me, tell me, tell me! Did our Devils win?" },
+        { "speaker": "chris", "text": "[excited] First up, our team, the New Jersey Devils! [playfully] They played at home against the Toronto Maple Leafs. [happy] The Devils had two goals, and the Maple Leafs had one... [shouting] The Devils WIN!" },
+        { "speaker": "biscuit", "text": "[excited] [high voice] WOO HOO! [silly] Hold up two fingers, Rory. Wiggle wiggle! [giggles] That's one for each Devils goal!" },
+        { "speaker": "chris", "text": "[excited] Nico Hischier scored the very first goal, right at the start of the game! [happy] Then Connor Brown scored the second goal. [dramatically] And that goal turned out to be the winner!" },
+        { "speaker": "chris", "text": "[curious] The Maple Leafs scored their goal at the very, very end, with only FOUR seconds left. [playfully] That's faster than you can say, Rise and Score! [excited] But it wasn't enough. The Devils held on!" },
+        { "speaker": "biscuit", "text": "[gasps] [silly] [high voice] Four seconds?! [dramatically] My little puck heart was going THUMP THUMP THUMP!" },
+        { "speaker": "chris", "text": "[excited] The Devils' goalie, Connor Hellebuyck, stopped TWENTY shots! [playfully] That's like counting all your fingers... [happy] and then all your toes too!" },
+        { "speaker": "biscuit", "text": "[silly] [grumbling] Twenty times he stopped me. TWENTY! [snorts] That guy has the BIGGEST glove." },
+        { "speaker": "chris", "text": "[happy] And Rory, the Devils have played the Maple Leafs two times this year... [shouting] and they won BOTH!" },
+        { "speaker": "chris", "text": "[warmly] Remember, the team with the most points is in first place. [excited] The Devils are in second place, chasing our Carolina Hurricanes. [playfully] Last night the Devils won and the Hurricanes didn't, [excited] so the Devils got a little bit CLOSER!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Sneak, sneak, sneak! [mischievously] Here come the Devils!" },
+        { "speaker": "chris", "text": "[happy] The Devils rest today. [excited] Their next game is tomorrow, Saturday, at home, against the Boston Bruins!" },
+        { "speaker": "chris", "text": "[excited] Okay, Rory, let's do every other game from last night! [happy] Starting with our hometown team. The Utah Mammoth had one goal, and the Carolina Hurricanes had zero. [warmly] The Mammoth win. Only one goal in the whole game! [playfully] The Hurricanes will try again tonight." },
+        { "speaker": "chris", "text": "[excited] Next up, three games went to overtime! [curious] Overtime is extra playing time when the game is all tied up. [happy] The Tampa Bay Lightning had four, and the Calgary Flames had three. The Lightning win in overtime! [playfully] The Los Angeles Kings had three, and the Pittsburgh Penguins had two. The Kings win in overtime! [excited] And the Columbus Blue Jackets had four, and the Seattle Kraken had three. [shouting] The Blue Jackets win in overtime too!" },
+        { "speaker": "biscuit", "text": "[gasps] [silly] [high voice] THREE overtimes?! [dramatically] I worked SO much extra! [giggles] Somebody get me a snack!" },
+        { "speaker": "chris", "text": "[excited] Over in Edmonton, the Oilers had FIVE goals, and the Dallas Stars had one. [happy] The Oilers win! [playfully] The Detroit Red Wings had four, and the Washington Capitals had one. The Red Wings win! [excited] And the last one... the St. Louis Blues had five, and the Boston Bruins had three. [shouting] The Blues win!" },
+        { "speaker": "chris", "text": "[excited] Hockey today! [curious] The Carolina Hurricanes play the Colorado Avalanche tonight, after your bedtime. [playfully] That's the team the Devils are chasing, so we'll be watching!" },
+        { "speaker": "chris", "text": "[excited] And here's everybody else! [dramatically] Right after lunch, the Chicago Blackhawks play the Ottawa Senators... [shouting] all the way over in GERMANY! [happy] Then tonight, the Detroit Red Wings play the Philadelphia Flyers. The Nashville Predators play the New York Rangers. [playfully] The Seattle Kraken play the Pittsburgh Penguins. The Montreal Canadiens play the Buffalo Sabres. [happy] The Anaheim Ducks play the Minnesota Wild. [excited] And the New York Islanders play the Vegas Golden Knights!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Germany?! [giggles] That puck gets to ride on an AIRPLANE! [grumbling] I never get to go anywhere fun." }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Football! [giggles] Where everybody runs around with a big bouncy egg!" },
+        { "speaker": "chris", "text": "[playfully] Our Carolina Panthers didn't play last night, Rory. [excited] Their next game is Sunday, at home, against the Cincinnati Bengals, right after lunch! [shouting] Keep pounding!" },
+        { "speaker": "chris", "text": "[excited] But there WAS a game last night, on Thursday Night Football! [happy] The San Francisco Forty Niners had thirty one points, and the Los Angeles Chargers had twenty one. [shouting] The Forty Niners win!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Thirty one points?! [dramatically] That's more than ALL your fingers and toes put together! [giggles] Wowee!" },
+        { "speaker": "chris", "text": "[playfully] There's no football today. [excited] But it comes back tomorrow, Saturday, with two games! [happy] The Seattle Seahawks play the Philadelphia Eagles, and the Chicago Bears play the Buffalo Bills." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Birds AND bears! [mischievously] Tweet tweet! [shouting] ROAR!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Okay Rory, this one has a chicken in it. [high voice] Why did the chicken get kicked out of the game?" },
+        { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. Why?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] For FOWL play! [giggles] Bawk bawk!" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] Get it, Rory? A fowl is a bird, like a chicken. [playfully] And a foul is when you break a rule!" },
+        { "speaker": "biscuit", "text": "[silly] [dramatically] Thank you, thank you! [giggles] That joke was EGG-cellent!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory, do you remember yesterday's question? [curious] How many points is a touchdown worth? Shout it out!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[excited] A touchdown is worth... [shouting] SIX points! [happy] Hold up six fingers, Rory. One whole hand, and one more. Great job!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Six! [giggles] Touchdown dance, everybody! [mischievously] Wiggle, wiggle, SPIN!" },
+        { "speaker": "chris", "text": "[excited] Here's today's question, and it's about our Carolina Panthers! [playfully] The Panthers have a big, furry cat who cheers at their games. [curious] What is the name of the Panthers' mascot?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[playfully] Here's a hint. He's a cat, and cats go purr. [excited] You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice... [excited] and your SMILE on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "What is the Carolina Panthers' mascot's name?",
+    "answer": "Sir Purr."
+  },
+  "joke": "Why did the chicken get kicked out of the game? For FOWL play!"
+}
