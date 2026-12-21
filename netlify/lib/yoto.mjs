@@ -222,10 +222,17 @@ const SEGMENT_INFO = {
   feature: { title: "Bonus Time", icon: "day" },
 };
 
-// The feature segment changes by day of the week (Sunday first), so its chapter is named for the day's feature.
-const FEATURE_TITLES = ["Game Day Hype", "Move Like a Pro", "Biscuit's Cool Jobs", "Five Freezing Facts",
-  "Would You Rather", "Mystery Team Friday", "Biscuit's Highlight Reel"];
-const featureTitle = (date) => FEATURE_TITLES[new Date(`${date}T12:00:00Z`).getUTCDay()] || SEGMENT_INFO.feature.title;
+// The feature segment changes by day of the week (Sunday first), so its chapter gets that day's name and icon.
+const FEATURES = [
+  { title: "Game Day Hype", icon: "hype" },
+  { title: "Move Like a Pro", icon: "move" },
+  { title: "Biscuit's Cool Jobs", icon: "jobs" },
+  { title: "Five Freezing Facts", icon: "facts" },
+  { title: "Would You Rather", icon: "wyr" },
+  { title: "Mystery Team Friday", icon: "mystery" },
+  { title: "Biscuit's Highlight Reel", icon: "highlights" },
+];
+const featureFor = (date) => FEATURES[new Date(`${date}T12:00:00Z`).getUTCDay()] || { title: SEGMENT_INFO.feature.title, icon: null };
 
 // Writes the playlist from state.lastTrack: one chapter per segment (or one track for
 // older single-file episodes), with the cover art and per-chapter icons.
@@ -254,10 +261,12 @@ async function savePlaylist(token, state, base) {
   const chapters = [];
   for (const [i, p] of parts.entries()) {
     const segInfo = SEGMENT_INFO[p.segment];
-    const icon = !segInfo || segInfo.icon === "day" ? dayIconRef : await iconFor(token, state, base, `seg-${p.segment}`, segInfo.icon);
+    const feat = p.segment === "feature" ? featureFor(t.date) : null;
+    const icon = feat?.icon ? (await iconFor(token, state, base, `seg-${feat.icon}`, `seg-${feat.icon}.png`)) || dayIconRef
+      : !segInfo || segInfo.icon === "day" ? dayIconRef : await iconFor(token, state, base, `seg-${p.segment}`, segInfo.icon);
     const display = icon ? { display: { icon16x16: icon } } : {};
     const title = !segInfo ? episodeTitle : p.segment === "intro" ? `${dayName}: ${segInfo.title}`
-      : p.segment === "feature" ? featureTitle(t.date) : segInfo.title;
+      : feat ? feat.title : segInfo.title;
     const info = p.info || {};
     const duration = Math.round(info.duration || 0);
     const fileSize = info.fileSize || 0;
