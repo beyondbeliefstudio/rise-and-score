@@ -166,17 +166,32 @@
         },
         {
           "speaker": "chris",
-          "text": "[happy] Find a clear spot, Rory. [excited] Move number one, the slap shot! Hold a pretend stick, lift it way back, and swing!"
+          "text": "[warmly] Here's how it works, Rory. Hockey players and football players have special moves they use in their games. [playfully] And today, YOU get to be the player! [happy] I'll tell you about a move, and then we'll do it together."
         },
         {
-          "pause": 5
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] And I'll be your cheering section! [giggles] Go Rory, go Rory!"
         },
         {
           "speaker": "chris",
-          "text": "[laughs] Mine was pretty wobbly! [excited] Move number two, the goalie glove save! Reach up high with one hand, and snatch that puck out of the air!"
+          "text": "[happy] First, stand up, and find a clear spot, where you won't bump into anything."
         },
         {
           "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Perfect! Move number one is a hockey move, the glove save! [warmly] The goalie's job is to stop the puck. So when it comes flying at the net, the goalie catches it in a big glove. [playfully] Pretend you have a great big glove on one hand. Now open it up wide."
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] Uh oh, here comes the puck... [excited] Reach up high, and CATCH it!"
+        },
+        {
+          "pause": 3
         },
         {
           "speaker": "biscuit",
@@ -184,32 +199,39 @@
         },
         {
           "speaker": "chris",
-          "text": "[excited] Move number three, running back high knees, like Chuba Hubbard! Run in place. Fast, fast, FAST!"
+          "text": "[laughs] Great save, Rory! [excited] Move number two is a football move, running with the ball! [warmly] The running back holds the football, and runs as far as he can. [playfully] So hug a pretend football close to your tummy. Hug it tight!"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Now stay in your spot, and run in place, with your knees up high. [excited] Ready, set, GO!"
         },
         {
           "pause": 6
         },
         {
           "speaker": "chris",
-          "text": "[happy] Look at you go! [playfully] Move number four, catch it! Hold out your hands, catch a pretend football, and hug it tight."
+          "text": "[laughs] And... stop! Phew! Look at you go! [excited] Last one, move number three, the slap shot! [warmly] That's when a hockey player hits the puck really, really hard. [playfully] Hold a pretend hockey stick with both hands. Now lift it way, way back."
         },
         {
-          "pause": 4
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] Ready? [excited] Swing it down, and SHOOT!"
+        },
+        {
+          "pause": 3
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [dramatically] I missed, and rolled right under the couch! [high voice] It's dusty down here! [giggles]"
+          "text": "[high voice] [gasps] It's in the net! [silly] [shouting] Rory SCORES!"
         },
         {
           "speaker": "chris",
-          "text": "[laughs] Come on out, Biscuit! [warmly] Last one, the big stretch. Reach up, up, up, like the tallest goalie in the world."
-        },
-        {
-          "pause": 4
-        },
-        {
-          "speaker": "chris",
-          "text": "[excited] Rory, you move like a PRO!"
+          "text": "[happy] You caught the puck, you ran with the football, and you scored a goal! [excited] Rory, you move like a PRO!"
         }
       ]
     },
@@ -317,11 +339,9 @@
     "name": "Move Like a Pro",
     "guest": null,
     "used": [
-      "slap shot",
       "goalie glove save",
       "running back high knees",
-      "catch it",
-      "big stretch"
+      "slap shot"
     ]
   }
 }
