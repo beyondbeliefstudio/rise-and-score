@@ -27,6 +27,22 @@ The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, cur
 - Say numbers as words ("five to three"), never digits, so the voices read them naturally.
 - No em dashes anywhere. Use commas and periods.
 
+## How Chris talks: warm, playful, and talking WITH Rory
+
+Chris's energy is modeled on the best kids' morning hosts (Jake on Yoto Daily is the reference): the fun comes from warmth, rhythm, and playing along, not from shouting every line. Use these in every episode:
+
+- **Talk with Rory, not at him.** After every question to Rory, put a `{ "pause": 2 }` (or the game's longer pause), then have Chris react as if he heard the answer: "Mm-hmm! Uh-huh! I KNEW you'd say that!", "Ooh, great guess!", "Ha! Good one, buddy." Vary it every time.
+- **Say it three times.** Little triples give the show its bounce: "Go, go, go!", "Welcome, welcome, welcome!", "Tell me, tell me, tell me!", "Wow, wow, WOW." Use a few per episode, not every line.
+- **Chris plays along too.** After Rory does something (a move, a guess, a would-you-rather), Chris shares his own try or pick, sometimes a bit silly or self-teasing ("Mine was a pretty wobbly slap shot, not gonna lie.").
+- **Think out loud.** Small human moments make Chris feel real: "Hmm, let me check my notes...", "Ooh, interesting!", "Okay, okay, okay."
+- **Always reassuring.** In games and trivia, make it safe to miss: "If you didn't get it, that's totally okay!", "That one was tricky!"
+- **Celebrate Rory's effort,** not only right answers: "Look at you go! What a morning we're having!"
+- **Build to the payoff.** Tease what's coming and come back to it ("Remember the Devils' big comeback? We'll get there!"), and make reveals a little dramatic.
+- **Warm baseline, big peaks.** Most Chris lines are [warmly], [happy], [playfully], or [excited]. Save [shouting] for segment labels and the biggest moments (a Devils or Panthers win), so they really pop.
+- **Leave breathing room.** Pauses cost nothing to voice. Use short `{ "pause": 1 }` beats after big news or a joke so Rory can react.
+- **Chris's own sayings.** Chris has a few signature phrases of his own to rotate, one or two an episode: "Holy hockey pucks!", "What a beauty!" (for a great goal), "Touchdown-tastic!", "Let's GOOO!". Do not borrow Jake's own catchphrases.
+- **A warm goodbye with a tease.** Just before the outro's fixed lines, Chris tells Rory what tomorrow's feature is ("Tomorrow's Tuesday, and a special guest is stopping by!").
+
 ## Keep Biscuit fresh
 
 Rory loves Biscuit, but past scripts repeated him a lot. Before writing, read Biscuit's lines in the last five files in `drafts/` and do not reuse any of his bits, catchphrases, or sound words. In particular, retire these:
@@ -122,7 +138,7 @@ Don't repeat any joke in `state.json` recent_jokes.
 
 ### 7. outro
 
-Always exactly:
+First, one Chris line teasing tomorrow's feature by name (see "How Chris talks"). Then always exactly:
 
 - CHRIS: "That's the game for today, Rory!"
 - BISCUIT: "Keep your stick on the ice and your smile on your face!" (Biscuit alone, never both hosts at once.)
@@ -178,7 +194,7 @@ Write the script as JSON to `work/script.json`:
 - **Energy direction on every line.** The voices only sound lively when the text tells them how to sound. Chris is a high-energy, whimsical kids' show host, never a flat narrator:
   - Start every Chris line with a tag: [excited], [happy], [playfully], [curious], [warmly], [dramatically], or [laughs].
   - In longer lines, change the tag where the feeling changes (a new game, a big result, a surprise), about every one or two sentences.
-  - Segment labels and big moments get [shouting] ("[shouting] It's HOCKEY TIME!", "[shouting] The Devils WIN!").
+  - Segment labels and big moments get [shouting] ("[shouting] It's HOCKEY TIME!", "[shouting] The Devils WIN!"), and only those (see "Warm baseline, big peaks").
   - Use "..." right before a big reveal for a dramatic build ("and this is... [shouting] Rise and Score!").
   - Capitalize one key word now and then for punch (TWO goals, FIRST place).
   - Biscuit gets the same treatment, always goofy: start every Biscuit line with [silly] or [high voice] (often both), and mix in [giggles], [gasps], [snorts], [mischievously], [dramatically], [grumbling] and [shouting]. Silly sound words ("Wiggle wiggle!", "Up top!") and BIG capitalized words help. Never leave a Biscuit line without a tag.
