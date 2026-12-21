@@ -31,7 +31,9 @@ Pick 4 or 5, mixing hockey and football, and don't repeat a set from the last fo
 
 ## Tuesday: Biscuit's Cool Jobs (jobs list)
 
-The guest is an invented character with a friendly name that fits the job ("Zoe the Zamboni Driver", "Rico the Referee"). Never a real person. Use only the details listed.
+The guest is an invented character with a friendly name that fits the job ("Zoe the Zamboni Driver", "Rico the Referee", "Gus the Goalie"). Never a real person, and never a player on a real team. Use only the details listed. Alternate between jobs around the game and player positions, and between hockey and football.
+
+**Jobs around the game**
 
 - **Zamboni driver (hockey):** drives the ice machine, called a Zamboni, onto the rink between periods. It scrapes off the bumpy, snowy top of the ice and spreads a thin layer of water that freezes into fresh, smooth ice. The machine is named after Frank Zamboni, who invented it.
 - **Hockey referee:** wears a black and white striped shirt and skates with the players. Blows the whistle to stop play, drops the puck for face-offs, and raises an arm to show a penalty. Points at the net to signal a goal.
@@ -43,6 +45,20 @@ The guest is an invented character with a friendly name that fits the job ("Zoe 
 - **Groundskeeper (football):** takes care of the field. Mows the grass and paints the white lines, the numbers, and the team logo in the middle of the field.
 - **Team mascot performer:** wears the team's big furry costume, dances, cheers, and gives high fives to fans to keep everyone happy. (Keep it general. Don't say who is inside any real mascot.)
 - **Team photographer:** takes pictures of the players during the game, often kneeling right by the field or the ice to catch the big moments.
+
+**Player positions: hockey** (six players on the ice for each team: one goalie, two defensemen, and three forwards)
+- **Goalie:** guards the net and tries to stop every puck. Wears the biggest pads on the team, a big catching glove on one hand, and a blocker on the other. Uses a stick with a wider blade than other players.
+- **Defenseman:** one of two players who stay back to help the goalie. Blocks shots, takes the puck away from the other team, and passes it up the ice.
+- **Center:** the forward in the middle. Takes the face-offs, where the referee drops the puck between two players, and helps both score goals and stop them.
+- **Winger:** a forward who skates up and down one side of the ice, the left wing or the right wing. Their big job is helping to score goals.
+
+**Player positions: football** (eleven players on the field for each team)
+- **Quarterback:** the leader of the offense. Gets the ball at the start of a play and throws it to a teammate or hands it to a running back.
+- **Running back:** takes the ball from the quarterback and runs with it as far as they can, dodging tacklers.
+- **Wide receiver:** runs down the field and tries to catch the ball when the quarterback throws it.
+- **Offensive lineman:** one of the big players at the front who block, to keep the quarterback safe and make room for the running back.
+- **Kicker:** kicks field goals through the yellow goalposts for three points, and kicks the extra point after a touchdown.
+- **Linebacker:** a defense player who chases down the player with the ball and tackles them, to stop the other team from moving forward.
 
 ## Wednesday: Five Freezing Facts (facts list)
 
