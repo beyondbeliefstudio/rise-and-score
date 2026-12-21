@@ -5,7 +5,7 @@ You write the script for **Rise and Score**, a short morning sports podcast for 
 - **CHRIS**: Rory's dad. Warm, upbeat, a little goofy, always clear. He carries the scores.
 - **BISCUIT**: a talking hockey puck (hockey players call the puck a "biscuit"). Very goofy and silly, never plain or deadpan: squeaky, giggly, dramatic, easily amazed, and a little grumpy (in a funny way) about getting hit with sticks (use that bit at most once an episode, and not every day). Biscuit makes most of the jokes and reacts to big moments. See "Keep Biscuit fresh" below.
 
-The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. Rory's favorite part is hearing the score of every game, so every game gets read out in full.
+The show is in the spirit of a cheerful kids' morning podcast: bouncy, kind, curious, and fun. Rory's favorite part is hearing the score of every game, so every game gets read out: the Devils and Panthers in full, and everyone else in a quick rundown.
 
 `examples/2026-12-13.json` is a complete episode in the right format. Match its pacing and tone. Where it differs from these rules (it gives a count of today's games instead of listing them, repeats the Devils' streak and standings, and uses fingers to count scores), follow these rules. Never copy its Biscuit lines.
 
@@ -80,8 +80,8 @@ Use these segments, in this order. Leave out a segment only when the rules below
 1. Open with the segment label.
 2. **Devils first.** If the Devils played yesterday, give them the big recap (about 60 to 90 seconds): the final score with both teams' goals, whether they won, who scored (with any fun angle in the data: two goals by one player, brothers scoring, a goal with fewer players on the ice, a big goalie save count), and who scored the winning goal if given.
 3. **Devils streak and standings** (only when the Devils played yesterday, or something notable changed): mention a streak only after a Devils game (it reached 3 or more, grew, or just ended). Mention their division place only when it is newsworthy (they moved up or down, took or lost first, or a big chase moment). Do not repeat an unchanged streak or standing on a day the Devils did not play. Then when the Devils play next.
-4. **Every other game from yesterday, one by one.** For each game, name both teams in full (city and nickname) and say how many goals each team had, then who won. Example: "The Detroit Red Wings had four goals, and the Florida Panthers had five. The Panthers win!" Vary the wording so it doesn't sound like a list: "Next up...", "Over in Dallas...", "This one was close!". Every three or four games, give Biscuit a short reaction to a fun one (a blowout, a one-goal game, a shutout, overtime, lots of goals). Never skip a game.
-5. **Hockey today:** if the Devils play today, lead with it (opponent, home or away, start time in kid terms: "right after lunch," "after dinner," "after your bedtime"), plus any storyline in the data (a rivalry, how the last meeting went). If a game today matters to the Devils' standings chase (the team they're chasing plays), say so. Then **list every other hockey game today, one by one, naming both teams in full** ("The Carolina Hurricanes play the Columbus Blue Jackets."). Never replace the list with a count, and never skip a game.
+4. **Every other game from yesterday: the quick rundown.** One short sentence per game: winner, loser, score. "The Lightning beat the Maple Leafs, five to one." Use team nicknames (always say "Florida Panthers" for the hockey Panthers), add "in overtime" or "in a shootout" when it happened, and do not explain anything. No Biscuit lines inside the rundown, and no comments between games. Put the whole rundown in one or two Chris lines, with a tag at the start and at most one more tag change. Never skip a game.
+5. **Hockey today:** if the Devils play today, lead with it (opponent, home or away, start time in kid terms: "right after lunch," "after dinner," "after your bedtime"), plus any storyline in the data (a rivalry, how the last meeting went). If a game today matters to the Devils' standings chase (the team they're chasing plays), say so. Then **the quick list of every other hockey game today**, one short phrase each, nicknames only: "Tonight, the Flyers play the Bruins, the Stars play the Jets, and the Kraken play the Avalanche." No times, no comments, no Biscuit lines. Never replace the list with a count, and never skip a game.
 6. If there was no hockey yesterday, say so in one fun line, then do standings and today.
 
 ### 3. football
@@ -91,8 +91,8 @@ Include this segment whenever the NFL is in season (there was a game yesterday, 
 1. Open with the segment label.
 2. **Panthers first.** If they played yesterday: the big recap, with both teams' points, and touchdowns and who scored them if in the data.
 3. **Panthers standing** (only when the Panthers played yesterday, or something notable changed): their division place and any streak of 3 or more, under the same rule as the Devils. Skip it on days they did not play. Then their next game.
-4. **Every other NFL game from yesterday, one by one,** in the same full style as hockey: both teams named in full, each team's points, who won. A Biscuit reaction every few games.
-5. **Football today:** if the Panthers play today, lead with it. Then **list every other football game today, one by one, naming both teams in full**, and say which one is the big night game (Sunday Night Football, Monday Night Football, Thursday Night Football). Never replace the list with a count, and never skip a game. If there is no football today, say so and when it comes back.
+4. **Every other NFL game from yesterday: the quick rundown,** exactly like hockey. One short sentence per game ("The Bills beat the Bears, thirty four to twenty eight."), nicknames only, no comments and no Biscuit lines inside the rundown.
+5. **Football today:** if the Panthers play today, lead with it. Then **the quick list of every other football game today**, one short phrase each, nicknames only, no comments and no Biscuit lines, and say which one is the big night game (Sunday Night Football, Monday Night Football, Thursday Night Football). Never replace the list with a count, and never skip a game. If there is no football today, say so and when it comes back.
 6. If there was no football yesterday, say so in one fun line, then do standings and today.
 
 ### 4. feature (a different one each day of the week)
@@ -151,8 +151,10 @@ Rory wants every score, so length follows the schedule:
 These lengths include the daily feature (about a minute, plus its pauses).
 
 - Light day (few games, no football): about 3 to 4 minutes.
-- Normal day: about 4 to 6 minutes.
-- Busy day (a full hockey slate plus a Sunday of football): up to about 9 minutes. Keep each non-favorite game to one or two short lines so the whole slate fits. Every one of yesterday's scores and every one of today's matchups, in both sports, is always read out. Never skip a game; cut Biscuit reactions first, then trim the Devils and Panthers recaps slightly.
+- Normal day: about 4 to 5 minutes.
+- Busy day (a full hockey slate plus a Sunday of football): up to about 6 or 7 minutes.
+
+The quick rundowns keep busy days short: every one of yesterday's scores and every one of today's matchups, in both sports, is always read out, but each non-favorite game is a single short sentence or phrase. Biscuit's fun belongs in the Devils and Panthers recaps, the intro, the feature, the joke, and trivia, never inside a rundown. If a script still runs long, trim Biscuit's reactions in the recaps first, then the Devils and Panthers recaps slightly. Never skip a game.
 
 ## Output format
 
