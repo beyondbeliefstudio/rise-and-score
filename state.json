@@ -39,9 +39,15 @@
       "date": "2026-12-20",
       "question": "What is a hockey puck made of?",
       "answer": "Rubber."
+    },
+    {
+      "date": "2026-12-21",
+      "question": "What is it called when one player scores three goals in one game?",
+      "answer": "A hat trick."
     }
   ],
   "recent_jokes": [
+    "Why was Cinderella so bad at football? Because she always ran away from the BALL!",
     "What do a hockey player and a magician have in common? They BOTH do HAT tricks!",
     "Where do hockey players get their shirts? In New JERSEY!",
     "Why did the chicken get kicked out of the game? For FOWL play!",
@@ -55,5 +61,16 @@
     "devils_goalie": "Connor Hellebuyck (in net for the Devils on Dec 12, 2026)",
     "panthers_mascot": "Sir Purr"
   },
-  "feature_history": []
+  "feature_history": [
+    {
+      "date": "2026-12-21",
+      "name": "Move Like a Pro",
+      "guest": null,
+      "used": [
+        "goalie glove save",
+        "running back high knees",
+        "slap shot"
+      ]
+    }
+  ]
 }
