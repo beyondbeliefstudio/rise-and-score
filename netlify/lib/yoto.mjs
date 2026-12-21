@@ -219,7 +219,13 @@ const SEGMENT_INFO = {
   joke: { title: "Joke Time", icon: "seg-joke.png" },
   trivia: { title: "Trivia Time", icon: "seg-trivia.png" },
   outro: { title: "See You Tomorrow!", icon: "day" },
+  feature: { title: "Bonus Time", icon: "day" },
 };
+
+// The feature segment changes by day of the week (Sunday first), so its chapter is named for the day's feature.
+const FEATURE_TITLES = ["Game Day Hype", "Move Like a Pro", "Biscuit's Cool Jobs", "Five Freezing Facts",
+  "Would You Rather", "Mystery Team Friday", "Biscuit's Highlight Reel"];
+const featureTitle = (date) => FEATURE_TITLES[new Date(`${date}T12:00:00Z`).getUTCDay()] || SEGMENT_INFO.feature.title;
 
 // Writes the playlist from state.lastTrack: one chapter per segment (or one track for
 // older single-file episodes), with the cover art and per-chapter icons.
@@ -250,7 +256,8 @@ async function savePlaylist(token, state, base) {
     const segInfo = SEGMENT_INFO[p.segment];
     const icon = !segInfo || segInfo.icon === "day" ? dayIconRef : await iconFor(token, state, base, `seg-${p.segment}`, segInfo.icon);
     const display = icon ? { display: { icon16x16: icon } } : {};
-    const title = !segInfo ? episodeTitle : p.segment === "intro" ? `${dayName}: ${segInfo.title}` : segInfo.title;
+    const title = !segInfo ? episodeTitle : p.segment === "intro" ? `${dayName}: ${segInfo.title}`
+      : p.segment === "feature" ? featureTitle(t.date) : segInfo.title;
     const info = p.info || {};
     const duration = Math.round(info.duration || 0);
     const fileSize = info.fileSize || 0;

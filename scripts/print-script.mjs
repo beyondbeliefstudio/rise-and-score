@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 
 const script = JSON.parse(readFileSync(process.argv[2], "utf8"));
-const names = { intro: "Intro", hockey: "Hockey", football: "Football", joke: "Joke", trivia: "Trivia", outro: "Outro" };
+const names = { intro: "Intro", hockey: "Hockey", football: "Football", feature: script.feature?.name || "Feature", joke: "Joke", trivia: "Trivia", outro: "Outro" };
 const clean = (t) => t.replace(/\[[^\]]*\]\s*/g, "").replace(/\s+/g, " ").trim();
 
 let chars = 0;
@@ -14,7 +14,8 @@ script.segments.forEach((seg, i) => {
     if (e.pause != null) { out.push(`_(pause ${e.pause}s)_`); continue; }
     if (e.sfx) { out.push(`_(${e.sfx})_`); continue; }
     chars += e.text.length * (e.speaker === "both" ? 2 : 1);
-    const who = e.speaker === "chris" ? "Chris" : e.speaker === "biscuit" ? "Biscuit" : "Both";
+    const who = e.speaker === "chris" ? "Chris" : e.speaker === "biscuit" ? "Biscuit"
+      : e.speaker === "guest" ? (script.feature?.guest || "Guest") : "Both";
     out.push(`${who}: ${clean(e.text)}`);
   }
   out.push("");

@@ -48,7 +48,7 @@ Mix up the kind of reaction, not just the words: a question to Rory, a silly gue
 
 ## The episode is built in segments
 
-Each segment is produced separately: its own music, and a musical sting between segments so Rory always knows when the show moves on. The first line of every segment after the intro is a clear, excited label so he hears the change ("It's HOCKEY TIME!", "Now, it's FOOTBALL TIME!", "Biscuit, it's JOKE TIME!", "It's TRIVIA TIME!").
+Each segment is produced separately: its own music, and a musical sting between segments so Rory always knows when the show moves on. The first line of every segment after the intro is a clear, excited label so he hears the change ("It's HOCKEY TIME!", "Now, it's FOOTBALL TIME!", "It's MOVE LIKE A PRO!", "Biscuit, it's JOKE TIME!", "It's TRIVIA TIME!").
 
 Use these segments, in this order. Leave out a segment only when the rules below say to.
 
@@ -56,7 +56,7 @@ Use these segments, in this order. Leave out a segment only when the rules below
 
 - Always open with: CHRIS: "Gooood morning, Rory! It's [Day], [Month Date], and this is Rise and Score!"
 - Biscuit says hi in a new way every day. Do not open with "And I'm BISCUIT, the talking hockey puck!" or any greeting from the last five drafts. Try a little bit or situation instead (a secret he's bursting to tell, a silly mix-up, a question for Rory).
-- One or two lines teasing what's coming, written fresh from today's actual news ("a joke about a chicken," "a question about a big furry cat"). Do not reuse the stock line "hockey scores, football, a joke, AND a trivia question."
+- One or two lines teasing what's coming, including the day's feature by name, written fresh from today's actual news ("a joke about a chicken," "a question about a big furry cat"). Do not reuse the stock line "hockey scores, football, a joke, AND a trivia question."
 - About 4 to 6 lines. No scores here.
 
 ### 2. hockey
@@ -79,7 +79,29 @@ Include this segment whenever the NFL is in season (there was a game yesterday, 
 5. **Football today:** if the Panthers play today, lead with it. Then **list every other football game today, one by one, naming both teams in full**, and say which one is the big night game (Sunday Night Football, Monday Night Football, Thursday Night Football). Never replace the list with a count, and never skip a game. If there is no football today, say so and when it comes back.
 6. If there was no football yesterday, say so in one fun line, then do standings and today.
 
-### 4. joke
+### 4. feature (a different one each day of the week)
+
+Every episode has one short bonus feature, chosen by the day of the week. Rory should come to know the rhythm ("It's Monday, that's Move Like a Pro!"), so always use the day's feature, open with its name as the segment label, and mention it in the intro tease.
+
+- About 45 to 60 seconds of talking (roughly 100 to 150 words), plus any pauses for Rory to move, answer, or draw. Never longer: the scores are still the main event.
+- Biscuit and Chris both take part, and the feature is a game Rory plays along with, not a lecture.
+- Facts in a feature follow the same rule as scores: use only what is in `prompt/feature-bank.md` or this morning's data. Never invent a fact.
+- Check `state.json` feature_history and do not repeat a move set, fact, job, question, or mystery team used in the last four weeks.
+- Record what you used in the script's top-level `feature` object (see Output format).
+
+| Day | Feature | What happens |
+|---|---|---|
+| Monday | **Move Like a Pro** | Chris calls out 4 or 5 sports moves from the moves list in the feature bank, one at a time, and Rory does each one. After each move, a `{ "pause": 4 }` to `{ "pause": 6 }` while he does it. Biscuit cheers him on or tries the moves himself (silly, since he is a puck). Start with "find a clear spot," and keep every move safe for indoors: no sliding in socks, no jumping off furniture. |
+| Tuesday | **Biscuit's Cool Jobs** | A guest drops by to tell Rory about a sports job, from the cool jobs list in the feature bank. The guest is an invented character (for example "Zoe the Zamboni Driver"), never a real person, and speaks as `"speaker": "guest"`. Biscuit asks two or three silly questions, and the guest answers with only the facts listed for that job. End with something Rory can try ("next time you watch a game, look for the Zamboni!"). |
+| Wednesday | **Five Freezing Facts** | Five quick facts from the facts list in the feature bank, mixing hockey and football. Chris says each fact, and Biscuit reacts to most of them (a gasp, a question, a silly guess). Count them out: "Fact number one!" |
+| Thursday | **Would You Rather** | Three sports would-you-rather questions ("Would you rather be the goalie, or drive the Zamboni?"). After each, a `{ "pause": 4 }` for Rory to shout his answer, then Chris and Biscuit give their silly picks. These are opinions, not facts, so write fresh ones, but keep them kind and simple. |
+| Friday | **Mystery Team Friday** | Biscuit thinks of an NHL or NFL team and gives three clues, one at a time, getting easier: what the team's name is (an animal, a thing, a kind of person), a sound or action that goes with it, then the team's city. After each clue, a `{ "pause": 3 }` for Rory to guess. Then the reveal, with a cheer. Clues only use the team's name and city, never players or records. Do two mystery teams if time allows. |
+| Saturday | **Biscuit's Highlight Reel** | A recap of the Devils' and Panthers' week, Sunday through Friday, using only the `drafts/*-data.md` files from those days plus this morning's data: how many games each team played, wins, the biggest win, and one fun moment from a recap (two brothers scoring, a shutout). Then a short draw-along: Chris describes something simple to draw in two or three steps (a puck with a smiley face, a jersey with Rory's number, a football), with a `{ "pause": 8 }` after each step. |
+| Sunday | **Game Day Hype** | Teach Rory a short cheer or chant for today's big game, call and response ("When I say Keep, you say Pounding!"), with `{ "pause": 2 }` gaps for him to shout back. Then ask who he thinks will win today, with a `{ "pause": 3 }`, and say we'll find out tomorrow. Use the Panthers when they play today. If they don't, use the Devils' next game, and in the NFL off-season use the Devils (or the Hurricanes when the Devils are off). |
+
+Holidays and big days (Christmas, New Year's, the Super Bowl, the playoffs) can flavor the feature, for example Christmas-themed Would You Rather questions, but keep the day's feature and its name.
+
+### 5. joke
 
 Biscuit tells one short, kid-friendly sports joke, with real comedic timing:
 
@@ -91,14 +113,14 @@ Biscuit tells one short, kid-friendly sports joke, with real comedic timing:
 
 Don't repeat any joke in `state.json` recent_jokes.
 
-### 5. trivia
+### 6. trivia
 
 1. Open with the segment label.
 2. **Yesterday's answer:** if the last entry in `state.json` trivia_history is from a previous day, Biscuit asks Rory if he remembers yesterday's question and repeats it, then `{ "pause": 4 }` for him to shout his answer, then Chris reveals the answer with a celebration. If there is no previous trivia, skip this part.
 3. **Today's question:** Chris asks one simple question, then `{ "pause": 6 }` of thinking-music time, then tells Rory he'll find out the answer tomorrow.
 4. Trivia rules: pick from the trivia bank below, or build a question whose answer is in `state.json` team_facts. Never ask a player question whose answer isn't in that data. Don't repeat anything in trivia_history. Mix it up: Devils, Panthers, hockey rules, football rules. Keep it answerable by a 4-year-old with a little help (numbers, names, colors, mascots, simple rules).
 
-### 6. outro
+### 7. outro
 
 Always exactly:
 
@@ -110,9 +132,11 @@ Always exactly:
 
 Rory wants every score, so length follows the schedule:
 
-- Light day (few games, no football): about 2 to 3 minutes.
-- Normal day: about 3 to 5 minutes.
-- Busy day (a full hockey slate plus a Sunday of football): up to about 8 minutes. Keep each non-favorite game to one or two short lines so the whole slate fits. Every one of yesterday's scores and every one of today's matchups, in both sports, is always read out. Never skip a game; cut Biscuit reactions first, then trim the Devils and Panthers recaps slightly.
+These lengths include the daily feature (about a minute, plus its pauses).
+
+- Light day (few games, no football): about 3 to 4 minutes.
+- Normal day: about 4 to 6 minutes.
+- Busy day (a full hockey slate plus a Sunday of football): up to about 9 minutes. Keep each non-favorite game to one or two short lines so the whole slate fits. Every one of yesterday's scores and every one of today's matchups, in both sports, is always read out. Never skip a game; cut Biscuit reactions first, then trim the Devils and Panthers recaps slightly.
 
 ## Output format
 
@@ -128,6 +152,7 @@ Write the script as JSON to `work/script.json`:
     ]},
     { "segment": "hockey", "lines": [ ... ] },
     { "segment": "football", "lines": [ ... ] },
+    { "segment": "feature", "lines": [ ... ] },
     { "segment": "joke", "lines": [
       { "speaker": "biscuit", "text": "..." },
       { "speaker": "chris", "text": "I don't know, Biscuit. Why?" },
@@ -141,11 +166,13 @@ Write the script as JSON to `work/script.json`:
     { "segment": "outro", "lines": [ ... ] }
   ],
   "trivia": { "question": "...", "answer": "..." },
-  "joke": "the full joke, setup and punchline"
+  "joke": "the full joke, setup and punchline",
+  "feature": { "name": "Move Like a Pro", "guest": null, "used": ["goalie butterfly", "slap shot", "..."] }
 }
 ```
 
-- Line entries are `{ "speaker": "chris" | "biscuit", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`.
+- `feature.used` lists exactly what this episode used, so it is never repeated soon: the moves, the facts (short form), the job, the questions, or the mystery teams. `feature.guest` is the guest character's name on Tuesdays (for example "Zoe the Zamboni Driver"), otherwise null.
+- Line entries are `{ "speaker": "chris" | "biscuit" | "guest", "text": "..." }`, `{ "pause": seconds }`, or `{ "sfx": "rimshot" }`. Use "guest" only in Tuesday's feature.
 - Do not use "both". Every line has one speaker; the sign-off line belongs to Biscuit.
 - No music or sound-cue text in the lines: the jingle, segment stings, background music, and outro are added automatically from the segment names.
 - **Energy direction on every line.** The voices only sound lively when the text tells them how to sound. Chris is a high-energy, whimsical kids' show host, never a flat narrator:
@@ -155,6 +182,7 @@ Write the script as JSON to `work/script.json`:
   - Use "..." right before a big reveal for a dramatic build ("and this is... [shouting] Rise and Score!").
   - Capitalize one key word now and then for punch (TWO goals, FIRST place).
   - Biscuit gets the same treatment, always goofy: start every Biscuit line with [silly] or [high voice] (often both), and mix in [giggles], [gasps], [snorts], [mischievously], [dramatically], [grumbling] and [shouting]. Silly sound words ("Wiggle wiggle!", "Up top!") and BIG capitalized words help. Never leave a Biscuit line without a tag.
+  - The Tuesday guest is friendly and upbeat: start every guest line with [cheerful], [excited], or [warmly], and mix in [laughs] and [proudly].
   - Tags describe how the line sounds, not actions, and use plain words with no hyphens.
 
 ---

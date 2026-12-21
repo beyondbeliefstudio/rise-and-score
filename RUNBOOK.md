@@ -12,7 +12,7 @@ All times are America/New_York. "Yesterday" means the calendar day before today 
 ## 1. Set up
 
 1. Attach the repo with push access (`add_repo`, owner `beyondbeliefstudio`, repo `rise-and-score`, access `push`), clone it, and work from its folder.
-2. Read `config.json`, `state.json`, and `prompt/show-rules.md` in full.
+2. Read `config.json`, `state.json`, `prompt/show-rules.md`, and `prompt/feature-bank.md` in full. Note today's day of the week: it decides the daily feature.
 3. Make a scratch folder `work/` (it is git-ignored).
 
 ## 2. Gather the facts
@@ -26,6 +26,7 @@ Collect, and save as `work/data.md` so the facts are written down before scripti
 - NHL standings (Devils' division place, points, and the team in first) and NFL standings (Panthers' division place and record).
 - The Devils' and Panthers' current win or loss streak, if you can confirm it from a reliable source. If you can't confirm a streak, leave it out.
 - The next Devils game and next Panthers game.
+- **Saturdays only (Biscuit's Highlight Reel):** a "This week" section listing every Devils and Panthers game from Sunday through Friday, with scores and one fun detail each, taken from those days' `drafts/*-data.md` files plus this morning's data. If a day's data file is missing, look that game up like any other score.
 
 Use the sports data tool (scores, game_stats, standings) when it is available. Otherwise use web search, preferring nhl.com, nfl.com, and espn.com. Never fill a gap from memory.
 
@@ -51,7 +52,7 @@ Follow `prompt/show-rules.md` exactly, using `work/data.md` and `state.json`. Wr
 
 Use the ElevenLabs connector.
 
-- Voice IDs and the model come from `config.json` (`voices.chris`, `voices.biscuit`, `ttsModel`).
+- Voice IDs and the model come from `config.json` (`voices.chris`, `voices.biscuit`, `ttsModel`). Tuesday's Cool Jobs guest lines (`"speaker": "guest"`) use `voices.guest`.
 - For each spoken line, call `creative_generate_speech` with `generations_count: 1`. Pass the `flow_id` from the first call to every later call so the whole episode lives on one flow.
 - A `"both"` line is generated twice, once per voice. Pause and sfx entries need no generation.
 - Never call a generation a second time to retry a line that is still running. Wait, then read results with `creative_get_generations` (up to 4 IDs per call). Only regenerate a line if its generation actually failed, and only once.
@@ -61,12 +62,12 @@ Use the ElevenLabs connector.
 
 `node scripts/build-episode.mjs work/script.json work/lines work/Rise-and-Score-YYYY-MM-DD.mp3`
 
-This adds the intro jingle, each segment's sting and background music (set in `config.json` under `segments`), the joke rimshot, and the outro. It stops with a clear error if any line file is missing. It also cuts the finished episode into one file per segment in `work/Rise-and-Score-YYYY-MM-DD-chapters/` (intro, hockey, football, joke, trivia, outro), which become separate chapters on Rory's Yoto card.
+This adds the intro jingle, each segment's sting and background music (set in `config.json` under `segments`), the joke rimshot, and the outro. It stops with a clear error if any line file is missing. It also cuts the finished episode into one file per segment in `work/Rise-and-Score-YYYY-MM-DD-chapters/` (intro, hockey, football, feature, joke, trivia, outro), which become separate chapters on Rory's Yoto card.
 
 ## 6. Publish and save state
 
 1. `node scripts/publish.mjs work/Rise-and-Score-YYYY-MM-DD.mp3 YYYY-MM-DD "<script title>"` (it picks up the chapters folder automatically and publishes the chapter files too)
-2. Update `state.json`: append `{ date, question, answer }` from the script's trivia to `trivia_history`, and add the joke to the front of `recent_jokes` (keep the newest 30).
+2. Update `state.json`: append `{ date, question, answer }` from the script's trivia to `trivia_history`, add the joke to the front of `recent_jokes` (keep the newest 30), and append `{ date, name, guest, used }` from the script's `feature` to `feature_history` (keep the newest 60).
 3. Commit (`Episode YYYY-MM-DD`) and push to `main`. Netlify deploys the feed, and within about 20 minutes the Yoto uploader puts the new episode on the Rise and Score playlist.
 
 ## 7. Deliver

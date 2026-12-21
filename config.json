@@ -7,7 +7,8 @@
   "episodesInFeed": 1,
   "voices": {
     "chris": "KHR1pGATYBJzAVbGy2ct",
-    "biscuit": "BRruTxiLM2nszrcCIpz1"
+    "biscuit": "BRruTxiLM2nszrcCIpz1",
+    "guest": "Cq8gMra8w0trADKyB4Hi"
   },
   "ttsModel": "eleven_v4",
   "introJingle": "assets/intro.mp3",
@@ -24,6 +25,10 @@
     "football": {
       "bed": "assets/bed-football.mp3",
       "sting": "assets/sting-football.mp3"
+    },
+    "feature": {
+      "bed": "assets/bed.mp3",
+      "sting": "assets/sting-hockey.mp3"
     },
     "joke": {
       "bed": null,
