@@ -35,7 +35,7 @@ The guest is an invented character with a friendly name that fits the job ("Zoe 
 
 **Jobs around the game**
 
-- **Zamboni driver (hockey):** drives the ice machine, called a Zamboni, onto the rink between periods. It scrapes off the bumpy, snowy top of the ice and spreads a thin layer of water that freezes into fresh, smooth ice. The machine is named after Frank Zamboni, who invented it.
+- **Zamboni driver (hockey):** drives the ice machine, called a Zamboni, onto the rink between periods. It scrapes off the bumpy, snowy top of the ice and spreads a thin layer of water that freezes into fresh, smooth ice. The machine is named after Frank Zamboni, who invented it. More detail (source: Wikipedia, "Ice resurfacer"): a big, sharp blade underneath shaves off the top layer of ice; the shavings (snow) are scooped into a snow tank inside the machine, which the driver dumps out afterward; a towel dragged behind the machine lays down the water; traditionally the water is hot; Frank Zamboni built the first one in 1949, in California.
 - **Hockey referee:** wears a black and white striped shirt and skates with the players. Blows the whistle to stop play, drops the puck for face-offs, and raises an arm to show a penalty. Points at the net to signal a goal.
 - **Equipment manager:** takes care of all the team's gear. Sharpens the skates so the blades glide, gets the sticks ready, packs everything for road trips, and fixes gear during the game.
 - **Goal judge (hockey):** sits right behind the net and turns on the red light behind the goal when a goal is scored.

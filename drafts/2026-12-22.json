@@ -114,48 +114,64 @@
           "text": "[shouting] It's BISCUIT'S COOL JOBS!"
         },
         {
-          "speaker": "chris",
-          "text": "[excited] Rory, our special guest is here! [playfully] Biscuit, tell Rory about this job!"
-        },
-        {
           "speaker": "biscuit",
-          "text": "[high voice] [excited] Ooh, yes! It's the Zamboni driver! [silly] When the players take their break, the driver drives a big ice machine, the Zamboni, onto the rink. [curious] It scrapes off the bumpy, snowy ice. [high voice] Then it spreads a little water that freezes into smooth new ice! [giggles] Fresh ice for me!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] Great job, Biscuit! [excited] Now let's say hello to... Zoe the Zamboni Driver! [happy] Welcome, welcome, welcome!"
+          "text": "[high voice] [excited] Zoe the Zamboni Driver is HERE! [silly] Zoe, I have SO many questions. What do you do?"
         },
         {
           "speaker": "guest",
-          "text": "[cheerful] Hi Rory! Hi Biscuit!"
+          "text": "[cheerful] I drive the Zamboni! It's a big machine that makes the hockey ice smooth again. [excited] When the players take their break, I drive it right out onto the rink!"
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [curious] Zoe, what do you do during a game?"
+          "text": "[high voice] [curious] Why does the ice need fixing?"
         },
         {
           "speaker": "guest",
-          "text": "[cheerful] I take care of the ice, [proudly] so it's fresh and smooth for the players!"
+          "text": "[warmly] By the break, the top of the ice is all bumpy and snowy. [laughs] Bumpy ice is no fun for a puck!"
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [curious] What do you use?"
+          "text": "[silly] [gasps] That's TRUE! I hate bumps! [curious] So how does the Zamboni fix it?"
         },
         {
           "speaker": "guest",
-          "text": "[proudly] My Zamboni! [warmly] It's named after Frank Zamboni, the man who invented it."
+          "text": "[proudly] Underneath, there's a big, sharp blade. It shaves off the bumpy top of the ice. [excited] Then all that snow gets scooped up into a snow tank, inside the machine!"
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [silly] How do you help your team win?"
+          "text": "[high voice] [gasps] A snow tank?! [mischievously] Do you ever build a snowman with it?"
         },
         {
           "speaker": "guest",
-          "text": "[warmly] I give both teams fresh, smooth ice to play on!"
+          "text": "[laughs] It's a LOT of snow, Biscuit! [cheerful] When I'm done, I dump it all out."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [curious] What's your favorite part?"
+          "text": "[high voice] [curious] Then what happens?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[warmly] Then my Zamboni drags a towel behind it, and spreads a thin layer of water. [excited] The water freezes into fresh, shiny, smooth ice! [playfully] And guess what? It's usually HOT water!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [dramatically] HOT water? On the ICE? [giggles] That's like giving a snowman a bubble bath!"
+        },
+        {
+          "speaker": "guest",
+          "text": "[laughs] I know, it sounds silly! [cheerful] But it still freezes nice and smooth."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Who invented the Zamboni?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[proudly] A man named Frank Zamboni! He built the very first one, a long, long time ago. [laughs] That's why it has his name."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [curious] What's your favorite part?"
         },
         {
           "speaker": "guest",
@@ -163,19 +179,15 @@
         },
         {
           "speaker": "biscuit",
-          "text": "[mischievously] [high voice] Zoe... can I ride on the Zamboni with you? [giggles] I'll sit VERY still!"
+          "text": "[mischievously] [high voice] Zoe... can I ride along next time? [giggles] I'll sit VERY still!"
         },
         {
           "speaker": "guest",
-          "text": "[laughs] Sure, Biscuit! [cheerful] Just don't slide away!"
-        },
-        {
-          "speaker": "guest",
-          "text": "[warmly] Thanks for listening, Rory! [cheerful] Next time you watch a hockey game, look for me driving the Zamboni when the players take their break!"
+          "text": "[laughs] Sure, Biscuit! [cheerful] Rory, next time you watch a hockey game, look for me when the players take their break. I'll be the one on the Zamboni, with a little puck on the seat!"
         },
         {
           "speaker": "chris",
-          "text": "[happy] Thank you, Zoe! [playfully] Rory, if YOU drove a Zamboni, what color would it be?"
+          "text": "[playfully] Rory, if YOU drove a Zamboni, what color would it be?"
         },
         {
           "pause": 3
