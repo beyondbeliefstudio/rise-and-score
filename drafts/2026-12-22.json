@@ -1,0 +1,296 @@
+{
+  "title": "Rise and Score: Tuesday, December 22",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[excited] Gooood morning, Rory! [happy] It's Tuesday, December twenty second, and this is... [shouting] Rise and Score!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] Rory, don't look yet! I'm still polishing myself! Rub, rub, rub... [giggles] Okay, NOW! Am I shiny?"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Mm-hmm! Rory says you're super shiny, Biscuit. [curious] But why so fancy today?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] Because it's TUESDAY! [silly] And on Tuesday, somebody special comes to visit!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] That's right! It's Biscuit's Cool Jobs, and today's guest drives a GIANT machine on the ice! [playfully] We've also got a joke about dessert, and a question about kicking a football."
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's HOCKEY TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Did the Devils play last night? [silly] Did they? Did they? Did they?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Nope! The Devils took a rest day. [excited] But they play TONIGHT, and it's a big one. We'll get there! [happy] First, the rest of last night's scores."
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] The Canucks beat the Mammoth, five to one. The Capitals beat the Maple Leafs, three to zero. The Golden Knights beat the Hurricanes, four to one. [excited] The Blues beat the Florida Panthers, seven to five. And the Blue Jackets beat the Flyers, four to three, in overtime."
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] Now, the Devils are chasing the Carolina Hurricanes. [playfully] The Hurricanes lost last night... so if the Devils win tonight, they get a little bit closer!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] Tiptoe, tiptoe, tiptoe... [giggles] [high voice] Here come the Devils!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Tonight, after dinner, the Devils play the New York Rangers, in New York! [warmly] Last week, the Rangers beat the Devils. [dramatically] So tonight, the Devils want a do-over!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Rory, let's give the Devils a drum roll on your tummy. Ready? Drum, drum, drum!"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Ooh, I heard that! [playfully] Mine sounded more like a tummy rumble. I think I need breakfast. [excited] Let's GOOO, Devils!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Also tonight, the Canadiens play the Blue Jackets, the Maple Leafs play the Red Wings, the Bruins play the Islanders, the Sabres play the Penguins, the Blues play the Lightning, the Flames play the Stars, the Jets play the Predators, the Kings play the Wild, the Golden Knights play the Ducks, and the Sharks play the Kraken."
+        }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] Now, it's FOOTBALL TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] I put on my teeny tiny helmet for this! [giggles] Okay, it's a bottle cap. But it's VERY strong!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Looking good, Biscuit! [happy] There was one football game last night, on Monday Night Football. [excited] The Patriots beat the Chiefs, twenty three to twenty."
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] Our Carolina Panthers are resting up. [excited] They play next on Sunday, right after lunch, against the Pittsburgh Steelers."
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] There's no football today. [happy] It comes back on Thursday, Christmas Eve, after your bedtime, when the Houston Texans play the Philadelphia Eagles."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] Football on Christmas Eve? [silly] I hope Santa watches before he takes off! [giggles] Go, reindeer, go!"
+        }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's BISCUIT'S COOL JOBS!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Rory, our special guest is here! [playfully] Biscuit, tell Rory about this job!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [excited] Ooh, yes! It's the Zamboni driver! [silly] When the players take their break, the driver drives a big ice machine, the Zamboni, onto the rink. [curious] It scrapes off the bumpy, snowy ice. [high voice] Then it spreads a little water that freezes into smooth new ice! [giggles] Fresh ice for me!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] Great job, Biscuit! [excited] Now let's say hello to... Zoe the Zamboni Driver! [happy] Welcome, welcome, welcome!"
+        },
+        {
+          "speaker": "guest",
+          "text": "[cheerful] Hi Rory! Hi Biscuit!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Zoe, what do you do during a game?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[cheerful] I take care of the ice, [proudly] so it's fresh and smooth for the players!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [curious] What do you use?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[proudly] My Zamboni! [warmly] It's named after Frank Zamboni, the man who invented it."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] How do you help your team win?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[warmly] I give both teams fresh, smooth ice to play on!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] What's your favorite part?"
+        },
+        {
+          "speaker": "guest",
+          "text": "[excited] When the fans wave at me! [laughs] I always wave back."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[mischievously] [high voice] Zoe... can I ride on the Zamboni with you? [giggles] I'll sit VERY still!"
+        },
+        {
+          "speaker": "guest",
+          "text": "[laughs] Sure, Biscuit! [cheerful] Just don't slide away!"
+        },
+        {
+          "speaker": "guest",
+          "text": "[warmly] Thanks for listening, Rory! [cheerful] Next time you watch a hockey game, look for me driving the Zamboni when the players take their break!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Thank you, Zoe! [playfully] Rory, if YOU drove a Zamboni, what color would it be?"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Ooh, great pick! [warmly] Mine would be red, like the Devils!"
+        }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] Biscuit, it's JOKE TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] This one's for Zoe! [high voice] What is a Zamboni driver's favorite dessert?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[curious] Hmm, I don't know, Biscuit. What?"
+        },
+        {
+          "pause": 1.2
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [shouting] ICE cream! [giggles]"
+        },
+        {
+          "sfx": "rimshot"
+        },
+        {
+          "pause": 0.8
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Ha! Biscuit, that joke was so cold... [playfully] it gave me brain freeze!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] Brrr! [giggles] I'll have mine with extra sprinkles, please!"
+        }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's TRIVIA TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] What is it called when one player scores THREE goals in one game? [mischievously] Ready, set, answer!"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] The answer is... [excited] a HAT TRICK! [warmly] If you knew it, amazing! If not, that's totally okay. That was a tricky one."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] A hat trick! [giggles] If I scored three goals, I'd wear a teeny tiny hat... with a pom pom on top!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Now, today's question! [playfully] Football comes back on Thursday, so here's a football one. [curious] When the kicker kicks the ball through the yellow goalposts, that's called a field goal. How many points is a field goal worth?"
+        },
+        {
+          "pause": 6
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Mm-hmm! Ooh, I like how you're thinking, Rory! [playfully] You'll find out the answer tomorrow!"
+        }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[warmly] And tomorrow is Wednesday, so it's Five Freezing Facts! [playfully] Get your brain nice and chilly!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] That's the game for today, Rory!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] See you tomorrow, buddy!"
+        }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many points is a field goal worth?",
+    "answer": "Three."
+  },
+  "joke": "What is a Zamboni driver's favorite dessert? ICE cream!",
+  "feature": {
+    "name": "Biscuit's Cool Jobs",
+    "guest": "Zoe the Zamboni Driver",
+    "used": [
+      "Zamboni driver"
+    ]
+  }
+}
