@@ -44,9 +44,15 @@
       "date": "2026-12-21",
       "question": "What is it called when one player scores three goals in one game?",
       "answer": "A hat trick."
+    },
+    {
+      "date": "2026-12-22",
+      "question": "How many points is a field goal worth?",
+      "answer": "Three."
     }
   ],
   "recent_jokes": [
+    "What is a Zamboni driver's favorite dessert? ICE cream!",
     "Why was Cinderella so bad at football? Because she always ran away from the BALL!",
     "What do a hockey player and a magician have in common? They BOTH do HAT tricks!",
     "Where do hockey players get their shirts? In New JERSEY!",
@@ -70,6 +76,14 @@
         "goalie glove save",
         "running back high knees",
         "slap shot"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Biscuit's Cool Jobs",
+      "guest": "Zoe the Zamboni Driver",
+      "used": [
+        "Zamboni driver"
       ]
     }
   ]
