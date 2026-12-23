@@ -49,9 +49,15 @@
       "date": "2026-12-22",
       "question": "How many points is a field goal worth?",
       "answer": "Three."
+    },
+    {
+      "date": "2026-12-23",
+      "question": "If the Carolina Panthers score a touchdown and then kick the extra point, how many points have they scored altogether?",
+      "answer": "Seven points."
     }
   ],
   "recent_jokes": [
+    "Why did Santa get kicked off the football team? Because he kept giving the ball away!",
     "What is a Zamboni driver's favorite dessert? ICE cream!",
     "Why was Cinderella so bad at football? Because she always ran away from the BALL!",
     "What do a hockey player and a magician have in common? They BOTH do HAT tricks!",
@@ -84,6 +90,14 @@
       "guest": "Zoe the Zamboni Driver",
       "used": [
         "Zamboni driver"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Five Freezing Facts",
+      "guest": null,
+      "used": [
+        "Scoring points in football, including field goals, touchdowns, extra points and two-point conversions"
       ]
     }
   ]
