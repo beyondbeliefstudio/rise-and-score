@@ -1,0 +1,296 @@
+{
+  "title": "Rise and Score: Wednesday, December 23",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[excited] Gooood morning, Rory! [happy] It's Wednesday, December twenty third, and this is... [shouting] Rise and Score!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] Rory! I wrapped myself up in a big scarf! Around and around and AROUND! [giggles] Somebody told me today is FREEZING!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Oh, Biscuit. [playfully] It's not freezing outside. It's Wednesday! [excited] And that means... Five Freezing Facts!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] Oh! FACTS! [silly] Well, I'm keeping the scarf. It makes me look very fancy."
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Looking sharp, buddy! [playfully] We've also got a snowy joke, and a question about the Devils' mascot. [warmly] And Rory... only two more sleeps until Christmas!"
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's HOCKEY TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Did the Devils get their do-over? [silly] Tell me slowly. I'm a very nervous puck."
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] Okay, okay, okay. Last night, the Devils played the New York Rangers, in New York. [playfully] It was a close one, Rory. [dramatically] The final score... the Rangers three, the Devils two."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] Ooh, SO close! [silly] That's like missing the school bus by one tiny step!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] The Rangers scored two goals first. [excited] Then Jack Hughes zipped one in for the Devils! [curious] Then the Rangers scored again. That was the winning goal, by Mika Zibanejad."
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] But in the third period, a Devil named Anton Silaev scored. [shouting] And it was his very FIRST goal in the NHL! [warmly] The Devils tried and tried to tie it up, but the clock ran out."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] His FIRST one ever? [silly] [mischievously] I bet he did the biggest, wobbliest happy dance in the whole world!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Rory, let's give Anton a first goal cheer! Throw your arms up high and shout, woo hoo!"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Ha! That was SO loud! [playfully] Mine came out a little squeaky, not gonna lie. [warmly] The Devils will try again soon. [excited] They play next on Saturday, after dinner, against the Buffalo Sabres, in Buffalo!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Now, the rest of last night's scores. The Blue Jackets beat the Canadiens, four to three, in overtime. The Red Wings beat the Maple Leafs, six to three. The Stars beat the Flames, five to two. The Jets beat the Predators, three to two, in a shootout. The Islanders beat the Bruins, five to two."
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] The Sabres beat the Penguins, four to three. The Blues beat the Lightning, two to one, in a shootout. The Kings beat the Wild, nine to three. The Ducks beat the Golden Knights, three to one. And the Sharks beat the Kraken, five to two."
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] And today? No hockey at all! [warmly] The hockey players are taking a little Christmas break. Hockey comes back on Saturday."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] A Christmas break? [mischievously] Then I'm going to curl up inside a nice, warm, fuzzy sock. [giggles] Ahhh, cozy!"
+        }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] Now, it's FOOTBALL TIME!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] There was no football last night, and there's no football today. [curious] Hmm, let me check my notes... [excited] Yep! Our Carolina Panthers play next on Sunday, right after lunch, against the Pittsburgh Steelers."
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Football comes back tomorrow, on Christmas Eve, after your bedtime, when the Texans play the Eagles. [excited] And on Christmas Day, there are THREE games! The Packers play the Bears, the Bills play the Broncos, and the Rams play the Seahawks."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [mischievously] Rory, which football team do you think Santa cheers for? [giggles]"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Ooh, good pick, buddy!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] I think it's the Eagles! [giggles] Because they can fly, just like his reindeer!"
+        }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's FIVE FREEZING FACTS!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] Scarf on! Brain on! [giggles] Let's hear 'em!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Fact number one! [curious] Hockey pucks are kept in a FREEZER before games, so they slide fast and don't bounce around."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] A FREEZER?! [dramatically] Next to the ice cubes and the frozen peas? [silly] Okay... maybe I'll skip the warm sock."
+        },
+        {
+          "speaker": "chris",
+          "text": "[playfully] Fact number two! A football is made of leather, but people still call it a pigskin."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [snorts] A pigskin? [high voice] So is there a little piggy in there? Hello, piggy?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Nope! No piggy, Biscuit. Just leather. [excited] Fact number three! The Devils play their home games at the Prudential Center, in Newark, New Jersey."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [happy] Home sweet home for the Devils! [giggles]"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Fact number four! A football field is one hundred yards long, plus an end zone at each end."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [gasps] That's SO long! [silly] I'd need a snack break right in the middle!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] And fact number five! [excited] When a team wins the Stanley Cup, every player gets to spend a whole day with the Cup! [curious] Rory, if YOU got the Stanley Cup for a whole day, what would you do with it?"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Mm-hmm! Oh, I LOVE that! [playfully] Me? I'd use it as a really, really big cereal bowl."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] I'd climb inside and go round and round! [giggles] Wheeeee!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] Five freezing facts! Wow, wow, WOW. [happy] Rory, your brain is super chilly and super smart today."
+        }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] Biscuit, it's JOKE TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [mischievously] This one is extra frosty, Rory. [high voice] Why is a snowman so good at hockey?"
+        },
+        {
+          "speaker": "chris",
+          "text": "[curious] Hmm, I don't know, Biscuit. Why?"
+        },
+        {
+          "pause": 1.2
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [shouting] Because he has a really COOL shot! [giggles]"
+        },
+        {
+          "sfx": "rimshot"
+        },
+        {
+          "pause": 0.8
+        },
+        {
+          "speaker": "chris",
+          "text": "[laughs] Oh, Biscuit! [playfully] That one gave me a little shiver."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [silly] Good thing I wore my scarf! [giggles]"
+        }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[shouting] It's TRIVIA TIME!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] When the kicker kicks the ball through the goalposts, that's a field goal. How many points is a field goal worth? [mischievously] Give me your best answer!"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "[dramatically] The answer is... [excited] THREE points! [happy] If you said three, you're a football whiz! [warmly] And if you didn't, no problem at all. Now you know!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Three points! [giggles] Kick, kick, KICK!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] Now, today's question! [playfully] This one is about the Devils. [warmly] A mascot is a team's big costume buddy, who cheers with the fans. [curious] What is the Devils' mascot's name?"
+        },
+        {
+          "pause": 6
+        },
+        {
+          "speaker": "chris",
+          "text": "[happy] Ooh, I can hear you thinking, Rory! [playfully] You'll find out the answer tomorrow!"
+        }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "[warmly] Tomorrow is Thursday, AND it's Christmas Eve! [excited] That means Would You Rather. Get your silly answers ready!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[excited] That's the game for today, Rory!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!"
+        },
+        {
+          "speaker": "chris",
+          "text": "[warmly] See you tomorrow, buddy!"
+        }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "What is the Devils' mascot's name?",
+    "answer": "NJ Devil."
+  },
+  "joke": "Why is a snowman so good at hockey? Because he has a really COOL shot!",
+  "feature": {
+    "name": "Five Freezing Facts",
+    "guest": null,
+    "used": [
+      "pucks kept in a freezer",
+      "football called a pigskin",
+      "Devils play at Prudential Center in Newark",
+      "football field one hundred yards plus end zones",
+      "every Cup winner gets a day with the Cup"
+    ]
+  }
+}
