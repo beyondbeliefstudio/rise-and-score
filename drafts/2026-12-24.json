@@ -1,0 +1,107 @@
+{
+  "title": "Rise and Score: Thursday, December 24",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Thursday, December twenty fourth, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[high voice] [silly] Rory, listen! Jingle, jingle, JINGLE! [giggles] I tied a little bell on myself, so Santa can find me tonight!" },
+        { "speaker": "chris", "text": "[laughs] Ho, ho, ho! [warmly] That's right, buddy, it's Christmas Eve! Just one more sleep until Christmas!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] ONE more sleep?! [silly] [dramatically] I'm too excited to sleep! I'm just going to jingle all night long!" },
+        { "speaker": "chris", "text": "[playfully] Today we've got a Christmas Eve football game, a joke about a reindeer, and a question about the Devils. [excited] And it's Thursday, so that means... Would You Rather, Christmas style!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "chris", "text": "[playfully] Well, sort of! [warmly] There was no hockey last night, and there's no hockey today. The hockey players are taking a little Christmas break." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] No sticks, no skates, no slap shots? [giggles] [mischievously] Then I'm going to sit under the Christmas tree and pretend I'm a present!" },
+        { "speaker": "chris", "text": "[excited] Hockey comes back on Saturday! [happy] Our New Jersey Devils play the Buffalo Sabres, in Buffalo, after dinner. [curious] Rory, can you give the Devils a big Christmas cheer? Say, Go Devils, go!" },
+        { "pause": 2 },
+        { "speaker": "chris", "text": "[laughs] Ooh, I bet they heard that all the way in Buffalo! [playfully] Go, go, go!" }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "chris", "text": "[playfully] There was no football last night. The footballs got the night off! [happy] Our Carolina Panthers play next on Sunday, right after lunch, against the Pittsburgh Steelers, in Pittsburgh." },
+        { "speaker": "biscuit", "text": "[high voice] [curious] So is there ANY football on Christmas Eve? [silly] Please say yes. Please, please, please!" },
+        { "speaker": "chris", "text": "[excited] Yes! Tonight, the Texans play the Eagles. [playfully] It's the only game today, and it's Thursday Night Football, after your bedtime." },
+        { "speaker": "chris", "text": "[happy] And tomorrow, on Christmas Day, there are THREE games. The Packers play the Bears, the Bills play the Broncos, and the Rams play the Seahawks." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Football for Christmas! [giggles] The best present that doesn't even need wrapping paper!" }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's WOULD YOU RATHER!" },
+        { "speaker": "biscuit", "text": "[high voice] [mischievously] The Christmas Eve edition! [giggles] Rory, get your choosing face on!" },
+        { "speaker": "chris", "text": "[excited] Question number one! [curious] Would you rather ride in Santa's sleigh, or ride on the Zamboni?" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[laughs] Ooh, great pick, buddy! [playfully] Me? I'd pick the sleigh. But I'd ask Santa to fly over the ice rink, so I could wave at the Zamboni!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Zamboni, for sure! [giggles] It goes nice and slow, and I don't have a seatbelt!" },
+        { "speaker": "chris", "text": "[excited] Question number two! [curious] Would you rather build a snowman that plays hockey, or a snowman that plays football?" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[happy] Mm-hmm! Uh-huh! I KNEW you'd say that! [playfully] I'd build a football snowman. With a big carrot nose for catching passes." },
+        { "speaker": "biscuit", "text": "[high voice] [dramatically] A hockey snowman! [silly] He'd be the best goalie ever, because he's already frozen in place! [snorts]" },
+        { "speaker": "chris", "text": "[dramatically] And the last question... [curious] Would you rather find a hockey puck in your stocking, or a football under the tree?" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[warmly] Ha! Good one, Rory. [playfully] Hmm, a football under the tree is pretty great. But a puck in my stocking..." },
+        { "speaker": "biscuit", "text": "[high voice] [shouting] Pick the puck! Pick the puck! [silly] [giggles] I'm a puck! I'll climb in the stocking myself and jingle my bell!" },
+        { "speaker": "chris", "text": "[laughs] Okay, okay, the puck wins! [happy] Rory, you are SO good at choosing. What a morning we're having!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] This one has antlers, Rory. [high voice] What is a reindeer's favorite hockey shot?" },
+        { "speaker": "chris", "text": "[curious] Hmm, I don't know, Biscuit. What?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [shouting] The SLEIGH shot! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] A sleigh shot, instead of a slap shot! [playfully] Oh, Biscuit, that one's going right on Santa's nice list." },
+        { "speaker": "biscuit", "text": "[high voice] [silly] Did you hear that, Santa? [giggles] NICE list! Jingle, jingle!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] If the Carolina Panthers score a touchdown, and then kick the extra point, how many points do they have altogether? [mischievously] Count it up, and tell me!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[dramatically] The answer is... [excited] SEVEN points! [happy] Six for the touchdown, and one more for the kick. [warmly] If you got it, amazing! And if you didn't, that one was tricky. Now you know!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Six, plus one, makes SEVEN! [giggles] I'm a math puck now!" },
+        { "speaker": "chris", "text": "[excited] Now, today's question! [playfully] This one is about the Devils. [warmly] A mascot is a team's big costume buddy, who cheers with the fans. [curious] What is the Devils' mascot's name?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[happy] Ooh, I can hear you thinking, Rory! [playfully] You'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[warmly] Tomorrow is Friday, AND it's Christmas Day! [excited] That means Mystery Team Friday. Biscuit is already thinking of a secret team!" },
+        { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "What is the Devils' mascot's name?",
+    "answer": "NJ Devil."
+  },
+  "joke": "What is a reindeer's favorite hockey shot? The SLEIGH shot!",
+  "feature": {
+    "name": "Would You Rather",
+    "guest": null,
+    "used": [
+      "Would you rather ride in Santa's sleigh, or ride on the Zamboni?",
+      "Would you rather build a snowman that plays hockey, or a snowman that plays football?",
+      "Would you rather find a hockey puck in your stocking, or a football under the tree?"
+    ]
+  }
+}
