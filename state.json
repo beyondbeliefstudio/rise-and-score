@@ -54,9 +54,15 @@
       "date": "2026-12-23",
       "question": "If the Carolina Panthers score a touchdown and then kick the extra point, how many points have they scored altogether?",
       "answer": "Seven points."
+    },
+    {
+      "date": "2026-12-24",
+      "question": "Do you know what the New Jersey Devils' mascot is called?",
+      "answer": "NJ Devil."
     }
   ],
   "recent_jokes": [
+    "What is a reindeer's favorite hockey shot? The SLEIGH shot!",
     "Why did Santa get kicked off the football team? Because he kept giving the ball away!",
     "What is a Zamboni driver's favorite dessert? ICE cream!",
     "Why was Cinderella so bad at football? Because she always ran away from the BALL!",
@@ -98,6 +104,16 @@
       "guest": null,
       "used": [
         "Scoring points in football, including field goals, touchdowns, extra points and two-point conversions"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Would You Rather",
+      "guest": null,
+      "used": [
+        "Would you rather ride in Santa's sleigh on Christmas Eve, or drive a Zamboni around the Devils' ice rink?",
+        "My turn! Rory, would you rather have a snowman on your hockey team or a reindeer on your football team?",
+        "All right, Rory. Last one. Would you rather wake up tomorrow morning and find a brand-new football under the Christmas tree, or a little talking hockey puck in your stocking?"
       ]
     }
   ]
