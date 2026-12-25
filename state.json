@@ -59,9 +59,15 @@
       "date": "2026-12-24",
       "question": "Do you know what the New Jersey Devils' mascot is called?",
       "answer": "NJ Devil."
+    },
+    {
+      "date": "2026-12-25",
+      "question": "Can you name one color the Panthers wear on their jerseys?",
+      "answer": "Blue, black, or white. Any one counts."
     }
   ],
   "recent_jokes": [
+    "What do you call a reindeer who’s really fast on the football field? Run-dolph!",
     "What is a reindeer's favorite hockey shot? The SLEIGH shot!",
     "Why did Santa get kicked off the football team? Because he kept giving the ball away!",
     "What is a Zamboni driver's favorite dessert? ICE cream!",
@@ -114,6 +120,14 @@
         "Would you rather ride in Santa's sleigh on Christmas Eve, or drive a Zamboni around the Devils' ice rink?",
         "My turn! Rory, would you rather have a snowman on your hockey team or a reindeer on your football team?",
         "All right, Rory. Last one. Would you rather wake up tomorrow morning and find a brand-new football under the Christmas tree, or a little talking hockey puck in your stocking?"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Mystery Team Friday",
+      "guest": null,
+      "used": [
+        "Chicago Bears"
       ]
     }
   ]

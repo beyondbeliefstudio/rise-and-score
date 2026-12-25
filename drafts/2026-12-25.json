@@ -1,79 +1,319 @@
 {
   "title": "Rise and Score: Friday, December 25",
   "segments": [
-    { "segment": "intro", "lines": [
-      { "speaker": "chris", "text": "[excited] Gooood morning, Rory! It's Friday, December twenty-fifth, and this is... [shouting] Rise and Score! [warmly] Merry Christmas, buddy!" },
-      { "speaker": "biscuit", "text": "[high voice] [gasps] Merry Christmas, Rory! [silly] Guess what was in MY stocking? Another puck! [giggles] And he copies EVERYTHING I do! I smile, he smiles. I spin, he spins!" },
-      { "speaker": "chris", "text": "[laughs] Holy hockey pucks, Biscuit... [playfully] I think that's a little mirror." },
-      { "speaker": "biscuit", "text": "[silly] [dramatically] A MIRROR? [high voice] So that very handsome fellow is... ME? [giggles] Best present EVER!" },
-      { "speaker": "chris", "text": "[happy] Okay, okay, okay. [excited] Today we've got a Christmas Eve football score, a joke about a reindeer, and a trivia question all about colors. [playfully] And it's Friday, Rory, so you know what that means... it's Mystery Team Friday!" },
-      { "speaker": "biscuit", "text": "[high voice] [mischievously] I've been keeping TWO mystery teams a secret all night long! [silly] It was SO hard not to tell!" }
-    ]},
-    { "segment": "hockey", "lines": [
-      { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
-      { "speaker": "chris", "text": "[playfully] Well, Rory, the hockey players are taking a Christmas break. There was no hockey yesterday, and there's no hockey today. [warmly] The whole league is having a holiday rest." },
-      { "speaker": "biscuit", "text": "[silly] [high voice] No hockey for two whole days? [dramatically] Then who's going to chase ME around? [giggles] Rory, will you chase me? Ready... go!" },
-      { "pause": 2 },
-      { "speaker": "chris", "text": "[laughs] Gotcha! Rory is FAST! [excited] Good news, Biscuit. The Devils are back tomorrow night, after dinner. They play the Buffalo Sabres, way up in Buffalo." },
-      { "speaker": "biscuit", "text": "[high voice] [happy] Tomorrow! [silly] I'd better get extra slippery! [giggles]" }
-    ]},
-    { "segment": "football", "lines": [
-      { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
-      { "speaker": "biscuit", "text": "[high voice] [excited] Christmas football! [silly] I hope the players wear Santa hats on top of their helmets! [giggles]" },
-      { "speaker": "chris", "text": "[happy] Our Carolina Panthers didn't play yesterday. [excited] Their next game is Sunday, right after lunch, against the Pittsburgh Steelers, in Pittsburgh!" },
-      { "speaker": "chris", "text": "[warmly] There was one football game on Christmas Eve. [excited] The Texans beat the Eagles, seventeen to thirteen." },
-      { "speaker": "chris", "text": "[excited] And today, on Christmas Day, the Packers play the Bears, the Bills play the Broncos, and the Rams play the Seahawks. [playfully] That last one is the big Christmas night game." },
-      { "speaker": "biscuit", "text": "[high voice] [gasps] THREE games on Christmas? [silly] That's like opening presents all day long! [giggles]" }
-    ]},
-    { "segment": "feature", "lines": [
-      { "speaker": "chris", "text": "[shouting] It's MYSTERY TEAM FRIDAY!" },
-      { "speaker": "biscuit", "text": "[silly] [mischievously] I'm thinking of a team, Rory. [high voice] Clue number one! This team is named after a big, furry animal that sleeps ALL winter long." },
-      { "pause": 3 },
-      { "speaker": "chris", "text": "[curious] Ooh, a big sleepy animal. [playfully] I'm thinking, I'm thinking..." },
-      { "speaker": "biscuit", "text": "[high voice] [silly] Clue number two! This animal goes... [shouting] GRRRRR! [giggles] Rory, let me hear YOUR growl!" },
-      { "pause": 3 },
-      { "speaker": "chris", "text": "[laughs] What a growl! [playfully] Mine sounded more like a squeaky door. Oops!" },
-      { "speaker": "biscuit", "text": "[high voice] [mischievously] Last clue! This team plays football in Chicago! [silly] And they play TODAY, on Christmas!" },
-      { "pause": 3 },
-      { "speaker": "chris", "text": "[dramatically] It's the... [shouting] Chicago BEARS! [happy] Great guessing, Rory!" },
-      { "speaker": "biscuit", "text": "[high voice] [giggles] Here comes team number two! [silly] Clue number one! This team is named after a black and white bird that can't fly, but LOVES the ice and snow!" },
-      { "pause": 3 },
-      { "speaker": "chris", "text": "[curious] Hmm, a bird that can't fly? [playfully] Is it a chicken in a winter coat?" },
-      { "speaker": "biscuit", "text": "[silly] [snorts] Nope! [high voice] Clue number two! This bird walks like this... waddle, waddle, waddle! [giggles] And it slides on its tummy!" },
-      { "pause": 3 },
-      { "speaker": "biscuit", "text": "[high voice] [mischievously] Last clue! This team plays hockey in Pittsburgh!" },
-      { "pause": 3 },
-      { "speaker": "chris", "text": "[dramatically] It's the... [shouting] Pittsburgh PENGUINS! [warmly] Rory, you are a mystery team champion! And if you didn't get them all, that's totally okay. Those were tricky!" }
-    ]},
-    { "segment": "joke", "lines": [
-      { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
-      { "speaker": "biscuit", "text": "[high voice] [mischievously] This one's a Christmas joke, Rory! [silly] What do you call a reindeer who's super fast on the football field?" },
-      { "speaker": "chris", "text": "[curious] Hmm... I don't know, Biscuit. What?" },
-      { "pause": 1.2 },
-      { "speaker": "biscuit", "text": "[silly] [shouting] RUN-dolph! [giggles]" },
-      { "sfx": "rimshot" },
-      { "pause": 0.8 },
-      { "speaker": "chris", "text": "[laughs] Run-dolph! Oh, that's a good one. [playfully] I bet he leads the whole team down the field." },
-      { "speaker": "biscuit", "text": "[high voice] [dramatically] I've been saving that one ALL year! [giggles]" }
-    ]},
-    { "segment": "trivia", "lines": [
-      { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
-      { "speaker": "biscuit", "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] The Devils have a mascot. He's red, and he has two little horns. What's his name? [mischievously] Say it nice and loud!" },
-      { "pause": 4 },
-      { "speaker": "chris", "text": "[dramatically] His name is... [excited] NJ Devil! [happy] Mm-hmm! I had a feeling you'd know that one! [warmly] And if you didn't, that's okay. Now you do!" },
-      { "speaker": "biscuit", "text": "[silly] [high voice] NJ Devil has two pointy horns! [giggles] I just have... nice round edges." },
-      { "speaker": "chris", "text": "[playfully] Very nice edges, Biscuit. [curious] Okay, Rory, here's today's question. It's about our Carolina Panthers. What colors do the Panthers wear?" },
-      { "pause": 6 },
-      { "speaker": "chris", "text": "[warmly] Hmm, have a good think. Maybe keep your eyes open when the Panthers play on Sunday! [happy] You'll find out the answer tomorrow." }
-    ]},
-    { "segment": "outro", "lines": [
-      { "speaker": "chris", "text": "[excited] Tomorrow's Saturday, Rory, and that means Biscuit's Highlight Reel, AND a draw-along! [warmly] Have the happiest Christmas, buddy." },
-      { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
-      { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
-      { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
-    ]}
+    {
+      "segment": "intro",
+      "lines": [
+        {
+          "sfx": "Opening theme. Light festive music underneath."
+        },
+        {
+          "speaker": "chris",
+          "text": "Merry Christmas, Rory! It’s Friday, December twenty-fifth, and this is Rise and Score. Remember that little bell Biscuit wore yesterday?"
+        },
+        {
+          "sfx": "One tiny jingle."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "It worked! Santa found my stocking. And he left me another puck."
+        },
+        {
+          "speaker": "chris",
+          "text": "Another puck?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "He copies everything I do. I roll left, he rolls left. I make a face, he makes exactly the same face."
+        },
+        {
+          "speaker": "chris",
+          "text": "Rory, what could Biscuit be looking into?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "I think Santa brought you a little mirror, Biscuit."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "So that handsome puck is me? I’d better show him around."
+        },
+        {
+          "speaker": "chris",
+          "text": "Bring him along. We’ve got Christmas football, a Devils update, and a team for you and Rory to guess."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "My new friend is excellent at keeping secrets."
+        }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        {
+          "sfx": "Short transition."
+        },
+        {
+          "speaker": "chris",
+          "text": "First, last night’s score. The Houston Texans beat the Philadelphia Eagles, seventeen to thirteen."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "How did Houston get ahead?"
+        },
+        {
+          "speaker": "chris",
+          "text": "There was less than a minute left. C. J. Stroud threw a touchdown pass to Marvin Harrison Junior. Houston held on to win."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Less than a minute? Sometimes it takes me that long to get out of a stocking."
+        },
+        {
+          "speaker": "chris",
+          "text": "Today there are three Christmas games. Rory, you can count them on your fingers with us."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’ll count on Chris’s fingers. I’ve got a bit of a finger shortage."
+        },
+        {
+          "speaker": "chris",
+          "text": "One. At one this afternoon, the Green Bay Packers visit the Chicago Bears."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Two. At four thirty, the Buffalo Bills visit the Denver Broncos."
+        },
+        {
+          "speaker": "chris",
+          "text": "Three. At eight fifteen tonight, the Los Angeles Rams visit the Seattle Seahawks."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "So when do we get to practice my panther growl?"
+        },
+        {
+          "speaker": "chris",
+          "text": "The Carolina Panthers play the Steelers in Pittsburgh on Sunday at one in the afternoon."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That gives me two more days. Rory, want to give me a growl to practice?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Meow."
+        },
+        {
+          "speaker": "chris",
+          "text": "That was a lovely Christmas kitten."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Thanks. I’m working my way up."
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "sfx": "Soft skate sound."
+        },
+        {
+          "speaker": "chris",
+          "text": "Over on the ice, the Devils had Christmas Eve off, and they’re off again today. Tomorrow night at seven they play the Buffalo Sabres in Buffalo."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Buffalo again! Which one gets to chase me?"
+        },
+        {
+          "speaker": "chris",
+          "text": "What do you think, Rory? Are the Sabres the hockey team or the football team?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "Hockey. The Bills play football. Same city, two different games."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Good. My reflection and I will be cheering for the Devils."
+        },
+        {
+          "speaker": "chris",
+          "text": "Two fans for the price of one."
+        }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        {
+          "sfx": "Music dips under each guess."
+        },
+        {
+          "speaker": "chris",
+          "text": "Mystery Team Friday! Biscuit’s got a team from today’s football games. I’m guessing right along with you, Rory."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "First clue. Think of a big, furry animal with big paws. If you’ve got a guess already, you can say it now."
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "Big paws. Could it be my Christmas kitten?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Let’s try clue two. Think of a teddy bear. Now give that teddy bear a football helmet. Can you make his game-day growl, Rory?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "Mine came out like a squeaky door."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Warm it up, Chris. Last clue. This team plays football in Chicago."
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "chris",
+          "text": "The Chicago Bears!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That’s our team. And if you watch them play Green Bay this afternoon, see if you can spot their mascot, Staley Da Bear."
+        },
+        {
+          "speaker": "chris",
+          "text": "I bet Staley could teach us both a better growl."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Or we could teach him to meow."
+        }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        {
+          "speaker": "biscuit",
+          "text": "Rory, what do you call a reindeer who’s really fast on the football field?"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "I’m stumped."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Run-dolph!"
+        },
+        {
+          "sfx": "Soft comic sting."
+        },
+        {
+          "speaker": "chris",
+          "text": "I’m telling Mommy that one."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "The mirror puck gets half the credit. He laughed first."
+        }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "Yesterday we asked what the Devils’ mascot is called. Remember the red one with the little horns?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "His name is N. J. Devil. I wonder if he has to cut two little holes in his Santa hat."
+        },
+        {
+          "speaker": "chris",
+          "text": "I’d like to see that. Now, for today’s question, think about the Carolina Panthers. Can you name one color the Panthers wear on their jerseys?"
+        },
+        {
+          "pause": 6
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’ve got one in my head. My mirror puck knows it too."
+        },
+        {
+          "speaker": "chris",
+          "text": "Mine almost slipped out. We’ll compare answers tomorrow, Rory."
+        }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        {
+          "sfx": "Closing theme comes up gently."
+        },
+        {
+          "speaker": "chris",
+          "text": "Tomorrow we’ll tell you a story about a Devils goalie who did something that surprised the whole rink."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’ll bring my mirror. He’s a very good listener."
+        },
+        {
+          "speaker": "chris",
+          "text": "Merry Christmas, buddy. I love you. See you tomorrow."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Keep your stick on the ice and your smile on your face. Merry Christmas, Rory!"
+        },
+        {
+          "sfx": "One tiny jingle. Theme fades."
+        }
+      ]
+    }
   ],
-  "trivia": { "question": "What colors do the Carolina Panthers wear?", "answer": "Black, blue, and silver." },
-  "joke": "What do you call a reindeer who's super fast on the football field? RUN-dolph!",
-  "feature": { "name": "Mystery Team Friday", "guest": null, "used": ["Chicago Bears", "Pittsburgh Penguins"] }
+  "trivia": {
+    "question": "Can you name one color the Panthers wear on their jerseys?",
+    "answer": "Blue, black, or white. Any one counts."
+  },
+  "joke": "What do you call a reindeer who’s really fast on the football field? Run-dolph!",
+  "feature": {
+    "name": "Mystery Team Friday",
+    "guest": null,
+    "used": [
+      "Chicago Bears"
+    ]
+  }
 }
