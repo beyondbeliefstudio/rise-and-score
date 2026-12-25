@@ -61,7 +61,7 @@
       { "speaker": "biscuit", "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] The Devils have a mascot. He's red, and he has two little horns. What's his name? [mischievously] Say it nice and loud!" },
       { "pause": 4 },
       { "speaker": "chris", "text": "[dramatically] His name is... [excited] NJ Devil! [happy] Mm-hmm! I had a feeling you'd know that one! [warmly] And if you didn't, that's okay. Now you do!" },
-      { "speaker": "biscuit", "text": "[silly] [high voice] NJ Devil has horns AND a tail! [giggles] I just have... nice round edges." },
+      { "speaker": "biscuit", "text": "[silly] [high voice] NJ Devil has two pointy horns! [giggles] I just have... nice round edges." },
       { "speaker": "chris", "text": "[playfully] Very nice edges, Biscuit. [curious] Okay, Rory, here's today's question. It's about our Carolina Panthers. What colors do the Panthers wear?" },
       { "pause": 6 },
       { "speaker": "chris", "text": "[warmly] Hmm, have a good think. Maybe keep your eyes open when the Panthers play on Sunday! [happy] You'll find out the answer tomorrow." }
