@@ -4,110 +4,309 @@
     {
       "segment": "intro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Saturday, December twenty-sixth, and this is... [shouting] Rise and Score!" },
-        { "speaker": "biscuit", "text": "[high voice] [dramatically] Lights! Camera! [silly] PUCK-tion! [giggles] Rory, I'm a movie director today. Do I look important?" },
-        { "pause": 2 },
-        { "speaker": "chris", "text": "[laughs] Very important, Biscuit. [playfully] He's warming up for Biscuit's Highlight Reel, Rory. We'll look back at the whole week, and then we'll do a drawing game together!" },
-        { "speaker": "chris", "text": "[excited] Plus, hockey is BACK tonight after the Christmas break, we've got Christmas football scores, and Biscuit has a joke about a goalie." },
-        { "speaker": "biscuit", "text": "[silly] [high voice] And... ACTION! [giggles]" }
-      ]
-    },
-    {
-      "segment": "hockey",
-      "lines": [
-        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
-        { "speaker": "chris", "text": "[playfully] There was no hockey yesterday, Rory. Every team took a Christmas break! [excited] But tonight, hockey is back, back, BACK!" },
-        { "speaker": "biscuit", "text": "[high voice] [mischievously] I spent the whole break hiding under the couch. [silly] Nobody found me! [giggles] Best Christmas EVER." },
-        { "speaker": "chris", "text": "[excited] Tonight, our New Jersey Devils go to Buffalo to play the Sabres. [warmly] The game starts after dinner. [curious] Now here's the thing. The Sabres have won six games in a row! [playfully] So the Devils will have to skate super fast." },
-        { "speaker": "biscuit", "text": "[high voice] [gasps] SIX in a row? [silly] [dramatically] Somebody tell the Sabres it's the Devils' turn!" },
-        { "speaker": "chris", "text": "[curious] And ooh, listen to this. Nico Hischier has scored nineteen goals this season. [excited] One more, and he gets to TWENTY! [playfully] Rory, give Nico your biggest goal cheer, so he can hear it all the way in Buffalo!" },
-        { "pause": 3 },
-        { "speaker": "chris", "text": "[laughs] Whoa! I think the windows rattled! [warmly] Nico definitely heard that one." },
-        { "speaker": "chris", "text": "[happy] Our hometown team, the Carolina Hurricanes, plays tonight too. [excited] They play the Pittsburgh Penguins!" },
-        { "speaker": "chris", "text": "[playfully] And here's every other hockey game tonight. The Lightning play the Florida Panthers, the Islanders play the Bruins, the Maple Leafs play the Canadiens, the Red Wings play the Predators, and the Jets play the Wild. [happy] Then the Blue Jackets play the Capitals, the Canucks play the Flames, the Mammoth play the Kings, and the Golden Knights play the Sharks." }
-      ]
-    },
-    {
-      "segment": "football",
-      "lines": [
-        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
-        { "speaker": "biscuit", "text": "[high voice] [curious] Chris, Chris! Did the football players get presents too? [silly] Like a shiny new helmet with a bow on top?" },
-        { "speaker": "chris", "text": "[laughs] Maybe, Biscuit! [happy] There were three football games on Christmas. Here we go!" },
-        { "speaker": "chris", "text": "[excited] The Bears beat the Packers, twenty one to nineteen. The Bills beat the Broncos, twenty four to twenty. And the Seahawks beat the Rams, twenty to thirteen." },
-        { "speaker": "chris", "text": "[excited] Our Carolina Panthers play TOMORROW, Rory! [playfully] They go to Pittsburgh to play the Steelers, right after lunch." },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Tomorrow? [gasps] Rory, let's practice. Can you do your sneakiest panther tiptoe? [mischievously] Shhh, quiet paws!" },
-        { "pause": 3 },
-        { "speaker": "chris", "text": "[laughs] Ha! I didn't hear a thing! [playfully] You're a natural, buddy. Super sneaky!" },
-        { "speaker": "chris", "text": "[happy] And there are two football games today. The Bengals play the Colts, [excited] and tonight's big night game is the Commanders and the Vikings!" }
+        {
+          "speaker": "chris",
+          "text": "Good morning, Rory! It’s Saturday, December twenty-sixth, and this is Rise and Score. We’ve got Christmas football scores and a story about one of the greatest goalies ever."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’ve got my scoreboard ready. I made it out of a cereal box."
+        },
+        {
+          "speaker": "chris",
+          "text": "Is there any cereal left?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "You can have some after the scores. I’ve got a system here."
+        },
+        {
+          "speaker": "chris",
+          "text": "Okay, yesterday’s games first. The Chicago Bears beat the Green Bay Packers, twenty-one to nineteen."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "The Bears! Rory, remember our mystery team? Can you give us one more bear growl?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "Mine still sounds like a squeaky door."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I think your bear needs a little oil."
+        },
+        {
+          "speaker": "chris",
+          "text": "In the afternoon game, the Buffalo Bills beat the Denver Broncos, twenty-four to twenty. Then at night, the Seattle Seahawks beat the Los Angeles Rams, twenty to thirteen."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That’s all three Christmas games. I can turn the cereal box over now."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "speaker": "chris",
+          "text": "What’s on the other side?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Saturday football. And a picture of a strawberry."
+        },
+        {
+          "speaker": "chris",
+          "text": "At four thirty this afternoon, the Cincinnati Bengals visit the Indianapolis Colts. Then at eight tonight, the Washington Commanders visit the Minnesota Vikings."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I left a space for our Panthers, too."
+        },
+        {
+          "speaker": "chris",
+          "text": "They play tomorrow at one in the afternoon, against the Steelers in Pittsburgh. We’ll save that spot for them."
+        },
+        {
+          "speaker": "chris",
+          "text": "Now, Rory, here’s a hockey question. What do you call the player with the big pads who stands in front of the net?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "The goalie! And our goalie today is Martin Brodeur. Devils fans call him Marty."
+        }
       ]
     },
     {
       "segment": "feature",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's BISCUIT'S HIGHLIGHT REEL!" },
-        { "speaker": "biscuit", "text": "[high voice] [dramatically] Roll the tape! [silly] First, the Devils! They played TWO games this week. [gasps] And both games were super close, three to two!" },
-        { "speaker": "chris", "text": "[warmly] The Devils didn't win those two, Rory, but they were just one goal away both times. [happy] They'll try again tonight!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] And here's my favorite moment! Against the Rangers, a Devil named Anton Silaev scored his very FIRST goal ever in the big league! [giggles] I bet he'll remember that forever!" },
-        { "speaker": "chris", "text": "[excited] Now the Panthers! They played one game, and they beat the Bengals, forty five to twenty! [shouting] Touchdown-tastic! [happy] That win locked up first place in their group!" },
-        { "speaker": "biscuit", "text": "[high voice] [gasps] That's the BIGGEST win of the week! [silly] Okay, Rory. Grab some paper and a crayon. We're going to draw... ME! [giggles] In a Santa hat!" },
-        { "speaker": "chris", "text": "[playfully] Step one. Draw a big circle. That's Biscuit!" },
-        { "pause": 8 },
-        { "speaker": "chris", "text": "[happy] Step two. Give him two eyes and a great big smile." },
-        { "pause": 8 },
-        { "speaker": "chris", "text": "[excited] Step three. Draw a pointy Santa hat on top, with a fluffy ball at the end!" },
-        { "pause": 8 },
-        { "speaker": "chris", "text": "[laughs] Look at you go! Mine came out a little lumpy, not gonna lie." },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Rory's is a MASTERPIECE! [dramatically] Hang it on the fridge!" }
+        {
+          "speaker": "chris",
+          "text": "Marty grew up near Montreal, in Canada. His dad had been a goalie, and Marty became one too. He went on to play for our New Jersey Devils and helped them win the Stanley Cup three times."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Three times? Rory, want to count the Cups with me? One, two, three."
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "Here’s what makes Marty one of the all-time greats. He won six hundred ninety-one regular-season NHL games. That’s more wins than any other NHL goalie."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "What about a game where the other team never scores at all?"
+        },
+        {
+          "speaker": "chris",
+          "text": "That’s called a shutout. Marty had a hundred twenty-five of those in the regular season. That’s an NHL record too."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "So one save is stopping one shot. A shutout is when the other team gets zero goals the whole game."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "A hundred twenty-five games where nobody scored on him? I’d be pretty proud after one."
+        },
+        {
+          "speaker": "chris",
+          "text": "I would too. Imagine it’s the end of a game. Your legs are tired. The other team gets one more shot. You still have to watch that puck as closely as you did at the beginning."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "speaker": "biscuit",
+          "text": "And Marty had to do that over and over. I think that’s the part that gets me."
+        },
+        {
+          "speaker": "chris",
+          "text": "Me too. One great save is fun to watch. Marty gave Devils fans years of them."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Think I could try just one? Here’s my plan. I’ll close my eyes and hope the puck misses."
+        },
+        {
+          "speaker": "chris",
+          "text": "Rory, what do you think would help Biscuit see where the shot is going?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I could keep my eyes open and watch the puck. That already feels like a better plan."
+        },
+        {
+          "speaker": "chris",
+          "text": "If you want to try it, Rory, you can stay right where you’re sitting. Hold up one hand like you’ve got a big goalie glove. Here comes a pretend shot. Can you catch it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I caught mine! It was headed straight for my cereal."
+        },
+        {
+          "speaker": "chris",
+          "text": "Good save. Marty was good with his stick, too. In the nineteen ninety-seven playoffs, Montreal took its goalie out so it could send on another skater. Marty saw the open net, shot the puck all the way down the rink, and scored."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "A goalie who could score, too. What number should I look for if I see his jersey?"
+        },
+        {
+          "speaker": "chris",
+          "text": "Number thirty. The Devils retired it to honor him. If you look up in their arena and see that number hanging above the ice, that’s Marty’s."
+        }
       ]
     },
     {
       "segment": "joke",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
-        { "speaker": "biscuit", "text": "[high voice] [mischievously] Ahem. [silly] What did the hockey puck say to the goalie?" },
-        { "speaker": "chris", "text": "[curious] Hmm. I don't know, Biscuit. What did it say?" },
-        { "pause": 1.2 },
-        { "speaker": "biscuit", "text": "[silly] [shouting] CATCH you later! [giggles]" },
-        { "sfx": "rimshot" },
-        { "pause": 0.8 },
-        { "speaker": "chris", "text": "[laughs] Oh, that's a good one! [playfully] Because goalies CATCH the puck!" },
-        { "speaker": "biscuit", "text": "[high voice] [snorts] I'm so funny, I crack myself up!" }
+        {
+          "speaker": "biscuit",
+          "text": "Rory, why did the goalie bring a pillow to the rink?"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "chris",
+          "text": "Was the bench too hard?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "For a soft save!"
+        },
+        {
+          "pause": 1.5
+        },
+        {
+          "speaker": "chris",
+          "text": "I can see it now. The puck hits the pillow and goes poof."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Then the goalie tucks it in."
+        },
+        {
+          "speaker": "chris",
+          "text": "What if there’s another shot?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Well, now you need another pillow."
+        },
+        {
+          "speaker": "chris",
+          "text": "We’re going to need a bigger bed."
+        }
       ]
     },
     {
       "segment": "trivia",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
-        { "speaker": "biscuit", "text": "[high voice] [curious] Rory, do you remember yesterday's question? [silly] Can you name one color the Panthers wear on their jerseys? Say it loud!" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[dramatically] The answer is... [excited] blue, black, or white! Any one counts! [happy] Mm-hmm, I knew you'd get that one! [warmly] And if you didn't, that's totally okay." },
-        { "speaker": "chris", "text": "[curious] Okay, Rory, here's today's question. The Panthers play tomorrow, so it's a football one. How many quarters are in a football game?" },
-        { "pause": 6 },
-        { "speaker": "chris", "text": "[playfully] Hmm, think, think, think! [happy] You'll find out the answer tomorrow." }
+        {
+          "speaker": "chris",
+          "text": "Yesterday we asked you to name one color the Panthers wear on their jerseys. Can you picture a Panthers jersey, Rory? Any color you remember will do."
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Blue, black, or white. Any one counts! Did you have a favorite?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "chris",
+          "text": "I like the blue ones. Now let’s go back to Marty for today’s question. Imagine the final horn sounds. You look up at the scoreboard, and the other team has a big zero. What do we call it when a goalie keeps the other team from scoring for the whole game?"
+        },
+        {
+          "pause": 7
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’m writing my guess inside the cereal box."
+        },
+        {
+          "speaker": "chris",
+          "text": "Can I put mine in there too? It almost came out of my mouth."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Sure. There’s room next to the strawberry."
+        },
+        {
+          "speaker": "chris",
+          "text": "We’ll open it tomorrow, Rory."
+        }
       ]
     },
     {
       "segment": "outro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Tomorrow's Sunday, and that means Game Day Hype! [playfully] We'll learn a brand new cheer for the Panthers' big game." },
-        { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
-        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+        {
+          "speaker": "chris",
+          "text": "Next time you see a Devils goalie make a big save, think of Marty. You can watch the puck right along with the goalie and see where it goes."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "speaker": "chris",
+          "text": "Tomorrow we’ll meet a Panther who raced on a running track before he carried a football for Carolina."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I’ll race you to the microphone."
+        },
+        {
+          "speaker": "chris",
+          "text": "You’re already at the microphone."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "And that’s how you win a race."
+        },
+        {
+          "speaker": "chris",
+          "text": "Love you, buddy. See you tomorrow."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Keep your stick on the ice and your smile on your face!"
+        }
       ]
     }
   ],
   "trivia": {
-    "question": "How many quarters are in a football game?",
-    "answer": "Four."
+    "question": "What do we call it when a goalie keeps the other team from scoring for the whole game?",
+    "answer": "A shutout."
   },
-  "joke": "What did the hockey puck say to the goalie? CATCH you later!",
+  "joke": "Why did the goalie bring a pillow to the rink? For a soft save!",
   "feature": {
     "name": "Biscuit's Highlight Reel",
     "guest": null,
     "used": [
-      "Devils week: two 3-2 losses, Anton Silaev's first NHL goal",
-      "Panthers week: 45-20 win over the Bengals, first place in the NFC South",
-      "Draw-along: Biscuit in a Santa hat"
+      "Martin Brodeur",
+      "NHL wins and shutouts records",
+      "three Devils Stanley Cups",
+      "watch the puck for a glove save"
     ]
   }
 }

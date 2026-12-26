@@ -64,9 +64,15 @@
       "date": "2026-12-25",
       "question": "Can you name one color the Panthers wear on their jerseys?",
       "answer": "Blue, black, or white. Any one counts."
+    },
+    {
+      "date": "2026-12-26",
+      "question": "What do we call it when a goalie keeps the other team from scoring for the whole game?",
+      "answer": "A shutout."
     }
   ],
   "recent_jokes": [
+    "Why did the goalie bring a pillow to the rink? For a soft save!",
     "What do you call a reindeer who’s really fast on the football field? Run-dolph!",
     "What is a reindeer's favorite hockey shot? The SLEIGH shot!",
     "Why did Santa get kicked off the football team? Because he kept giving the ball away!",
@@ -128,6 +134,17 @@
       "guest": null,
       "used": [
         "Chicago Bears"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Biscuit's Highlight Reel",
+      "guest": null,
+      "used": [
+        "Martin Brodeur",
+        "NHL wins and shutouts records",
+        "three Devils Stanley Cups",
+        "watch the puck for a glove save"
       ]
     }
   ]
