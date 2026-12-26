@@ -1,0 +1,113 @@
+{
+  "title": "Rise and Score: Saturday, December 26",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Saturday, December twenty-sixth, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[high voice] [dramatically] Lights! Camera! [silly] PUCK-tion! [giggles] Rory, I'm a movie director today. Do I look important?" },
+        { "pause": 2 },
+        { "speaker": "chris", "text": "[laughs] Very important, Biscuit. [playfully] He's warming up for Biscuit's Highlight Reel, Rory. We'll look back at the whole week, and then we'll do a drawing game together!" },
+        { "speaker": "chris", "text": "[excited] Plus, hockey is BACK tonight after the Christmas break, we've got Christmas football scores, and Biscuit has a joke about a goalie." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And... ACTION! [giggles]" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "chris", "text": "[playfully] There was no hockey yesterday, Rory. Every team took a Christmas break! [excited] But tonight, hockey is back, back, BACK!" },
+        { "speaker": "biscuit", "text": "[high voice] [mischievously] I spent the whole break hiding under the couch. [silly] Nobody found me! [giggles] Best Christmas EVER." },
+        { "speaker": "chris", "text": "[excited] Tonight, our New Jersey Devils go to Buffalo to play the Sabres. [warmly] The game starts after dinner. [curious] Now here's the thing. The Sabres have won six games in a row! [playfully] So the Devils will have to skate super fast." },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] SIX in a row? [silly] [dramatically] Somebody tell the Sabres it's the Devils' turn!" },
+        { "speaker": "chris", "text": "[curious] And ooh, listen to this. Nico Hischier has scored nineteen goals this season. [excited] One more, and he gets to TWENTY! [playfully] Rory, give Nico your biggest goal cheer, so he can hear it all the way in Buffalo!" },
+        { "pause": 3 },
+        { "speaker": "chris", "text": "[laughs] Whoa! I think the windows rattled! [warmly] Nico definitely heard that one." },
+        { "speaker": "chris", "text": "[happy] Our hometown team, the Carolina Hurricanes, plays tonight too. [excited] They play the Pittsburgh Penguins!" },
+        { "speaker": "chris", "text": "[playfully] And here's every other hockey game tonight. The Lightning play the Florida Panthers, the Islanders play the Bruins, the Maple Leafs play the Canadiens, the Red Wings play the Predators, and the Jets play the Wild. [happy] Then the Blue Jackets play the Capitals, the Canucks play the Flames, the Mammoth play the Kings, and the Golden Knights play the Sharks." }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [curious] Chris, Chris! Did the football players get presents too? [silly] Like a shiny new helmet with a bow on top?" },
+        { "speaker": "chris", "text": "[laughs] Maybe, Biscuit! [happy] There were three football games on Christmas. Here we go!" },
+        { "speaker": "chris", "text": "[excited] The Bears beat the Packers, twenty one to nineteen. The Bills beat the Broncos, twenty four to twenty. And the Seahawks beat the Rams, twenty to thirteen." },
+        { "speaker": "chris", "text": "[excited] Our Carolina Panthers play TOMORROW, Rory! [playfully] They go to Pittsburgh to play the Steelers, right after lunch." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Tomorrow? [gasps] Rory, let's practice. Can you do your sneakiest panther tiptoe? [mischievously] Shhh, quiet paws!" },
+        { "pause": 3 },
+        { "speaker": "chris", "text": "[laughs] Ha! I didn't hear a thing! [playfully] You're a natural, buddy. Super sneaky!" },
+        { "speaker": "chris", "text": "[happy] And there are two football games today. The Bengals play the Colts, [excited] and tonight's big night game is the Commanders and the Vikings!" }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's BISCUIT'S HIGHLIGHT REEL!" },
+        { "speaker": "biscuit", "text": "[high voice] [dramatically] Roll the tape! [silly] First, the Devils! They played TWO games this week. [gasps] And both games were super close, three to two!" },
+        { "speaker": "chris", "text": "[warmly] The Devils didn't win those two, Rory, but they were just one goal away both times. [happy] They'll try again tonight!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] And here's my favorite moment! Against the Rangers, a Devil named Anton Silaev scored his very FIRST goal ever in the big league! [giggles] I bet he'll remember that forever!" },
+        { "speaker": "chris", "text": "[excited] Now the Panthers! They played one game, and they beat the Bengals, forty five to twenty! [shouting] Touchdown-tastic! [happy] That win locked up first place in their group!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] That's the BIGGEST win of the week! [silly] Okay, Rory. Grab some paper and a crayon. We're going to draw... ME! [giggles] In a Santa hat!" },
+        { "speaker": "chris", "text": "[playfully] Step one. Draw a big circle. That's Biscuit!" },
+        { "pause": 8 },
+        { "speaker": "chris", "text": "[happy] Step two. Give him two eyes and a great big smile." },
+        { "pause": 8 },
+        { "speaker": "chris", "text": "[excited] Step three. Draw a pointy Santa hat on top, with a fluffy ball at the end!" },
+        { "pause": 8 },
+        { "speaker": "chris", "text": "[laughs] Look at you go! Mine came out a little lumpy, not gonna lie." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory's is a MASTERPIECE! [dramatically] Hang it on the fridge!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [mischievously] Ahem. [silly] What did the hockey puck say to the goalie?" },
+        { "speaker": "chris", "text": "[curious] Hmm. I don't know, Biscuit. What did it say?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[silly] [shouting] CATCH you later! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] Oh, that's a good one! [playfully] Because goalies CATCH the puck!" },
+        { "speaker": "biscuit", "text": "[high voice] [snorts] I'm so funny, I crack myself up!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [curious] Rory, do you remember yesterday's question? [silly] Can you name one color the Panthers wear on their jerseys? Say it loud!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[dramatically] The answer is... [excited] blue, black, or white! Any one counts! [happy] Mm-hmm, I knew you'd get that one! [warmly] And if you didn't, that's totally okay." },
+        { "speaker": "chris", "text": "[curious] Okay, Rory, here's today's question. The Panthers play tomorrow, so it's a football one. How many quarters are in a football game?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[playfully] Hmm, think, think, think! [happy] You'll find out the answer tomorrow." }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Tomorrow's Sunday, and that means Game Day Hype! [playfully] We'll learn a brand new cheer for the Panthers' big game." },
+        { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many quarters are in a football game?",
+    "answer": "Four."
+  },
+  "joke": "What did the hockey puck say to the goalie? CATCH you later!",
+  "feature": {
+    "name": "Biscuit's Highlight Reel",
+    "guest": null,
+    "used": [
+      "Devils week: two 3-2 losses, Anton Silaev's first NHL goal",
+      "Panthers week: 45-20 win over the Bengals, first place in the NFC South",
+      "Draw-along: Biscuit in a Santa hat"
+    ]
+  }
+}
