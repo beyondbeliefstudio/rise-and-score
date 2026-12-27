@@ -1,0 +1,88 @@
+{
+  "title": "Rise and Score: Sunday, December 27",
+  "segments": [
+    { "segment": "intro", "lines": [
+      { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Sunday, December twenty-seventh, and this is... [shouting] Rise and Score!" },
+      { "speaker": "biscuit", "text": "[high voice] [excited] I've been practicing my game day cheer since the sun came up! [dramatically] Ahem... [shouting] GO, PAN... CAKES!" },
+      { "speaker": "chris", "text": "[laughs] Pancakes? [playfully] Biscuit, it's the PANTHERS." },
+      { "speaker": "biscuit", "text": "[silly] [giggles] Oops. I think my tummy wrote that cheer." },
+      { "speaker": "chris", "text": "[excited] It's Sunday, Rory, and that means Game Day Hype! Our Panthers play today, so we'll learn a cheer that is NOT about pancakes. [playfully] Plus, a Panther who used to play hockey, a joke about a big kitty, and a football question!" }
+    ]},
+    { "segment": "hockey", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+      { "speaker": "chris", "text": "[warmly] Last night, our New Jersey Devils went to Buffalo to play the Sabres. [dramatically] The Sabres had five goals, and the Devils had one. [warmly] So the Sabres won this time." },
+      { "speaker": "biscuit", "text": "[silly] [dramatically] Oh no, oh no, oh NO! [high voice] Rory, quick! Send the Devils a great big hug from right where you are!" },
+      { "pause": 2 },
+      { "speaker": "chris", "text": "[happy] Mm-hmm! That was a GOOD hug, buddy. [excited] The Devils' goal came from Arseny Gritsyuk. Jesper Bratt passed him the puck, and Arseny shot it in! [warmly] And the Devils' goalie, Connor Hellebuyck, made twenty two saves." },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] Twenty two saves? [silly] [mischievously] That's a whole lot of my friends he didn't let in!" },
+      { "speaker": "chris", "text": "[playfully] And guess what? The Devils play AGAIN tonight. [excited] I'll tell you all about it in a minute!" },
+      { "speaker": "chris", "text": "[excited] Now, every other game from last night! The Florida Panthers beat the Lightning, four to one. The Bruins beat the Islanders, five to two. The Canadiens beat the Maple Leafs, three to two, in overtime. The Hurricanes beat the Penguins, eight to two. The Predators beat the Red Wings, three to one." },
+      { "speaker": "chris", "text": "[happy] The Jets beat the Wild, three to two. The Capitals beat the Blue Jackets, six to four. The Flames beat the Canucks, two to one. The Kings beat the Mammoth, four to nothing. And the Sharks beat the Golden Knights, four to three, in a shootout." },
+      { "speaker": "chris", "text": "[excited] Okay, here's the Devils news I promised! [happy] Tonight, after dinner, the Devils are back home in New Jersey to play the Boston Bruins. [playfully] And the Devils already beat the Bruins TWO times this month!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Rory, can you make your toughest Devils face? Scrunch it up, scrunch it up!" },
+      { "pause": 2 },
+      { "speaker": "chris", "text": "[laughs] Holy hockey pucks, that's a FIERCE face! [playfully] Those Bruins better watch out." },
+      { "speaker": "chris", "text": "[happy] Other hockey games today: the Flyers play the Blackhawks, the Rangers play the Blues, the Oilers play the Blue Jackets, the Stars play the Canadiens, the Senators play the Islanders, and the Avalanche play the Ducks." }
+    ]},
+    { "segment": "football", "lines": [
+      { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [silly] Look, Rory! I painted myself BLUE for the Panthers! [giggles] Well... half of me. I ran out of paint." },
+      { "speaker": "chris", "text": "[laughs] Half a blue Biscuit. I love it." },
+      { "speaker": "chris", "text": "[excited] There were two football games last night. The Bengals beat the Colts, forty one to twenty three. And the Commanders beat the Vikings, seventeen to ten." },
+      { "speaker": "chris", "text": "[excited] And TODAY, our Carolina Panthers play! [playfully] They go to Pittsburgh to play the Steelers, right after lunch." },
+      { "speaker": "chris", "text": "[curious] Ooh, and remember, we said we'd meet a Panther who loved to run? [warmly] His name is Chuba Hubbard. When Chuba was little, he played hockey with his friends on outdoor rinks in Canada. [laughs] But he says stopping on his skates was always tricky!" },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] A football player who played HOCKEY? [silly] He's practically my cousin!" },
+      { "speaker": "chris", "text": "[happy] Chuba liked running even MORE than hockey. When he was just six, he was so fast he beat kids who were much older than him! [excited] Now he runs with the football for our Panthers. Go, Chuba, go!" },
+      { "speaker": "chris", "text": "[playfully] Here are today's other games. The Buccaneers play the Falcons, the Chargers play the Dolphins, the Cardinals play the Saints, the Patriots play the Jets, and the Browns play the Ravens. [happy] Then the Titans play the Raiders, the Forty Niners play the Chiefs, and the big Sunday Night Football game is the Jaguars and the Cowboys." }
+    ]},
+    { "segment": "feature", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's GAME DAY HYPE!" },
+      { "speaker": "biscuit", "text": "[high voice] [excited] I've been practicing all morning! [mischievously] And this time, no pancakes. I promise." },
+      { "speaker": "chris", "text": "[laughs] Okay! [warmly] Rory, the Panthers have a special saying. Keep Pounding! [excited] So, when I say Keep, you say Pounding! Ready? [shouting] KEEP!" },
+      { "pause": 2 },
+      { "speaker": "chris", "text": "[shouting] KEEP!" },
+      { "pause": 2 },
+      { "speaker": "chris", "text": "[happy] Wow, wow, WOW! I bet they heard that all the way in Pittsburgh!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] My turn! When I say Go, you say Panthers! [shouting] GO!" },
+      { "pause": 2 },
+      { "speaker": "biscuit", "text": "[high voice] [shouting] GO!" },
+      { "pause": 2 },
+      { "speaker": "biscuit", "text": "[silly] [giggles] That was SO loud, my blue paint almost fell off!" },
+      { "speaker": "chris", "text": "[curious] Okay, Rory, big question. Who do you think will win today? The Panthers, or the Steelers?" },
+      { "pause": 3 },
+      { "speaker": "chris", "text": "[happy] Ooh, good thinking! [playfully] I'm going with the Panthers. Biscuit?" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Panthers! [mischievously] And pancakes. Just in case." },
+      { "speaker": "chris", "text": "[excited] We'll find out tomorrow, Rory! Let's GOOO!" }
+    ]},
+    { "segment": "joke", "lines": [
+      { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [mischievously] This one's about a big kitty. Why are panthers so good at football?" },
+      { "speaker": "chris", "text": "[curious] Hmm, I don't know, Biscuit. Why?" },
+      { "pause": 1.2 },
+      { "speaker": "biscuit", "text": "[silly] [shouting] Because they always make the CAT-ch! [giggles]" },
+      { "sfx": "rimshot" },
+      { "pause": 0.8 },
+      { "speaker": "chris", "text": "[laughs] The CAT-ch! Oh, Biscuit, that one was purr-fect." },
+      { "speaker": "biscuit", "text": "[high voice] [dramatically] Thank you. I'll be here all season." }
+    ]},
+    { "segment": "trivia", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [curious] Rory, do you remember yesterday's question? [dramatically] What do we call it when a goalie keeps the other team from scoring for the WHOLE game? [silly] Go!" },
+      { "pause": 4 },
+      { "speaker": "chris", "text": "[excited] It's called a... [shouting] SHUTOUT! [warmly] If you said that, way to go! And if you didn't, that's totally okay. That one was tricky." },
+      { "speaker": "biscuit", "text": "[high voice] [grumbling] I don't love shutouts. Nobody lets me into the net! [giggles]" },
+      { "speaker": "chris", "text": "[playfully] Here's today's question, and it's a football one, for game day! [curious] How many players does each football team have on the field at one time?" },
+      { "pause": 6 },
+      { "speaker": "chris", "text": "[warmly] Hmm, think about it while you watch the Panthers today. [happy] We'll find out the answer tomorrow!" }
+    ]},
+    { "segment": "outro", "lines": [
+      { "speaker": "chris", "text": "[excited] Tomorrow's Monday, Rory, and that means Move Like a Pro! [playfully] Get those muscles ready." },
+      { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+      { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+    ]}
+  ],
+  "trivia": { "question": "How many players does each football team have on the field at one time?", "answer": "Eleven." },
+  "joke": "Why are panthers so good at football? Because they always make the CAT-ch!",
+  "feature": { "name": "Game Day Hype", "guest": null, "used": ["Keep Pounding chant", "Go Panthers chant", "Panthers at Steelers pick"] }
+}
