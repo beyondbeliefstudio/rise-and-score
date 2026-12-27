@@ -69,9 +69,15 @@
       "date": "2026-12-26",
       "question": "What do we call it when a goalie keeps the other team from scoring for the whole game?",
       "answer": "A shutout."
+    },
+    {
+      "date": "2026-12-27",
+      "question": "Before he played for Carolina, did Chuba Hubbard race on a running track or in a swimming pool?",
+      "answer": "On a running track."
     }
   ],
   "recent_jokes": [
+    "Why did the running back take a pencil onto the field? He wanted to draw up a running play.",
     "Why did the goalie bring a pillow to the rink? For a soft save!",
     "What do you call a reindeer who’s really fast on the football field? Run-dolph!",
     "What is a reindeer's favorite hockey shot? The SLEIGH shot!",
@@ -145,6 +151,17 @@
         "NHL wins and shutouts records",
         "three Devils Stanley Cups",
         "watch the puck for a glove save"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Game Day Hype",
+      "guest": null,
+      "used": [
+        "Chuba Hubbard",
+        "Canadian track and field",
+        "2024 overtime touchdown against Arizona",
+        "protect the ball and look for an open lane"
       ]
     }
   ]
