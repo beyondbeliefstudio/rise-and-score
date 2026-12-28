@@ -1,0 +1,114 @@
+{
+  "title": "Rise and Score: Monday, December 28",
+  "segments": [
+    {
+      "segment": "intro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Monday, December twenty-eighth, and this is... [shouting] Rise and Score!" },
+        { "speaker": "biscuit", "text": "[high voice] [silly] Hup, two, three, four! Hup, two, three, four! [giggles] Morning, Rory! I'm doing my warm-up stretches! [dramatically] Okay... I don't have arms. Or legs. [mischievously] So I'm mostly stretching my SMILE." },
+        { "speaker": "chris", "text": "[laughs] Good plan, Biscuit, because it's Monday, and that means... [excited] Move Like a Pro! Rory, you're going to move just like the players do." },
+        { "speaker": "chris", "text": "[playfully] And before that, a football team that kept catching passes that weren't even meant for them! [curious] How does THAT happen? We'll find out!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] Sneaky catchers?! [silly] I'm so excited, I'm bouncing! Boing, boing, BOING! [giggles] This is gonna be a GOOD one!" }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Ooh, ooh, my turn to slide in! [giggles] Swoooosh! [curious] Chris, how did our Devils do last night?" },
+        { "speaker": "chris", "text": "[warmly] The Devils played the Boston Bruins, at home in New Jersey. [happy] The Bruins scored first. Then a Bruins player had to sit in the penalty box. That's a time-out for hockey players, so the Devils had one extra player on the ice... [excited] and Dougie Hamilton scored! The game was tied, one to one!" },
+        { "speaker": "biscuit", "text": "[high voice] [excited] Tied up! [silly] Go, go, GO!" },
+        { "speaker": "chris", "text": "[warmly] But in the second period, the Bruins scored three more goals. The Bruins had four, and the Devils had one. [happy] The Bruins win this one, four to one." },
+        { "speaker": "biscuit", "text": "[silly] [dramatically] Awww, shucks. [high voice] Hey Rory, the Devils need a pick-me-up! Can you give them your BIGGEST Devils cheer? Make it loud enough to reach all the way to Utah!" },
+        { "pause": 3 },
+        { "speaker": "chris", "text": "[laughs] Whoa! Holy hockey pucks, they DEFINITELY heard that one. [happy] And Utah is where they're headed. The Devils play the Utah Mammoth tomorrow night, after your bedtime. They'll try again!" },
+        { "speaker": "chris", "text": "[excited] Okay, here's every other hockey game from yesterday! [happy] The Blackhawks beat the Flyers, three to one. The Rangers beat the Blues, four to two. The Oilers beat the Blue Jackets, four to three, in overtime. The Canadiens beat the Stars, three to two, in overtime. The Islanders beat the Senators, two to one. And the Ducks beat the Avalanche, four to three." },
+        { "speaker": "chris", "text": "[excited] Today, our hometown team, the Carolina Hurricanes, play the Tampa Bay Lightning, after dinner. [playfully] The Devils are chasing the Hurricanes in the standings, so keep an eye on that one!" },
+        { "speaker": "chris", "text": "[happy] Also today, the Golden Knights play the Wild, the Red Wings play the Sabres, the Predators play the Florida Panthers, the Oilers play the Capitals, the Sharks play the Jets, and the Kings play the Canucks." }
+      ]
+    },
+    {
+      "segment": "football",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+        { "speaker": "chris", "text": "[curious] Rory, remember yesterday, we asked who you thought would win, the Panthers or the Steelers? [playfully] Let me check my notes..." },
+        { "pause": 1 },
+        { "speaker": "chris", "text": "[excited] The Carolina Panthers had sixteen points, and the Pittsburgh Steelers had six... [shouting] The Panthers WIN!" },
+        { "speaker": "biscuit", "text": "[high voice] [shouting] WOO HOO! [silly] Rory, did you pick the Panthers? [giggles] Then you get a gold star! [mischievously] I'd give you a sticker, but I keep sticking to the ice." },
+        { "speaker": "chris", "text": "[happy] Here's how they did it. Chuba Hubbard, the Panther we talked about yesterday, ran the ball right into the end zone. [excited] Touchdown! [happy] Then their kicker, Ryan Fitzgerald, kicked a field goal. [excited] And Bryce Young threw a touchdown pass to Jalen Coker! [warmly] The Steelers scored one touchdown." },
+        { "speaker": "chris", "text": "[curious] Now, remember those sneaky catchers? [playfully] An interception is when a defense player catches a pass that was meant for the other team. [dramatically] The Panthers did that... FIVE times! [excited] And Mike Jackson caught TWO of them!" },
+        { "speaker": "biscuit", "text": "[high voice] [gasps] FIVE?! [silly] The Steelers kept throwing it, and the Panthers kept saying, [giggles] thank you very much, we'll take that!" },
+        { "speaker": "chris", "text": "[excited] And guess what. That's the very FIRST time the Panthers have ever won a game in Pittsburgh! [happy] It's also three wins in a row. And the Panthers are still in first place in their group. Touchdown-tastic!" },
+        { "speaker": "chris", "text": "[happy] The Panthers play next Sunday, right after lunch, at home against the Seattle Seahawks." },
+        { "speaker": "chris", "text": "[excited] Now every other football game from yesterday! [happy] The Buccaneers beat the Falcons, twenty six to nine. The Ravens beat the Browns, twenty three to twenty, in overtime. The Chargers beat the Dolphins, twenty two to twenty. The Saints beat the Cardinals, forty one to sixteen. The Jets beat the Patriots, thirty four to zero. The Raiders beat the Titans, sixteen to ten. The Chiefs beat the Forty Niners, twenty to nine. And the Jaguars beat the Cowboys, thirty to twenty four." },
+        { "speaker": "chris", "text": "[playfully] And tonight is Monday Night Football. The Giants play the Lions. That's the only football game today." }
+      ]
+    },
+    {
+      "segment": "feature",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's MOVE LIKE A PRO!" },
+        { "speaker": "chris", "text": "[happy] Rory, find a clear spot with lots of room around you. [playfully] Ready? Move number one. Skate in place! Glide one foot out to the side, then the other, and swing your arms like a speed skater. Swish, swish, swish!" },
+        { "pause": 5 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Look at me, I'm skating! [giggles] Wait. I'm just spinning in a circle. Wheee, that counts!" },
+        { "speaker": "chris", "text": "[excited] Move number two. Catch it, just like the Panthers! Hold your hands out like a diamond, catch a pretend pass, then hug the ball tight." },
+        { "pause": 5 },
+        { "speaker": "chris", "text": "[laughs] Ooh, great catch, buddy! [playfully] Mine bonked me right on the nose, not gonna lie." },
+        { "speaker": "chris", "text": "[happy] Move number three. The goalie butterfly! Drop down to your knees, spread your legs out wide like butterfly wings, and put your hands up, ready to catch." },
+        { "pause": 5 },
+        { "speaker": "biscuit", "text": "[high voice] [mischievously] A goalie butterfly? [silly] Uh oh. I'm a puck. Goalies are my BIGGEST problem! [giggles] Okay, okay, you look amazing, Rory." },
+        { "speaker": "chris", "text": "[excited] Move number four. The touchdown signal! Both arms straight up, like the referee. Touchdown!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[warmly] And last, the big stretch. Reach up to the ceiling like you're the tallest goalie, then touch your toes." },
+        { "pause": 5 },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Rory, you moved like a REAL pro! [giggles] I'm all tuckered out, and I just watched!" },
+        { "speaker": "chris", "text": "[happy] Look at you go, buddy! What a morning we're having!" }
+      ]
+    },
+    {
+      "segment": "joke",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+        { "speaker": "biscuit", "text": "[silly] [mischievously] Rory, this one's brand new. [high voice] Why did the Panthers bring a butterfly net to Pittsburgh?" },
+        { "speaker": "chris", "text": "[curious] Hmm, I don't know, Biscuit. Why?" },
+        { "pause": 1.2 },
+        { "speaker": "biscuit", "text": "[high voice] [shouting] To CATCH all the Steelers' passes! [giggles]" },
+        { "sfx": "rimshot" },
+        { "pause": 0.8 },
+        { "speaker": "chris", "text": "[laughs] Ha! Five passes in one net. That's a pretty good net." },
+        { "speaker": "biscuit", "text": "[silly] [high voice] I made that up THIS morning, while I was stretching my smile!" }
+      ]
+    },
+    {
+      "segment": "trivia",
+      "lines": [
+        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+        { "speaker": "biscuit", "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] Before Chuba Hubbard played football for Carolina, did he race on a running track, or in a swimming pool? Tell me, tell me, tell me!" },
+        { "pause": 4 },
+        { "speaker": "chris", "text": "[excited] The answer is... [shouting] on a running track! [happy] Chuba is super fast on his feet. If you got it, wow, wow, WOW! And if you didn't, that's totally okay." },
+        { "speaker": "chris", "text": "[playfully] Here's today's question. [curious] A football game is split into parts. How many quarters are in a football game?" },
+        { "pause": 6 },
+        { "speaker": "chris", "text": "[warmly] Ooh, I like that thinking face. We'll find out the answer tomorrow!" }
+      ]
+    },
+    {
+      "segment": "outro",
+      "lines": [
+        { "speaker": "chris", "text": "[excited] Tomorrow's Tuesday, and that means Biscuit's Cool Jobs! A special guest is stopping by to tell you all about their sports job!" },
+        { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
+        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+      ]
+    }
+  ],
+  "trivia": {
+    "question": "How many quarters are in a football game?",
+    "answer": "Four."
+  },
+  "joke": "Why did the Panthers bring a butterfly net to Pittsburgh? To CATCH all the Steelers' passes!",
+  "feature": {
+    "name": "Move Like a Pro",
+    "guest": null,
+    "used": ["skate in place", "catch it", "goalie butterfly", "touchdown signal", "big stretch"]
+  }
+}
