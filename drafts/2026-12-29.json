@@ -1,0 +1,84 @@
+{
+  "title": "Rise and Score: Tuesday, December 29",
+  "segments": [
+    { "segment": "intro", "lines": [
+      { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Tuesday, December twenty-ninth, and this is... [shouting] Rise and Score!" },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] Chris! Chris! I heard you on the phone! [silly] You said a CHICKEN is coming on the show today! [giggles] Is it a chicken that plays football?" },
+      { "speaker": "chris", "text": "[laughs] Ha! Not a chicken, Biscuit. A KICKER! [playfully] Rory, can you say kicker for Biscuit?" },
+      { "pause": 2 },
+      { "speaker": "chris", "text": "[happy] Mm-hmm! Perfect, buddy. [excited] It's Tuesday, so it's Biscuit's Cool Jobs, and our special guest kicks the ball for a football team!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Ohhh. A kicker. [mischievously] I was SO ready to say bawk bawk." },
+      { "speaker": "chris", "text": "[playfully] We've also got a joke about a football that talks, a question about football players, [curious] and tonight, the Devils play a team named after a giant, furry animal!" }
+    ]},
+    { "segment": "hockey", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [silly] Ooh, ooh, let me guess! The Devils scored... a HUNDRED goals last night! [giggles] Am I close?" },
+      { "speaker": "chris", "text": "[laughs] Not even close, Biscuit! [warmly] The Devils didn't play yesterday. They had a day off. [playfully] But they play TONIGHT, and we'll get to that!" },
+      { "speaker": "chris", "text": "[excited] Here's every hockey game from yesterday! The Capitals beat the Oilers, four to two. The Kings beat the Canucks, three to two. The Sharks beat the Jets, five to zero. [happy] Our hometown Hurricanes beat the Lightning, six to two! The Florida Panthers beat the Predators, three to two, in overtime. The Wild beat the Golden Knights, four to three, in overtime. And the Red Wings beat the Sabres, six to two." },
+      { "speaker": "chris", "text": "[curious] Okay, okay, okay. Remember the Devils' game tonight? [excited] The Devils play the Utah Mammoth, away in Utah, after your bedtime. Let's GOOO!" },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] A MAMMOTH?! [silly] Isn't that a giant, hairy elephant from a long, long time ago? [dramatically] I hope it doesn't step on the puck!" },
+      { "speaker": "chris", "text": "[laughs] It's just the team's name, Biscuit. [playfully] Rory, can you stomp like a big mammoth to help the Devils get ready? Stomp, stomp, stomp!" },
+      { "pause": 3 },
+      { "speaker": "chris", "text": "[happy] Whoa! I felt that one all the way over here. [warmly] What a stomp, buddy!" },
+      { "speaker": "chris", "text": "[excited] Also today, our Hurricanes play the Penguins, after dinner. The Devils are chasing the Hurricanes in the standings, so keep an eye on that one!" },
+      { "speaker": "chris", "text": "[happy] And the rest of today's games! The Predators play the Lightning, the Red Wings play the Rangers, the Blue Jackets play the Canadiens, the Stars play the Senators, the Sharks play the Flames, the Golden Knights play the Blackhawks, the Blues play the Avalanche, the Flyers play the Kraken, and the Maple Leafs play the Ducks." }
+    ]},
+    { "segment": "football", "lines": [
+      { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+      { "speaker": "chris", "text": "[warmly] Our Carolina Panthers didn't play yesterday. [excited] Their next game is this Sunday, right after lunch, at home against the Seattle Seahawks!" },
+      { "speaker": "biscuit", "text": "[high voice] [mischievously] A big cat team against a bird team? [silly] Hee hee. I know who I'm cheering for!" },
+      { "speaker": "chris", "text": "[happy] There was one football game yesterday, on Monday Night Football. The Lions beat the Giants, seventeen to ten." },
+      { "speaker": "chris", "text": "[playfully] And today? No football at all! [excited] It comes back on Thursday, New Year's Eve, when the Ravens play the Bengals on Thursday Night Football." }
+    ]},
+    { "segment": "feature", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's BISCUIT'S COOL JOBS!" },
+      { "speaker": "chris", "text": "[excited] Rory, today's guest is... Kiki the Kicker! [playfully] Biscuit, before Kiki comes in, can you tell Rory what a kicker does?" },
+      { "speaker": "biscuit", "text": "[high voice] [dramatically] Ahem! A kicker is a football player with a VERY special job. [silly] When the team gets close, the kicker kicks the ball through the big yellow goalposts. That's a field goal, and it's worth THREE points! [giggles] And after a touchdown, the kicker kicks the extra point, too!" },
+      { "speaker": "chris", "text": "[happy] Nailed it, Biscuit! [warmly] Welcome, welcome, welcome, Kiki!" },
+      { "speaker": "guest", "text": "[cheerful] Hi, Rory! Hi, Biscuit! [excited] Thanks for having me!" },
+      { "speaker": "biscuit", "text": "[high voice] [curious] Kiki, what do you do during a game?" },
+      { "speaker": "guest", "text": "[proudly] I kick field goals! [excited] When the ball flies right between the yellow goalposts, my team gets three points!" },
+      { "speaker": "biscuit", "text": "[silly] [curious] What do you use?" },
+      { "speaker": "guest", "text": "[laughs] My kicking foot, and the football! [cheerful] I give that ball a big, strong kick." },
+      { "speaker": "biscuit", "text": "[high voice] [curious] How do you help your team win?" },
+      { "speaker": "guest", "text": "[warmly] Every field goal adds three points for my team. [proudly] And after my team scores a touchdown, I kick the extra point!" },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] Ooh! What's your favorite part?" },
+      { "speaker": "guest", "text": "[excited] When the ball sails right through the middle, and the whole crowd cheers! [laughs] That sound is the best." },
+      { "speaker": "biscuit", "text": "[silly] [mischievously] Kiki... could you kick ME through the goalposts? [giggles] I promise I'd fly really nicely." },
+      { "speaker": "guest", "text": "[laughs] Sorry, Biscuit! You're a hockey puck. [cheerful] I'll stick with footballs!" },
+      { "speaker": "guest", "text": "[warmly] Thanks for having me, Rory! [excited] Next time you watch a football game, look for the kicker lining up by the yellow goalposts. That could be me!" },
+      { "speaker": "chris", "text": "[playfully] Rory, let's try a pretend field goal! Step, step, and KICK it through the posts!" },
+      { "pause": 4 },
+      { "speaker": "chris", "text": "[laughs] It's good! Three points for Rory! [playfully] Mine kind of went sideways. Right into the laundry basket." }
+    ]},
+    { "segment": "joke", "lines": [
+      { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [mischievously] This one's for Kiki. [silly] What did the football say to the kicker?" },
+      { "speaker": "chris", "text": "[curious] Hmm, I don't know, Biscuit. What?" },
+      { "pause": 1.2 },
+      { "speaker": "biscuit", "text": "[high voice] [shouting] I get a KICK out of you! [giggles]" },
+      { "sfx": "rimshot" },
+      { "pause": 0.8 },
+      { "speaker": "chris", "text": "[laughs] Oh, that's a good one! [playfully] Kiki would love that." },
+      { "speaker": "biscuit", "text": "[silly] [high voice] I'm going to say it to every football I meet!" }
+    ]},
+    { "segment": "trivia", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [curious] Rory, do you remember yesterday's question? [silly] How many quarters are in a football game? Say it nice and loud!" },
+      { "pause": 4 },
+      { "speaker": "chris", "text": "[dramatically] The answer is... [excited] four! Four quarters! [warmly] If you got it, what a brain! And if you didn't, that's totally okay." },
+      { "speaker": "chris", "text": "[curious] Here's today's question. Kiki the Kicker is one of the players on the field. How many players does each football team have on the field at one time?" },
+      { "pause": 6 },
+      { "speaker": "chris", "text": "[happy] Ooh, good thinking, buddy. [playfully] We'll find out the answer tomorrow!" }
+    ]},
+    { "segment": "outro", "lines": [
+      { "speaker": "chris", "text": "[warmly] Tomorrow's Wednesday, and that means Five Freezing Facts! [playfully] Five facts so cool, they're almost frozen. Brrr!" },
+      { "speaker": "chris", "text": "[excited] That's the game for today, Rory!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+      { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+    ]}
+  ],
+  "trivia": { "question": "How many players does each football team have on the field at one time?", "answer": "Eleven." },
+  "joke": "What did the football say to the kicker? I get a KICK out of you!",
+  "feature": { "name": "Biscuit's Cool Jobs", "guest": "Kiki the Kicker", "used": ["kicker"] }
+}
