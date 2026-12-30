@@ -6,71 +6,23 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[excited] Gooood morning, Rory! It's Wednesday, December thirtieth, and this is... [shouting] Rise and Score!"
+          "text": "Good morning, Rory! It's Wednesday, December thirtieth, and this is *Rise and Score*. New Year's Eve is tomorrow, but today Biscuit and I have a chilly challenge for you."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [silly] Ten! Nine! Eight! Seven! Six! Ummm... five... [gasps] BANANA! [giggles]"
+          "text": "I made a countdown. Ten, nine, eight, seven, six, five... banana!"
         },
         {
           "speaker": "chris",
-          "text": "[laughs] Biscuit! What are you doing?"
+          "text": "Banana is not a number, buddy."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Practicing my countdown for New Year's Eve! [mischievously] Banana is a brand new number. I invented it this morning."
+          "text": "It is in my countdown. I made the rules, and I also brought a banana for a snack."
         },
         {
           "speaker": "chris",
-          "text": "[warmly] Ha! New Year's Eve is tomorrow, buddy. [excited] Today is Wednesday, and that means... Five Freezing Facts! [playfully] Plus a joke about a very noisy alarm clock, and a trivia question about how long hockey goes. Let's GOOO, Rory!"
-        }
-      ]
-    },
-    {
-      "segment": "hockey",
-      "lines": [
-        {
-          "speaker": "chris",
-          "text": "[shouting] It's HOCKEY TIME!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] Okay, okay, okay. Last night, the Devils played the Utah Mammoth, way out in Utah. [excited] And the Devils started strong! Nico Hischier scored the first goal. What a beauty! [happy] It was his TWENTIETH goal this season."
-        },
-        {
-          "speaker": "biscuit",
-          "text": "[high voice] [gasps] Twenty goals?! [silly] Nico's stick must be SO tired. Somebody tuck that stick into bed!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] Then the Mammoth scored one. But in the second period, Luke Evangelista zipped one in for the Devils! [excited] After two periods, the Devils were winning, two to one!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] But in the third period, the Mammoth got going, and they scored FOUR goals. Yegor Borikov scored the winning goal. Our goalie, Connor Hellebuyck, made twenty eight saves, but the Mammoth just kept on shooting. [warmly] The final score... the Mammoth five, the Devils two."
-        },
-        {
-          "speaker": "biscuit",
-          "text": "[silly] [dramatically] Oh, nooo. [high voice] Rory, the Devils need some love. Can you send them a great big hug, all the way to Utah? Squeeeeeze!"
-        },
-        {
-          "pause": 3
-        },
-        {
-          "speaker": "chris",
-          "text": "[laughs] Aww, I felt that one from here! Mine was a big squishy bear hug. [happy] The Devils will try again on New Year's Day, this Friday, in the afternoon before dinner, against the Anaheim Ducks, in California."
-        },
-        {
-          "speaker": "chris",
-          "text": "[excited] Now, here's every other hockey game from last night! The Blue Jackets beat the Canadiens, four to three. The Senators beat the Stars, five to two. The Predators beat the Lightning, five to four, in a shootout. The Rangers beat the Red Wings, five to four. And the Hurricanes beat the Penguins, seven to four."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] The Golden Knights beat the Blackhawks, five to two. The Flames beat the Sharks, five to one. The Avalanche beat the Blues, five to three. The Kraken beat the Flyers, three to one. And the Maple Leafs beat the Ducks, five to two."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] Today, the Capitals play the Islanders, the Sabres play the Florida Panthers, the Oilers play the Bruins, the Kraken play the Canucks, and the Maple Leafs play the Kings."
+          "text": "Fair enough. Today is Five Freezing Facts, with five little things that make a hockey rink work. First, let's check football, then the Devils."
         }
       ]
     },
@@ -79,30 +31,75 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] Now, it's FOOTBALL TIME!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[playfully] Hmm, let me check my notes... No football last night, and no football today! [excited] Football comes back tomorrow night, on New Year's Eve, after your bedtime. The Ravens play the Bengals, and that's Thursday Night Football!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] And our Carolina Panthers play this Sunday, right after lunch, at home, against the Seattle Seahawks!"
+          "text": "Football first, Rory. There were no NFL games yesterday, Tuesday, and there are no NFL games today, Wednesday. The most recent game was Monday night, when the Detroit Lions beat the New York Giants, seventeen to ten."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [gasps] Ravens AND Seahawks? [silly] That's two birds! [curious] Chris, is football secretly a big bird party?"
+          "text": "So the football scoreboard is taking a tiny midweek nap."
         },
         {
           "speaker": "chris",
-          "text": "[laughs] It kind of is, buddy! [playfully] Rory, can you flap your wings like a seahawk? Flap, flap, flap!"
+          "text": "Just for a day. Football comes back tomorrow night, Thursday, December thirty-first. The Baltimore Ravens visit the Cincinnati Bengals at eight fifteen at night, Eastern Time."
         },
         {
-          "pause": 3
+          "speaker": "biscuit",
+          "text": "And when do the Panthers play?"
         },
         {
           "speaker": "chris",
-          "text": "[happy] Ooh, look at you soar! [excited] But on Sunday, we cheer for the PANTHERS!"
+          "text": "Carolina is home on Sunday, January third, against the Seattle Seahawks. Kickoff is at one o'clock in the afternoon, Eastern Time, at Bank of America Stadium."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I am practicing my best Panther cheer. It starts with a roar and ends with me asking for breakfast."
+        },
+        {
+          "speaker": "chris",
+          "text": "That sounds exactly like a morning show. We will save the big cheer for Sunday."
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "speaker": "chris",
+          "text": "Now for the New Jersey Devils. Last night in Utah, the Devils started fast. Nico Hischier scored first, and Luke Evangelista scored in the second period, so New Jersey led two to one after two periods."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Then the Mammoth found another gear."
+        },
+        {
+          "speaker": "chris",
+          "text": "They did. Utah scored four times in the third period and won, five to two. The Devils made twenty-nine saves as a team, but Utah finished the comeback."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "No Devils game tonight. When is the next one?"
+        },
+        {
+          "speaker": "chris",
+          "text": "Friday, January first, at four o'clock in the afternoon, Eastern Time, against the Anaheim Ducks in California."
+        },
+        {
+          "speaker": "chris",
+          "text": "Rory, if you want to join us, we'll do it together. Let's scream, “Let's go, Devils!” Ready? One, two, three!"
+        },
+        {
+          "speaker": "both",
+          "text": "Let's go, Devils!"
+        },
+        {
+          "pause": 3.0
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That cheer can travel all the way to California."
+        },
+        {
+          "speaker": "chris",
+          "text": "I think the Ducks just heard us. We'll check the next score together on Friday morning."
         }
       ]
     },
@@ -111,50 +108,58 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] It's FIVE FREEZING FACTS!"
+          "text": "It's Five Freezing Facts. Today's theme is the hockey rink itself. Biscuit, are your fact-finding goggles on?"
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Brrr! Chilly brain, READY! [giggles]"
+          "text": "They are on my face, and one of them is upside down. I can still see the facts."
         },
         {
           "speaker": "chris",
-          "text": "[excited] Fact number one! Late in a game, a team that is losing can take its goalie out, and put in one more skater, to try to score."
+          "text": "Fact one. The ice is not just one giant frozen block. Workers make it in thin layers, then paint lines and logos between the layers, and freeze more water on top. That keeps the rink smooth and helps the pictures stay under the ice."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [gasps] Nobody in the net?! [mischievously] Zoom, right in!"
+          "text": "So the rink is like a very cold sandwich."
         },
         {
           "speaker": "chris",
-          "text": "[happy] Fact number two! The Carolina Panthers played their very first season in nineteen ninety five."
+          "text": "A very cold sandwich with no mustard. Fact two. The red line goes across the middle of the rink. It divides the ice into two halves."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [curious] Chris, were you a baby back then? [high voice] In a teeny tiny Panthers diaper?"
+          "text": "One half for this team, one half for the other team."
         },
         {
           "speaker": "chris",
-          "text": "[laughs] I'm not telling! [excited] Fact number three! The Stanley Cup is named after Lord Stanley, who gave the very first Cup to hockey, a long, long time ago."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] Fact number four! The team that wins the Super Bowl gets the Vince Lombardi Trophy. It's named after a famous coach, Vince Lombardi."
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] And fact number five! When a team wins the Stanley Cup, their players' names get carved right onto the Cup. [playfully] Rory, shout your name for the Cup!"
-        },
-        {
-          "pause": 3
-        },
-        {
-          "speaker": "chris",
-          "text": "[laughs] I heard it! [excited] Wow, wow, WOW. Five freezing facts!"
+          "text": "Exactly. Fact three. The two blue lines make three big areas: one team's zone, the middle zone, and the other team's zone. The blue lines help players know where they are."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Carve BISCUIT on there too! [giggles]"
+          "text": "Rory, can you make three pretend zones with your hands? One, two, three."
+        },
+        {
+          "pause": 4.0
+        },
+        {
+          "speaker": "chris",
+          "text": "Fact four. The small blue space in front of each net is called the goal crease. That is the goalie's special space to protect."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I would put a tiny sign there: “Goalie at work. Please knock softly.”"
+        },
+        {
+          "speaker": "chris",
+          "text": "Fact five. The round dots on the ice show where faceoffs happen. When the referee drops the puck, the players know exactly where the next play starts."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Five facts, one rink, and zero bananas in the ice."
+        },
+        {
+          "speaker": "chris",
+          "text": "Correct. That's a rink I would happily skate on."
         }
       ]
     },
@@ -163,36 +168,33 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] Biscuit, it's JOKE TIME!"
+          "text": "Ready for today's joke?"
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [mischievously] This one is perfect for a morning show. [high voice] What sound does a hockey player's alarm clock make?"
+          "text": "Why did the hockey player bring a ladder to the rink?"
+        },
+        {
+          "pause": 2.0
         },
         {
           "speaker": "chris",
-          "text": "[curious] Hmm, I don't know, Biscuit. What?"
-        },
-        {
-          "pause": 1.2
+          "text": "Hmm. To climb into the penalty box?"
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [shouting] RINK! RINK! RINK!"
+          "text": "Nope! To reach the top shelf!"
         },
         {
           "sfx": "rimshot"
         },
         {
-          "pause": 0.8
-        },
-        {
           "speaker": "chris",
-          "text": "[laughs] Oh, Biscuit! That one woke me RIGHT up."
+          "text": "Nice one. In hockey, “top shelf” means the upper part of the net. I was looking for the ladder in the wrong place."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Get it? Like a hockey RINK! [snorts] I crack myself up."
+          "text": "It is a very tall goal."
         }
       ]
     },
@@ -201,72 +203,82 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] It's TRIVIA TIME!"
+          "text": "Yesterday's question was: when two football teams line up for a normal play, how many players can each team have on the field?"
+        },
+        {
+          "pause": 5.0
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [curious] Rory, do you remember yesterday's question? [silly] When two football teams line up for a normal play, how many players can each team have on the field? Ready, set, GUESS!"
-        },
-        {
-          "pause": 4
+          "text": "I counted helmets, and I got a very busy number."
         },
         {
           "speaker": "chris",
-          "text": "[dramatically] The answer is... [shouting] ELEVEN! [warmly] If you said eleven, great job, buddy! And if you didn't, that's totally okay. That one was tricky!"
+          "text": "The answer is eleven. Eleven players on each team. Great thinking, Rory."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Eleven players! [giggles] That's a LOT of helmets to keep track of."
+          "text": "Today I have a hockey question, and I promise it is shorter than a banana countdown."
         },
         {
           "speaker": "chris",
-          "text": "[excited] Now, today's question! It's about hockey. A hockey game has three parts, called periods. [curious] How long is each period? Is it twenty minutes, or two whole days?"
+          "text": "A hockey game has three periods. How long is each period: twenty minutes, or two whole days?"
         },
         {
-          "pause": 6
+          "pause": 7.0
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I like both answers, but only one fits before breakfast."
         },
         {
           "speaker": "chris",
-          "text": "[playfully] Hmm, hmm, hmm! Keep thinking, Rory. [happy] You'll find out the answer tomorrow!"
+          "text": "Keep your answer tucked in your pocket, Rory. We'll reveal it tomorrow."
         }
       ]
     },
     {
-      "segment": "outro",
+      "segment": "goodbye",
       "lines": [
         {
           "speaker": "chris",
-          "text": "[excited] Tomorrow's Thursday, and that means... Would You Rather! On New Year's Eve, too! [playfully] Start thinking up your silliest picks, Rory."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] That's the game for today, Rory!"
+          "text": "That's the game for today, Rory. Tomorrow is Thursday and New Year's Eve, so we'll play Would You Rather."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!"
+          "text": "I already have a very serious choice ready. It involves a football, a hockey stick, and one banana that is definitely not a number."
         },
         {
           "speaker": "chris",
-          "text": "[warmly] See you tomorrow, buddy!"
+          "text": "I cannot wait to hear it. Thanks for playing along with us, buddy."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Keep your stick on the ice and your smile on your face!"
+        },
+        {
+          "speaker": "chris",
+          "text": "See you tomorrow, Rory."
         }
       ]
     }
   ],
   "trivia": {
-    "question": "How long is each period in a hockey game?",
+    "question": "A hockey game has three periods. How long is each period: twenty minutes, or two whole days?",
     "answer": "Twenty minutes."
   },
-  "joke": "What sound does a hockey player's alarm clock make? RINK, RINK, RINK!",
+  "joke": "Why did the hockey player bring a ladder to the rink? To reach the top shelf!",
   "feature": {
     "name": "Five Freezing Facts",
     "guest": null,
     "used": [
-      "A losing team can pull its goalie for an extra skater",
-      "Panthers' first season was 1995",
-      "Stanley Cup named after Lord Stanley",
-      "Super Bowl winner gets the Vince Lombardi Trophy",
-      "Stanley Cup winners' names are carved on the Cup"
+      "ice made in layers",
+      "red and blue rink lines",
+      "goal crease",
+      "faceoff dots"
     ]
+  },
+  "production": {
+    "both": "Chris and Biscuit cheer together after the countdown."
   }
 }

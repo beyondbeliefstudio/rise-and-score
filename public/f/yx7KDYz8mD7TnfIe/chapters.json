@@ -1,41 +1,4 @@
 {
-  "2026-12-23": [
-    {
-      "segment": "intro",
-      "file": "2026-12-23/01-intro.mp3",
-      "duration": 46.35
-    },
-    {
-      "segment": "football",
-      "file": "2026-12-23/02-football.mp3",
-      "duration": 74.39
-    },
-    {
-      "segment": "hockey",
-      "file": "2026-12-23/03-hockey.mp3",
-      "duration": 64.5
-    },
-    {
-      "segment": "feature",
-      "file": "2026-12-23/04-feature.mp3",
-      "duration": 116.55
-    },
-    {
-      "segment": "joke",
-      "file": "2026-12-23/05-joke.mp3",
-      "duration": 25.01
-    },
-    {
-      "segment": "trivia",
-      "file": "2026-12-23/06-trivia.mp3",
-      "duration": 27.34
-    },
-    {
-      "segment": "outro",
-      "file": "2026-12-23/07-outro.mp3",
-      "duration": 31.939
-    }
-  ],
   "2026-12-24": [
     {
       "segment": "intro",
@@ -236,6 +199,43 @@
       "segment": "outro",
       "file": "2026-12-29/07-outro.mp3",
       "duration": 25.005
+    }
+  ],
+  "2026-12-30": [
+    {
+      "segment": "intro",
+      "file": "2026-12-30/01-intro.mp3",
+      "duration": 40.204
+    },
+    {
+      "segment": "football",
+      "file": "2026-12-30/02-football.mp3",
+      "duration": 57.028
+    },
+    {
+      "segment": "hockey",
+      "file": "2026-12-30/03-hockey.mp3",
+      "duration": 62.539
+    },
+    {
+      "segment": "feature",
+      "file": "2026-12-30/04-feature.mp3",
+      "duration": 106.906
+    },
+    {
+      "segment": "joke",
+      "file": "2026-12-30/05-joke.mp3",
+      "duration": 25.816
+    },
+    {
+      "segment": "trivia",
+      "file": "2026-12-30/06-trivia.mp3",
+      "duration": 54.764
+    },
+    {
+      "segment": "goodbye",
+      "file": "2026-12-30/07-goodbye.mp3",
+      "duration": 31.905
     }
   ]
 }
