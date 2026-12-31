@@ -89,9 +89,15 @@
       "date": "2026-12-30",
       "question": "A hockey game has three periods. How long is each period: twenty minutes, or two whole days?",
       "answer": "Twenty minutes."
+    },
+    {
+      "date": "2026-12-31",
+      "question": "What's the name of the big championship game that the NFL plays at the end of the playoffs?",
+      "answer": "The Super Bowl."
     }
   ],
   "recent_jokes": [
+    "Why did the hockey goalie bring a calendar to the rink on New Year's Eve? Because he wanted to save the date!",
     "Why did the hockey player bring a ladder to the rink? To reach the top shelf!",
     "What did the football say to the kicker? I get a kick out of you!",
     "Why did the Panthers bring a butterfly net to Pittsburgh? To CATCH all the Steelers' passes!",
@@ -213,6 +219,16 @@
         "red and blue rink lines",
         "goal crease",
         "faceoff dots"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Would You Rather",
+      "guest": null,
+      "used": [
+        "winning Devils goal with one second left or winning Panthers touchdown as time runs out",
+        "invent a Devils goal celebration or a Panthers touchdown dance",
+        "practice hockey passes with Jack Hughes or football throws with Bryce Young"
       ]
     }
   ]

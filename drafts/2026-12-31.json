@@ -4,109 +4,336 @@
     {
       "segment": "intro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Thursday, December thirty-first, and this is... [shouting] Rise and Score!" },
-        { "speaker": "biscuit", "text": "[high voice] [silly] Happy New EARS, Rory! [giggles] I've been waiting ALL morning for my brand new ears!" },
-        { "speaker": "chris", "text": "[laughs] Biscuit, it's New YEAR'S Eve, not New Ears. [playfully] Tonight the old year ends, and tomorrow a brand new year begins." },
-        { "speaker": "biscuit", "text": "[high voice] [gasps] A whole new YEAR? [silly] Okay, okay. That's even better than ears. Probably." },
-        { "speaker": "chris", "text": "[excited] And it's Thursday, so that means Would You Rather! [playfully] Today's questions have confetti and party horns. [happy] Plus a joke about staying up super late, and five hockey scores!" }
-      ]
-    },
-    {
-      "segment": "hockey",
-      "lines": [
-        { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
-        { "speaker": "chris", "text": "[warmly] Our New Jersey Devils had a rest day yesterday. No game for them. [excited] But guess what? They play TOMORROW, on New Year's Day! [happy] They're in California, at the Anaheim Ducks, tomorrow afternoon." },
-        { "speaker": "biscuit", "text": "[high voice] [curious] The very first game of the new year? [silly] Ooh, ooh, do the Devils get new ears for it?" },
-        { "speaker": "chris", "text": "[laughs] No new ears, buddy. [playfully] Just new skates on fresh ice. [happy] Rory, can you throw your arms up high, like the Devils just scored? Let's GOOO!" },
-        { "pause": 2 },
-        { "speaker": "chris", "text": "[laughs] Ha! Look at those arms, buddy! The Ducks can see you from California!" },
-        { "speaker": "chris", "text": "[excited] Okay, here are yesterday's games! The Capitals beat the Islanders, four to two. The Florida Panthers beat the Sabres, four to three, in a shootout. The Oilers beat the Bruins, four to one. [happy] The Canucks beat the Kraken, three to one. And the Kings beat the Maple Leafs, three to two." },
-        { "speaker": "chris", "text": "[excited] Hockey today! Our hometown Carolina Hurricanes play the Red Wings, right after lunch. [playfully] The Hurricanes are in first place, and the Devils are trying to catch them!" },
-        { "speaker": "chris", "text": "[happy] Today, the Penguins play the Senators, the Canadiens play the Lightning, the Capitals play the Blue Jackets, the Blues play the Golden Knights, the Avalanche play the Mammoth, the Jets play the Flames, and the Rangers play the Stars." },
-        { "speaker": "biscuit", "text": "[high voice] [dramatically] Eight games on New Year's Eve! [silly] That's a LOT of pucks going to a party!" }
+        {
+          "speaker": "chris",
+          "text": "Good morning, Rory! It's Thursday, December thirty-first, and this is Rise and Score. It's the very last morning of twenty twenty-six!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I've been practicing my New Year's countdown. Three, two, one... Happy New Year!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Excellent countdown. We're a little early, though."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Oh, perfect. Plenty of time for breakfast."
+        },
+        {
+          "speaker": "chris",
+          "text": "And sports! A big football game tonight, the Devils tomorrow, and three Would You Rather questions to start the new year."
+        }
       ]
     },
     {
       "segment": "football",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Football! [mischievously] I tried to play once, but I'm too flat to throw. [giggles] I just rolled away!" },
-        { "speaker": "chris", "text": "[playfully] There was no football last night, Rory. [happy] Our Carolina Panthers play on Sunday, at home, against the Seattle Seahawks. Right after lunch!" },
-        { "speaker": "chris", "text": "[excited] Rory, show me your sharpest Panther claws! Ready? Scratch, scratch, SCRATCH!" },
-        { "pause": 2 },
-        { "speaker": "chris", "text": "[laughs] Whoa! Mm-hmm! Those claws are SHARP. [playfully] Mine look more like kitty mittens, not gonna lie." },
-        { "speaker": "chris", "text": "[excited] There's just one football game today. It's Thursday Night Football! [happy] The Ravens play the Bengals tonight, after your bedtime." },
-        { "speaker": "biscuit", "text": "[high voice] [gasps] Ravens are BIRDS, and Bengals are TIGERS! [silly] A bird and a tiger playing football? [giggles] I hope the bird can catch!" }
+        {
+          "speaker": "chris",
+          "text": "Football first. No NFL games yesterday, so no new scores."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "But somebody's playing tonight, right?"
+        },
+        {
+          "speaker": "chris",
+          "text": "Yes! Just one game today. The Baltimore Ravens visit the Cincinnati Bengals at eight fifteen tonight. It's a big one."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "What makes it extra special?"
+        },
+        {
+          "speaker": "chris",
+          "text": "If the Bengals win, they'll win their division and earn a place in the playoffs. That's where teams compete for the championship."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Something else to celebrate besides New Year's Eve!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Exactly. Rory, who do you think will win tonight, the Ravens or the Bengals?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'm picking the Bengals. I like their tiger stripes."
+        },
+        {
+          "speaker": "chris",
+          "text": "I'll take the Ravens, just to make it interesting. We can find out together tomorrow morning."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "And what about our Panthers?"
+        },
+        {
+          "speaker": "chris",
+          "text": "No football on Friday. On Saturday, the Commanders visit the Jaguars at four thirty in the afternoon, then the Chiefs visit the Chargers at eight at night. Sunday is Panthers day! Carolina plays Seattle at home in Charlotte at one in the afternoon. We've won nine games this season."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Two hands full of wins. Almost!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Let's hope we need all ten fingers on Sunday."
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "speaker": "biscuit",
+          "text": "How about the Devils? Are they playing on New Year's Eve?"
+        },
+        {
+          "speaker": "chris",
+          "text": "No Devils game yesterday or today. Tomorrow, New Year's Day, they visit the Anaheim Ducks at four in the afternoon, our time."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That's a game we don't have to wait until bedtime for!"
+        },
+        {
+          "speaker": "chris",
+          "text": "And Saturday they're still in California, playing the Los Angeles Kings at nine at night."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I think a fresh new year calls for a fresh Devils cheer."
+        },
+        {
+          "speaker": "chris",
+          "text": "I like that idea. Rory, if you want to join us, we'll do it together. Let's give them a big Let's go, Devils! Ready? One, two, three!"
+        },
+        {
+          "pause": 0.7
+        },
+        {
+          "speaker": "both",
+          "text": "Let's go, Devils!"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'm ready for hockey tomorrow."
+        },
+        {
+          "speaker": "chris",
+          "text": "Me too, buddy."
+        }
       ]
     },
     {
       "segment": "feature",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's WOULD YOU RATHER!" },
-        { "speaker": "chris", "text": "[playfully] It's New Year's Eve, so these are party questions! [excited] Number one. Would you rather have CONFETTI fall from the sky every time the Devils score, or hear a giant party horn go TOOT every time the Panthers score?" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[happy] Ooh, great pick, Rory! [playfully] I'm going with confetti. I want to be covered in sparkles!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Party horn! TOOT TOOT! [giggles] Sorry. TOOT. Okay, I'm done. TOOT." },
-        { "speaker": "chris", "text": "[curious] Number two. Would you rather count down to the new year with a whole hockey team, or with a whole football team?" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[laughs] Uh-huh! I KNEW you'd say that! [warmly] I'd pick the football team. They're so big, they could lift me up at midnight!" },
-        { "speaker": "biscuit", "text": "[high voice] [mischievously] Hockey team for me! [silly] But I'm sitting in the goalie's glove, where it's nice and safe." },
-        { "speaker": "chris", "text": "[excited] Last one! Would you rather have a hockey stick that sparkles like fireworks, or a football that sings Happy New Year?" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[happy] Wow, wow, WOW. What a choice! [playfully] I want the singing football. We could sing together!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Sparkly stick! [dramatically] Then every goal looks like a tiny firework show! [giggles]" },
-        { "speaker": "chris", "text": "[warmly] Rory, you're a Would You Rather champion. What a morning we're having!" }
+        {
+          "speaker": "chris",
+          "text": "It's Would You Rather! Three choices to count down to the new year."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I've brought a question of my own!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Brilliant. Rory, would you rather score the winning goal for the Devils with one second left, or catch the winning touchdown for the Panthers as time runs out?"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'm choosing the goal. Imagine all those fans watching the clock. Three, two, one... goal!"
+        },
+        {
+          "speaker": "chris",
+          "text": "I'll take the touchdown. I might even forget my touchdown dance!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That's my next question! Rory, would you rather invent a brand-new celebration for the Devils or a touchdown dance for the Panthers?"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "chris",
+          "text": "Want to try your celebration? A little wiggle, a fist pump, anything you like."
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Mine has two claps and a little spin."
+        },
+        {
+          "speaker": "chris",
+          "text": "Mine's called the Dad Dance. It's mostly knees."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That's a very accurate name for it."
+        },
+        {
+          "speaker": "chris",
+          "text": "Last choice. Would you rather learn to pass a hockey puck with Jack Hughes, or learn to throw a football with Bryce Young?"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Jack for me. I'd love to pass right onto my teammate's stick."
+        },
+        {
+          "speaker": "chris",
+          "text": "I'd pick Bryce. Maybe he could help me throw a pass that doesn't end up in the bushes."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'll bring a spare football, just in case."
+        },
+        {
+          "speaker": "chris",
+          "text": "That's teamwork, Biscuit."
+        }
       ]
     },
     {
       "segment": "joke",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
-        { "speaker": "biscuit", "text": "[high voice] [mischievously] Rory, why did the hockey player stay up until midnight on New Year's Eve?" },
-        { "speaker": "chris", "text": "[curious] Hmm. I don't know, Biscuit. Why?" },
-        { "pause": 1.2 },
-        { "speaker": "biscuit", "text": "[silly] [shouting] He wanted to see the PUCK drop!" },
-        { "sfx": "rimshot" },
-        { "pause": 0.8 },
-        { "speaker": "chris", "text": "[laughs] Ohhh! On New Year's Eve, a big sparkly ball drops at midnight. [playfully] And in hockey, the game starts with a puck drop!" },
-        { "speaker": "biscuit", "text": "[high voice] [giggles] And guess who gets dropped? ME! [silly] I'm basically the star of New Year's." }
+        {
+          "speaker": "chris",
+          "text": "Ready for today's joke?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Why did the hockey goalie bring a calendar to the rink on New Year's Eve?"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "Was he trying to figure out when the next game was?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Because he wanted to save the date!"
+        },
+        {
+          "sfx": "rimshot"
+        },
+        {
+          "pause": 1.2
+        },
+        {
+          "speaker": "chris",
+          "text": "Oh, nice! Goalies make saves on the ice. And saving the date means remembering a special day."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I've certainly saved Sunday. It says Panthers, with three little hearts."
+        }
       ]
     },
     {
       "segment": "trivia",
       "lines": [
-        { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
-        { "speaker": "biscuit", "text": "[high voice] [curious] Rory, do you remember yesterday's question? [silly] A hockey game has three periods. How long is each period: twenty minutes, or two whole days?" },
-        { "pause": 4 },
-        { "speaker": "chris", "text": "[dramatically] The answer is... [excited] TWENTY minutes! [happy] If you said that, great job, buddy! And if you didn't, that's totally okay. Two whole days would be a really long game!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Two days? [snorts] The players would need pajamas!" },
-        { "speaker": "chris", "text": "[curious] Okay, Rory, here's today's question. It's about football. [playfully] What is the big championship game at the end of the football season called?" },
-        { "pause": 6 },
-        { "speaker": "chris", "text": "[warmly] Keep thinking, buddy. We'll find out the answer tomorrow!" }
+        {
+          "speaker": "biscuit",
+          "text": "Yesterday's trivia question, Rory. How long is a hockey period? Twenty minutes or two whole days?"
+        },
+        {
+          "pause": 5
+        },
+        {
+          "speaker": "chris",
+          "text": "Twenty minutes of playing time. Three periods add up to sixty minutes, before any overtime."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'm glad it's not two days. Imagine packing breakfast, lunch and dinner for one period!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Now, today's football question. What's the name of the big championship game that the NFL plays at the end of the playoffs?"
+        },
+        {
+          "pause": 7
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I think I know this one. How about we save our answers for the first breakfast of the new year?"
+        },
+        {
+          "speaker": "chris",
+          "text": "You've got yourself a deal. That's our first trivia date of twenty twenty-seven."
+        }
       ]
     },
     {
       "segment": "outro",
       "lines": [
-        { "speaker": "chris", "text": "[excited] Tomorrow is Friday, AND it's New Year's Day! [playfully] That means Biscuit brings a brand new Mystery Team. Get your guessing brain ready!" },
-        { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
-        { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
-        { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+        {
+          "speaker": "chris",
+          "text": "Thanks for spending the last morning of the year with us, buddy. Tomorrow is Mystery Team Friday."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I've got three clues ready. And one more practice countdown, if anybody's interested."
+        },
+        {
+          "speaker": "chris",
+          "text": "Rory, want to join us? Three, two, one!"
+        },
+        {
+          "speaker": "both",
+          "text": "Happy almost New Year!"
+        },
+        {
+          "pause": 2
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Keep your stick on the ice and your smile on your face!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Love you, buddy. See you next year!"
+        }
       ]
     }
   ],
   "trivia": {
-    "question": "What is the big championship game at the end of the football season called?",
+    "question": "What's the name of the big championship game that the NFL plays at the end of the playoffs?",
     "answer": "The Super Bowl."
   },
-  "joke": "Why did the hockey player stay up until midnight on New Year's Eve? He wanted to see the PUCK drop!",
+  "joke": "Why did the hockey goalie bring a calendar to the rink on New Year's Eve? Because he wanted to save the date!",
   "feature": {
     "name": "Would You Rather",
     "guest": null,
     "used": [
-      "Would you rather have confetti fall from the sky every time the Devils score, or hear a giant party horn go TOOT every time the Panthers score?",
-      "Would you rather count down to the new year with a whole hockey team, or with a whole football team?",
-      "Would you rather have a hockey stick that sparkles like fireworks, or a football that sings Happy New Year?"
+      "winning Devils goal with one second left or winning Panthers touchdown as time runs out",
+      "invent a Devils goal celebration or a Panthers touchdown dance",
+      "practice hockey passes with Jack Hughes or football throws with Bryce Young"
     ]
+  },
+  "production": {
+    "status": "Approved by Chris; complete release prepared",
+    "date": "2026-12-31",
+    "reference": "Full December 23 music version; December 30 cloud workflow",
+    "direction": "Warm, conversational volume. Genuine curiosity, shared fun, comfortable gaps, light existing instrumental bed with dips under answer pauses. Both lines use one clip per voice, mixed together. No shouting or whispering. Use a soft rimshot and let the joke breathe."
   }
 }
