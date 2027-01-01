@@ -94,9 +94,15 @@
       "date": "2026-12-31",
       "question": "What's the name of the big championship game that the NFL plays at the end of the playoffs?",
       "answer": "The Super Bowl."
+    },
+    {
+      "date": "2027-01-01",
+      "question": "If a defense tackles the other team in its own end zone, how many points does that play score?",
+      "answer": "Two points, called a safety."
     }
   ],
   "recent_jokes": [
+    "Why did the seahawk bring a suitcase to the football game? No. It wanted to pack the end zone!",
     "Why did the hockey goalie bring a calendar to the rink on New Year's Eve? Because he wanted to save the date!",
     "Why did the hockey player bring a ladder to the rink? To reach the top shelf!",
     "What did the football say to the kicker? I get a kick out of you!",
@@ -229,6 +235,15 @@
         "winning Devils goal with one second left or winning Panthers touchdown as time runs out",
         "invent a Devils goal celebration or a Panthers touchdown dance",
         "practice hockey passes with Jack Hughes or football throws with Bryce Young"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Mystery Team Friday",
+      "guest": null,
+      "used": [
+        "Seattle Seahawks reveal from bird, blue-and-green, and Panthers-opponent clues",
+        "Pretend gentle football pass play"
       ]
     }
   ]

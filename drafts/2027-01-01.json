@@ -6,75 +6,23 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[excited] Gooood morning, Rory! [happy] It's Friday, January first, and this is... [shouting] Rise and Score!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] And guess what, buddy? It's the very first day of a brand new year. Happy New Year, Happy New Year, Happy New Year!"
+          "text": "Good morning, Rory! It's Friday, January first, and this is Rise and Score. Happy New Year, buddy!"
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Happy New Year, Rory! [mischievously] I made a New Year's promise. This year, I'm going to learn to WHISTLE. [dramatically] Watch this... pfffffft. [giggles] Okay, I'll keep practicing."
+          "text": "Happy New Year! I brought a tiny party hat and a very big sports question."
         },
         {
           "speaker": "chris",
-          "text": "[laughs] You've got a whole year to practice, Biscuit. [excited] Today, our Devils play a team named after a bird, AND it's Friday, so that means..."
+          "text": "Perfect. We've got last night's football result, the Devils playing this afternoon, and a mystery team for our first Friday of twenty twenty-seven."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [gasps] MYSTERY TEAM FRIDAY! [silly] I've got TWO secret teams hiding in my brain. Shhh, don't peek!"
+          "text": "And I promise I won't reveal the mystery too early. I only practiced the clues twelve times."
         },
         {
           "speaker": "chris",
-          "text": "[playfully] Plus a joke about a giant fuzzy animal, and a Stanley Cup trivia question. [happy] Let's start the new year right!"
-        }
-      ]
-    },
-    {
-      "segment": "hockey",
-      "lines": [
-        {
-          "speaker": "chris",
-          "text": "[shouting] It's HOCKEY TIME!"
-        },
-        {
-          "speaker": "biscuit",
-          "text": "[silly] [high voice] First hockey of the YEAR! [curious] Chris, did the Devils play on New Year's Eve?"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] Not yesterday, Biscuit. The Devils had a rest day. [playfully] But lots of other teams played. Ready, Rory? Here we go!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[excited] The Senators beat the Penguins, six to three. The Hurricanes beat the Red Wings, five to three. The Canadiens beat the Lightning, four to one. The Capitals beat the Blue Jackets, eight to three."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] The Blues beat the Golden Knights, four to two. The Mammoth beat the Avalanche, two to one. The Flames beat the Jets, five to two. And the Rangers beat the Stars, five to four."
-        },
-        {
-          "speaker": "biscuit",
-          "text": "[high voice] [dramatically] Phew! Eight games! [silly] My brain is full of scores, and I LOVE it."
-        },
-        {
-          "speaker": "chris",
-          "text": "[excited] Now, hockey today! Our New Jersey Devils are playing TODAY, Rory! [playfully] They're far away in California, playing the Anaheim Ducks. [happy] The game starts later this afternoon, before dinner."
-        },
-        {
-          "speaker": "biscuit",
-          "text": "[silly] [high voice] Ooh, ooh, Rory! The Devils need a big new year cheer. Can you stomp your feet three times and yell, GO DEVILS?"
-        },
-        {
-          "pause": 3
-        },
-        {
-          "speaker": "chris",
-          "text": "[laughs] Whoa! I felt that one from here! [excited] What a way to start the year, buddy!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] Here's every other hockey game today. The Florida Panthers play the Predators, the Bruins play the Blackhawks, the Flyers play the Sharks, and the Wild play the Penguins."
+          "text": "Twelve is probably enough practice. Let's get started!"
         }
       ]
     },
@@ -83,27 +31,89 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] Now, it's FOOTBALL TIME!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[warmly] Our Carolina Panthers didn't play yesterday. [excited] Their next game is Sunday, right after lunch, at home against the Seattle Seahawks!"
+          "text": "Football first. There was one NFL game yesterday, on Thursday night. The Cincinnati Bengals beat the Baltimore Ravens, thirty-seven to thirty, in overtime."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [curious] Sunday? [silly] That's two more sleeps! [mischievously] I'm gonna sleep REALLY fast to get there sooner."
+          "text": "Overtime means the game needed extra playing time because it was still tied after the regular time."
         },
         {
           "speaker": "chris",
-          "text": "[happy] One football game last night. The Bengals beat the Ravens, thirty seven to thirty, in overtime."
-        },
-        {
-          "speaker": "chris",
-          "text": "[playfully] And today? No football at all, Rory. [excited] But it comes back tomorrow!"
+          "text": "Exactly. The Bengals won their division and earned a place in the playoffs. That was a huge New Year's Eve finish."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [mischievously] A whole day with no football? [high voice] Good thing we have MYSTERY TEAMS!"
+          "text": "What about today? Is there football on New Year's Day?"
+        },
+        {
+          "speaker": "chris",
+          "text": "No NFL games today. Tomorrow, Saturday, the Commanders visit the Jaguars at four thirty in the afternoon, and the Chiefs visit the Chargers at eight at night."
+        },
+        {
+          "speaker": "chris",
+          "text": "Then Sunday is Panthers day! Carolina hosts the Seattle Seahawks in Charlotte at one in the afternoon."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "A brand-new year, a home game, and lots of time to get ready."
+        },
+        {
+          "speaker": "chris",
+          "text": "Rory, who do you think will make the first big play for Carolina on Sunday?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "speaker": "biscuit",
+          "text": "I'm hoping for a Panthers catch. A big one!"
+        },
+        {
+          "speaker": "chris",
+          "text": "I like that choice. We'll see what happens together."
+        }
+      ]
+    },
+    {
+      "segment": "hockey",
+      "lines": [
+        {
+          "speaker": "biscuit",
+          "text": "Now the Devils! Are they playing today?"
+        },
+        {
+          "speaker": "chris",
+          "text": "Yes! The New Jersey Devils play this afternoon. They visit the Anaheim Ducks, and the puck drops at four o'clock Eastern time."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "That's early enough to watch before dinner."
+        },
+        {
+          "speaker": "chris",
+          "text": "And tomorrow night, the Devils stay in California to play the Los Angeles Kings at nine o'clock Eastern time."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Rory, if you want to join us, let's give the Devils a cheer together. Ready? One, two, three!"
+        },
+        {
+          "pause": 0.7
+        },
+        {
+          "speaker": "both",
+          "text": "Let's go, Devils!"
+        },
+        {
+          "pause": 3
+        },
+        {
+          "speaker": "chris",
+          "text": "Thanks for cheering with us, Rory. I hope the Devils have a strong start to the new year."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Me too. I will be watching every careful pass."
         }
       ]
     },
@@ -112,77 +122,64 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] It's MYSTERY TEAM FRIDAY!"
-        },
-        {
-          "speaker": "chris",
-          "text": "[playfully] Okay, Biscuit. Rory's ready. Give us clue number one!"
+          "text": "It's Mystery Team Friday! Biscuit has three clues, and Rory can guess whenever he thinks he knows the answer."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [mischievously] Clue one! [silly] I'm a bird who LOVES to swim in the pond, with webbed feet and a flat orange bill."
-        },
-        {
-          "pause": 3
+          "text": "Clue one: this team plays football."
         },
         {
           "speaker": "chris",
-          "text": "[curious] Ooh, good guess, Rory! I'm thinking... a goose?"
+          "text": "Nice and simple. Keep going."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Nope! Clue two! I waddle, waddle, waddle!"
-        },
-        {
-          "pause": 3
+          "text": "Clue two: their logo is a bird that lives near the ocean."
         },
         {
           "speaker": "chris",
-          "text": "[playfully] Mm-hmm! Uh-huh! I heard that one!"
+          "text": "That narrows it down, but not all the way."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [excited] Last clue! I play hockey in Anaheim, California!"
+          "text": "Clue three: they wear blue and green, and the Panthers play them on Sunday."
         },
         {
-          "pause": 3
+          "pause": 5
         },
         {
           "speaker": "chris",
-          "text": "[dramatically] It's the... [shouting] ANAHEIM DUCKS! [happy] The team the Devils play TODAY!"
+          "text": "Rory, do you have a guess?"
+        },
+        {
+          "pause": 4
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [giggles] Mystery team number two! [high voice] Clue one! I'm a big bird with sharp eyes, and I fly over the ocean."
-        },
-        {
-          "pause": 3
+          "text": "The mystery team is... the Seattle Seahawks! A seahawk is a pretend name for a powerful sea bird."
         },
         {
           "speaker": "chris",
-          "text": "[curious] Hmm, let me think. [playfully] A flying fish?"
+          "text": "Great clues, Biscuit. Seattle plays Carolina on Sunday, so we'll get to see our Panthers try to stop that bird from flying down the field."
         },
         {
           "speaker": "biscuit",
-          "text": "[snorts] [silly] A fish is NOT a bird, Chris! [high voice] Clue two! I swoop, swoop, SWOOP down from the sky!"
-        },
-        {
-          "pause": 3
+          "text": "Maybe the Panthers can make it a very gentle landing."
         },
         {
           "speaker": "chris",
-          "text": "[laughs] Ha! Good one, buddy!"
+          "text": "Let's try a pretend football play. Rory, hold an imaginary football, look for a teammate, and make a gentle pass."
+        },
+        {
+          "pause": 5
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [excited] Last clue! I play football in Seattle!"
-        },
-        {
-          "pause": 3
+          "text": "I saw that pass in my imagination. Right to the teammate!"
         },
         {
           "speaker": "chris",
-          "text": "[dramatically] It's the... [shouting] SEATTLE SEAHAWKS! [excited] Our Panthers play them on Sunday! [warmly] What a super detective you are, Rory."
+          "text": "That is the kind of teamwork every football team needs."
         }
       ]
     },
@@ -191,36 +188,36 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[shouting] Biscuit, it's JOKE TIME!"
+          "text": "Ready for today's joke?"
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] I've got a brand new joke for a brand new year! [mischievously] What time is it when a mammoth sits on your hockey stick?"
+          "text": "Why did the seahawk bring a suitcase to the football game?"
+        },
+        {
+          "pause": 3
         },
         {
           "speaker": "chris",
-          "text": "[curious] I don't know, Biscuit. What time is it?"
-        },
-        {
-          "pause": 1.2
+          "text": "Was it going on a trip?"
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [shouting] Time to get a NEW stick!"
+          "text": "No. It wanted to pack the end zone!"
         },
         {
           "sfx": "rimshot"
         },
         {
-          "pause": 0.8
+          "pause": 1.2
         },
         {
           "speaker": "chris",
-          "text": "[laughs] Oh no! [playfully] A mammoth is a HUGE hairy elephant from long, long ago. That stick is SQUISHED!"
+          "text": "A packed end zone would be very crowded."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [giggles] First joke of the year, and it's a BIG one. Get it? BIG?"
+          "text": "Good thing the players have plenty of room to run."
         }
       ]
     },
@@ -228,30 +225,34 @@
       "segment": "trivia",
       "lines": [
         {
+          "speaker": "biscuit",
+          "text": "Yesterday's trivia question, Rory. What's the name of the big championship game at the end of the NFL playoffs?"
+        },
+        {
+          "pause": 5
+        },
+        {
           "speaker": "chris",
-          "text": "[shouting] It's TRIVIA TIME!"
+          "text": "The answer is the Super Bowl! Great thinking if you knew it, and now you know it if you didn't."
         },
         {
           "speaker": "biscuit",
-          "text": "[high voice] [curious] Rory, remember our question from last year? [silly] Ha, last year! It was only yesterday! [high voice] What's the name of the big championship game the NFL plays at the end of the playoffs?"
-        },
-        {
-          "pause": 4
+          "text": "A very big game deserves a very big snack."
         },
         {
           "speaker": "chris",
-          "text": "[excited] It's the... [shouting] SUPER BOWL! [happy] If you said Super Bowl, woo hoo! And if you didn't, that's totally okay. That one was tricky!"
+          "text": "Today's question is about football scoring. If a defense tackles the other team in its own end zone, how many points does that play score?"
+        },
+        {
+          "pause": 7
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Let's keep that answer tucked safely in our sports notebook."
         },
         {
           "speaker": "chris",
-          "text": "[warmly] Okay, here's today's question. [curious] How many times have the New Jersey Devils won the Stanley Cup? Hmm, have a think."
-        },
-        {
-          "pause": 6
-        },
-        {
-          "speaker": "chris",
-          "text": "[playfully] Got a guess? Hold on to it. [happy] We'll find out the answer tomorrow!"
+          "text": "Good plan. Rory can bring his guess back tomorrow."
         }
       ]
     },
@@ -260,34 +261,56 @@
       "lines": [
         {
           "speaker": "chris",
-          "text": "[excited] Tomorrow's Saturday, Rory, and that means Biscuit's Highlight Reel! [playfully] We'll look back at the Devils' and Panthers' whole week, and do some drawing too."
-        },
-        {
-          "speaker": "chris",
-          "text": "[happy] That's the game for today, Rory!"
+          "text": "Thanks for starting the new year with us, Rory! Tomorrow, we're going back in time to meet one of the greatest players ever to wear a Devils jersey."
         },
         {
           "speaker": "biscuit",
-          "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!"
+          "text": "Ooh! I know who it is! Can I give Rory a little clue?"
         },
         {
           "speaker": "chris",
-          "text": "[warmly] See you tomorrow, buddy!"
+          "text": "Absolutely. How about three clues?"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Well, he wore number four, he was the captain, and he was really, really good at stopping other teams from scoring."
+        },
+        {
+          "speaker": "chris",
+          "text": "I wonder if Rory knows who we're talking about."
+        },
+        {
+          "speaker": "biscuit",
+          "text": "We'll find out tomorrow!"
+        },
+        {
+          "speaker": "chris",
+          "text": "Love you, buddy. Happy New Year!"
+        },
+        {
+          "speaker": "biscuit",
+          "text": "Keep your stick on the ice and your smile on your face!"
         }
       ]
     }
   ],
   "trivia": {
-    "question": "How many times have the New Jersey Devils won the Stanley Cup?",
-    "answer": "Three times."
+    "question": "If a defense tackles the other team in its own end zone, how many points does that play score?",
+    "answer": "Two points, called a safety."
   },
-  "joke": "What time is it when a mammoth sits on your hockey stick? Time to get a NEW stick!",
+  "joke": "Why did the seahawk bring a suitcase to the football game? No. It wanted to pack the end zone!",
   "feature": {
     "name": "Mystery Team Friday",
     "guest": null,
     "used": [
-      "Anaheim Ducks",
-      "Seattle Seahawks"
+      "Seattle Seahawks reveal from bird, blue-and-green, and Panthers-opponent clues",
+      "Pretend gentle football pass play"
     ]
+  },
+  "production": {
+    "status": "Approved by Chris; complete release prepared",
+    "date": "2027-01-01",
+    "reference": "Full December 23 music version; December 31 cloud workflow",
+    "direction": "Warm, conversational Chris and Biscuit at normal volume. Light instrumental bed, gentle transitions, comfortable pauses, no shouting or whispering. Both lines use one clip per voice mixed together."
   }
 }
