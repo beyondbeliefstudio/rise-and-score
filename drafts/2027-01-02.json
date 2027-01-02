@@ -1,0 +1,94 @@
+{
+  "title": "Rise and Score: Saturday, January 2",
+  "segments": [
+    { "segment": "intro", "lines": [
+      { "speaker": "chris", "text": "[excited] Gooood morning, Rory! [happy] It's Saturday, January second, and this is... [shouting] Rise and Score!" },
+      { "speaker": "biscuit", "text": "[high voice] [silly] Mmmmph! Mmmmmm! [gasps] Sorry, Rory! I've been holding in yesterday's SECRET all night long, and my cheeks are FULL of it!" },
+      { "speaker": "chris", "text": "[laughs] Hold it just a little longer, Biscuit! [playfully] First, Rory, the Devils played on New Year's Day, and there's Saturday football too." },
+      { "speaker": "biscuit", "text": "[high voice] [grumbling] Fiiine. [silly] I'll just hum instead. Hmm hmm hmmm!" },
+      { "speaker": "chris", "text": "[excited] And it's Saturday, so that means Biscuit's Highlight Reel! [playfully] We'll look back at the Devils' and Panthers' whole week, do some drawing, and find out who Biscuit's mystery player is." },
+      { "speaker": "biscuit", "text": "[high voice] [shouting] FINALLY! [silly] Hmm hmm HMMM!" }
+    ]},
+    { "segment": "hockey", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's HOCKEY TIME!" },
+      { "speaker": "chris", "text": "[warmly] Yesterday was New Year's Day, and our Devils played the Anaheim Ducks, way out in California. [curious] Biscuit, want to guess how it started?" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Ooh! With a quack? [giggles] A great big, LOUD duck quack?" },
+      { "speaker": "chris", "text": "[laughs] Nope! It started with a Devils goal! [excited] In the second period, Timo Meier shot a one-timer. That means he shot the puck the second it got to him, no stopping. And it went right in! [dramatically] Guess who passed it to him? Two brothers, Jack Hughes AND Luke Hughes! [happy] What a beauty!" },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] A brother team-up! [silly] Rory, give me your best goal cheer for the Hughes brothers!" },
+      { "pause": 3 },
+      { "speaker": "chris", "text": "[happy] Ha! That was a loud one, buddy! [warmly] So the Devils were winning, one to nothing, going into the third period." },
+      { "speaker": "chris", "text": "[dramatically] But then the Ducks woke up. Judd Caulfield scored to tie it, and a little later, Tristan Luneau scored to put the Ducks ahead. [warmly] At the very end, the Devils took their goalie out to try to tie it, and the Ducks got one more goal into the empty net. So the final score was Ducks three, Devils one." },
+      { "speaker": "biscuit", "text": "[high voice] [grumbling] Awww, quack. [silly] Those Ducks were sneaky in the third period!" },
+      { "speaker": "chris", "text": "[warmly] They sure were. But here's something cool, Rory. The Devils took thirty two shots! [playfully] The Ducks' goalie, Laurent Brossoit, had to make thirty one saves. [happy] Our Devils kept shooting, shooting, shooting!" },
+      { "speaker": "chris", "text": "[excited] And guess what? The Devils play again TONIGHT! They visit the Los Angeles Kings, after your bedtime. [playfully] The last time the Devils played the Kings, back in October, the Devils won, three to one!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] The KINGS? [mischievously] Then I'm wearing my crown to bed. [giggles] Royal puck, coming through!" },
+      { "speaker": "chris", "text": "[laughs] Okay, your majesty. Now, the rest of yesterday's hockey." },
+      { "speaker": "chris", "text": "[excited] The Predators beat the Florida Panthers, four to three, in a shootout. The Blackhawks beat the Bruins, three to two. The Flyers beat the Sharks, two to one. [happy] And the Wild beat the Penguins, five to two." },
+      { "speaker": "chris", "text": "[curious] Our hometown Carolina Hurricanes play tonight too. They're in first place, the team the Devils are chasing, and they're at home against the Predators." },
+      { "speaker": "chris", "text": "[excited] Also today, the Canadiens play the Florida Panthers, the Oilers play the Red Wings, the Maple Leafs play the Sharks, the Flames play the Jets, the Blues play the Wild, the Bruins play the Blue Jackets, the Senators play the Capitals, [playfully] the Sabres play the Lightning, the Blackhawks play the Stars, the Canucks play the Mammoth, the Islanders play the Kraken, and the Avalanche play the Golden Knights." }
+    ]},
+    { "segment": "football", "lines": [
+      { "speaker": "chris", "text": "[shouting] Now, it's FOOTBALL TIME!" },
+      { "speaker": "chris", "text": "[playfully] There was no NFL football yesterday. The football players got New Year's Day off!" },
+      { "speaker": "biscuit", "text": "[high voice] [silly] I bet they stayed in their pajamas all day! [giggles] Big, giant, football pajamas with shoulder pads!" },
+      { "speaker": "chris", "text": "[excited] But football is back today! The Commanders play the Jaguars this afternoon, and tonight's big night game is the Chiefs and the Chargers." },
+      { "speaker": "chris", "text": "[warmly] And our Carolina Panthers? They play tomorrow, right after lunch, at home against the Seattle Seahawks! [playfully] Rory, can you give me a big, fierce panther growl to get them ready?" },
+      { "pause": 3 },
+      { "speaker": "chris", "text": "[laughs] Whoa! That was a fierce one, buddy! I think the Panthers heard you." },
+      { "speaker": "biscuit", "text": "[high voice] [snorts] Mine came out like a tiny kitten. Mew! [silly] I'll practice for tomorrow." }
+    ]},
+    { "segment": "feature", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's BISCUIT'S HIGHLIGHT REEL!" },
+      { "speaker": "biscuit", "text": "[high voice] [excited] Roll the tape! [silly] Whirrrrrr! [giggles] That's my movie machine noise. Let's look back at the whole week!" },
+      { "speaker": "chris", "text": "[warmly] The Devils played three games this week. It was a tough week, and they didn't get a win. [happy] But there were fun moments! On Tuesday, Nico Hischier scored his twentieth goal of the season. And yesterday, the Hughes brothers teamed up on a goal." },
+      { "speaker": "biscuit", "text": "[high voice] [gasps] TWENTY goals! [silly] That's a whole lot of pucks in the net. Lucky pucks!" },
+      { "speaker": "chris", "text": "[excited] The Panthers played one game, and they WON! Last Sunday, they beat the Pittsburgh Steelers, sixteen to six. [dramatically] It was the Panthers' first win EVER in Pittsburgh, and their defense caught FIVE of the Steelers' passes. [happy] Wow, wow, WOW!" },
+      { "speaker": "chris", "text": "[playfully] Okay, Biscuit. I think it's time. [dramatically] Who is your mystery player?" },
+      { "speaker": "biscuit", "text": "[high voice] [dramatically] Number four... the captain... the best at stopping goals... [shouting] It's SCOTT STEVENS! [giggles] Phew! The secret is OUT!" },
+      { "speaker": "chris", "text": "[warmly] Scott Stevens was a defenseman. That's a player who stays back to help the goalie, blocks shots, and takes the puck away. [excited] He was the Devils' captain for a long, long time, and he was the captain when the Devils won their very FIRST Stanley Cup!" },
+      { "speaker": "chris", "text": "[playfully] Let's draw his jersey! Grab a crayon, Rory. [warmly] Step one: draw a big shirt, shaped like the letter T." },
+      { "pause": 8 },
+      { "speaker": "chris", "text": "[happy] Step two: color it red, just like the Devils' home jerseys." },
+      { "pause": 8 },
+      { "speaker": "biscuit", "text": "[high voice] [excited] Step three is MY favorite! [silly] Draw a great big number four, right in the middle!" },
+      { "pause": 8 },
+      { "speaker": "chris", "text": "[excited] Look at that! A real captain's jersey! [laughs] Mine looks more like a red pancake with a four on it." },
+      { "speaker": "biscuit", "text": "[high voice] [giggles] A pancake jersey! [silly] Now I'm hungry AND proud." }
+    ]},
+    { "segment": "joke", "lines": [
+      { "speaker": "chris", "text": "[shouting] Biscuit, it's JOKE TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [mischievously] Rory, this one goes with our drawing. [silly] Why did the football player bring crayons to the game?" },
+      { "speaker": "chris", "text": "[curious] Hmm. I don't know, Biscuit. Why?" },
+      { "pause": 1.2 },
+      { "speaker": "biscuit", "text": "[high voice] [shouting] Because he wanted to DRAW a crowd!" },
+      { "sfx": "rimshot" },
+      { "pause": 0.8 },
+      { "speaker": "chris", "text": "[laughs] Draw a crowd! [playfully] Get it, Rory? Drawing with crayons, and a big crowd of fans. Oh, that's a good one." },
+      { "speaker": "biscuit", "text": "[high voice] [silly] I'm so proud, I'm blushing! [giggles] But pucks blush black, so nobody can tell." }
+    ]},
+    { "segment": "trivia", "lines": [
+      { "speaker": "chris", "text": "[shouting] It's TRIVIA TIME!" },
+      { "speaker": "biscuit", "text": "[high voice] [curious] Rory, remember yesterday's question? [silly] If a defense tackles the other team in its OWN end zone, how many points does that play score?" },
+      { "pause": 4 },
+      { "speaker": "chris", "text": "[excited] The answer is... [shouting] TWO points! [happy] And that play has a funny name. It's called a safety. [warmly] That one was tricky, so if you didn't get it, that's totally okay!" },
+      { "speaker": "chris", "text": "[playfully] Now, today's question. The Panthers play at home tomorrow. [curious] What city do the Carolina Panthers play their home games in?" },
+      { "pause": 6 },
+      { "speaker": "chris", "text": "[warmly] Ooh, keep thinking, buddy. We'll find out the answer tomorrow!" },
+      { "speaker": "biscuit", "text": "[high voice] [mischievously] I know it, I know it! [giggles] But I already told one secret today. That's my limit." }
+    ]},
+    { "segment": "outro", "lines": [
+      { "speaker": "chris", "text": "[excited] Tomorrow's Sunday, Rory, and that means Game Day Hype! [playfully] We'll learn a brand new cheer for the Panthers' big game." },
+      { "speaker": "chris", "text": "[happy] That's the game for today, Rory!" },
+      { "speaker": "biscuit", "text": "[silly] [high voice] Keep your stick on the ice and your smile on your face!" },
+      { "speaker": "chris", "text": "[warmly] See you tomorrow, buddy!" }
+    ]}
+  ],
+  "trivia": { "question": "What city do the Carolina Panthers play their home games in?", "answer": "Charlotte, North Carolina." },
+  "joke": "Why did the football player bring crayons to the game? Because he wanted to DRAW a crowd!",
+  "feature": { "name": "Biscuit's Highlight Reel", "guest": null, "used": [
+    "Devils week: three games, Hischier twentieth goal, Hughes brothers assist on Meier goal",
+    "Panthers week: sixteen to six at Pittsburgh, first win ever in Pittsburgh, five interceptions",
+    "Scott Stevens, number four, captain, defenseman, captain for the first Stanley Cup",
+    "draw along: red Devils jersey with a big number four"
+  ]}
+}
