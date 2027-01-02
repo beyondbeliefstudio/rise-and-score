@@ -1,31 +1,4 @@
 {
-  "2026-12-26": [
-    {
-      "segment": "intro",
-      "file": "2026-12-26/01-intro.mp3",
-      "duration": 102.907
-    },
-    {
-      "segment": "feature",
-      "file": "2026-12-26/02-feature.mp3",
-      "duration": 148.039
-    },
-    {
-      "segment": "joke",
-      "file": "2026-12-26/03-joke.mp3",
-      "duration": 28.625
-    },
-    {
-      "segment": "trivia",
-      "file": "2026-12-26/04-trivia.mp3",
-      "duration": 59.102
-    },
-    {
-      "segment": "outro",
-      "file": "2026-12-26/05-outro.mp3",
-      "duration": 32.175
-    }
-  ],
   "2026-12-27": [
     {
       "segment": "intro",
@@ -236,6 +209,33 @@
       "segment": "outro",
       "file": "2027-01-01/07-outro.mp3",
       "duration": 41.279
+    }
+  ],
+  "2027-01-02": [
+    {
+      "segment": "intro",
+      "file": "2027-01-02/01-intro.mp3",
+      "duration": 48.716
+    },
+    {
+      "segment": "feature",
+      "file": "2027-01-02/02-feature.mp3",
+      "duration": 155.028
+    },
+    {
+      "segment": "joke",
+      "file": "2027-01-02/03-joke.mp3",
+      "duration": 24.122
+    },
+    {
+      "segment": "trivia",
+      "file": "2027-01-02/04-trivia.mp3",
+      "duration": 32.379
+    },
+    {
+      "segment": "outro",
+      "file": "2027-01-02/05-outro.mp3",
+      "duration": 51.743
     }
   ]
 }

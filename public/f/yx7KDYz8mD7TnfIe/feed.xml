@@ -11,11 +11,11 @@
     <itunes:image href="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/cover.jpg"/>
     <image><url>https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/cover.jpg</url><title>Rise and Score</title><link>https://rise-and-score-xyz.netlify.app</link></image>
     <item>
-      <title>Rise and Score: Friday, January 1</title>
-      <guid isPermaLink="false">rise-and-score-2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 10:00:00 GMT</pubDate>
-      <enclosure url="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/episodes/2027-01-01.mp3" length="3165703" type="audio/mpeg"/>
-      <itunes:duration>348</itunes:duration>
+      <title>Rise and Score: Saturday, January 2</title>
+      <guid isPermaLink="false">rise-and-score-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 10:00:00 GMT</pubDate>
+      <enclosure url="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/episodes/2027-01-02.mp3" length="2876060" type="audio/mpeg"/>
+      <itunes:duration>312</itunes:duration>
       <itunes:image href="https://rise-and-score-xyz.netlify.app/f/yx7KDYz8mD7TnfIe/cover.jpg"/>
     </item>
   </channel>

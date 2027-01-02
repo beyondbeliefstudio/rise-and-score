@@ -99,9 +99,15 @@
       "date": "2027-01-01",
       "question": "If a defense tackles the other team in its own end zone, how many points does that play score?",
       "answer": "Two points, called a safety."
+    },
+    {
+      "date": "2027-01-02",
+      "question": "What number did Scott Stevens wear with the Devils?",
+      "answer": "Four."
     }
   ],
   "recent_jokes": [
+    "Why did the defenseman bring a pencil to the hockey game? Because he wanted to draw a line in the crease!",
     "Why did the seahawk bring a suitcase to the football game? No. It wanted to pack the end zone!",
     "Why did the hockey goalie bring a calendar to the rink on New Year's Eve? Because he wanted to save the date!",
     "Why did the hockey player bring a ladder to the rink? To reach the top shelf!",
@@ -245,6 +251,17 @@
         "Seattle Seahawks reveal from bird, blue-and-green, and Panthers-opponent clues",
         "Pretend gentle football pass play"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Biscuit's Highlight Reel",
+      "guest": null,
+      "used": [
+        "Scott Stevens",
+        "three Devils Stanley Cups",
+        "2000 Conn Smythe Trophy",
+        "safe defensive stance and stick-on-ice play-along"
+      ]
     }
   ]
-}
+}\n
